@@ -4,8 +4,8 @@ import { Metadata } from "next"
 import Image from "next/image"
 
 export const metadata: Metadata = {
-    title: "About Lisan.pk: 40+ Years of Arabic Translation Expertise",
-    description: "Learn how Lisan.pk became Pakistan’s #1 trusted name for Arabic translation and embassy attestation. Led by MA Arabic experts with a 40-year legacy.",
+    title: "About Lisan.pk: Certified Arabic, English & Urdu Translation in Pakistan",
+    description: "Learn about Lisan.pk, an independent certified document translation and attestation-preparation provider in Pakistan led by MA Arabic qualified specialists.",
     alternates: {
         canonical: "https://www.lisan.pk/about",
     },
@@ -18,13 +18,12 @@ const jsonLd = {
   "name": "Lisan.pk",
   "url": "https://www.lisan.pk",
   "logo": "https://www.lisan.pk/logo.png",
-  "foundingDate": "1984",
   "founder": {
     "@type": "Person",
     "name": "Muhammad Iftikhar Zahid",
     "educationalCredential": "MA in Arabic and Islamiyat"
   },
-  "description": "40+ years of certified Arabic translation in Pakistan. MA Arabic qualified translations with certified accuracy declarations.",
+  "description": "Independent certified Arabic, English, and Urdu document translation provider in Pakistan led by MA Arabic qualified specialists.",
   "areaServed": "Pakistan",
   "knowsLanguage": ["Urdu", "Arabic", "English"],
   "hasOfferCatalog": {
@@ -70,13 +69,13 @@ export default function AboutPage() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-emerald-900 mb-6 font-serif leading-tight">
-              40+ Years of Certified Arabic Translation in Pakistan – MA Arabic Qualified
+              Certified Arabic, English &amp; Urdu Translation in Pakistan – MA Arabic Qualified
             </h1>
             <p className="text-xl md:text-2xl text-slate-700 mb-6 font-medium leading-relaxed max-w-xl font-sans">
-              We translate nikah nama, degrees, and police certificates for Saudi, UAE, and Gulf visas with certified accuracy declarations and verified formatting.
+              We translate Nikah Nama, degrees, and police certificates for Saudi, UAE, and international submissions with certified accuracy declarations and clear formatting.
             </p>
             <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed max-w-xl font-sans">
-              Lisan (لسان) – meaning "tongue" or "language" in Arabic. For over 40 years, we have been Pakistan's trusted voice for embassy‑ready translation.
+              Lisan (لسان) — meaning &ldquo;tongue&rdquo; or &ldquo;language&rdquo; in Arabic — is a private Pakistani translation practice focused on accurate, authority-ready documentation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 font-sans">
               <Link href="/services" className="w-full sm:w-auto">
@@ -94,7 +93,7 @@ export default function AboutPage() {
           <div className="h-64 md:h-[450px] rounded-2xl bg-emerald-50 overflow-hidden relative shadow-lg">
             <Image 
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKiscN2FFIY96QUQBv1Nmywfnk68AK8qtOU3sJUKXqYRn0SU15fe8_TgpCmWfUDUwfCqA3q2Jf0jl1dn0Imzfgfy-bhjdrm2em0giaB-T9DTrhkYHWCJX3vx7KDd_VqpEScz5Yl0OWQcq6iRBFnx-ibdT2LGSyosJEdzJLlSUxZ5OYzFGDCeS93JzuJVAwf4J9veQatxrAiDrQIc-4DpiG1fT9HTX1fwfi-rx_HWjIn_fffX3RnT2kdF0kwagDbqmTgrfz53cbxbE"
-              alt="Vintage typewriter marking 40+ years of translation legacy" 
+              alt="Classic typewriter symbolizing dedicated translation craftsmanship" 
               fill
               className="object-cover opacity-90 transition-transform duration-700 hover:scale-105" 
             />
@@ -107,20 +106,20 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 max-w-[1280px]">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             <div className="text-center animate-in fade-in zoom-in duration-700 delay-100">
-              <div className="text-4xl md:text-5xl font-bold text-emerald-900 mb-2 font-serif">40+</div>
-              <div className="text-slate-600 font-medium tracking-wide">Years Experience</div>
+              <div className="text-3xl md:text-4xl font-bold text-emerald-900 mb-2 font-serif">MA Arabic</div>
+              <div className="text-slate-600 font-medium tracking-wide">Qualified Oversight</div>
             </div>
             <div className="text-center animate-in fade-in zoom-in duration-700 delay-200">
-              <div className="text-4xl md:text-5xl font-bold text-emerald-900 mb-2 font-serif">10,000+</div>
-              <div className="text-slate-600 font-medium tracking-wide">Documents Translated</div>
+              <div className="text-3xl md:text-4xl font-bold text-emerald-900 mb-2 font-serif">Signed</div>
+              <div className="text-slate-600 font-medium tracking-wide">Accuracy Declarations</div>
             </div>
             <div className="text-center animate-in fade-in zoom-in duration-700 delay-300">
-              <div className="text-4xl md:text-5xl font-bold text-emerald-900 mb-2 font-serif">Verified</div>
-              <div className="text-slate-600 font-medium tracking-wide">Embassy Formatting</div>
+              <div className="text-3xl md:text-4xl font-bold text-emerald-900 mb-2 font-serif">Verified</div>
+              <div className="text-slate-600 font-medium tracking-wide">Document Formatting</div>
             </div>
             <div className="text-center animate-in fade-in zoom-in duration-700 delay-400">
-              <div className="text-4xl md:text-5xl font-bold text-emerald-900 mb-2 font-serif">4.9/5</div>
-              <div className="text-slate-600 font-medium tracking-wide">Client Rating</div>
+              <div className="text-3xl md:text-4xl font-bold text-emerald-900 mb-2 font-serif">Nationwide</div>
+              <div className="text-slate-600 font-medium tracking-wide">Digital &amp; Courier Delivery</div>
             </div>
           </div>
           
@@ -142,7 +141,7 @@ export default function AboutPage() {
                 In the late 1980s, his exceptional linguistic command drew the attention of Arab professionals and companies operating in Pakistan. What began as a personal passion soon blossomed into a vital link between two cultures.
               </p>
               <p className="mb-4">
-                Over four decades later, Mr. Zahid continues to personally oversee Lisan.pk. Every Arabic translation is still reviewed by Mr. Zahid – an MA Arabic holder. He maintains a family-like tradition of service, treating every client's document with the utmost confidentiality, precision, and care. His signature on a translation represents strict adherence to linguistic precision and complete document review.
+                Mr. Zahid continues to personally oversee Lisan.pk&apos;s Arabic translation quality review. Every Arabic translation is reviewed for terminology, name consistency, and formatting accuracy before certification and delivery.
               </p>
             </div>
           </div>
@@ -289,9 +288,9 @@ export default function AboutPage() {
         <div className="container mx-auto px-4 max-w-[1280px]">
           <div className="bg-[#064E3B] rounded-[2.5rem] p-10 md:p-20 text-center text-white relative overflow-hidden shadow-2xl">
             <div className="relative z-10 max-w-4xl mx-auto">
-              <h2 className="text-3xl md:text-5xl font-bold mb-6 font-serif">Trust 40 Years of Excellence</h2>
+              <h2 className="text-3xl md:text-5xl font-bold mb-6 font-serif">Request a Document-Specific Quote</h2>
               <p className="text-xl text-emerald-50 mb-12 leading-relaxed max-w-3xl mx-auto font-sans">
-                Don't risk visa rejections or delays with unverified translators. Partner with the most trusted name in certified Arabic translation in Pakistan.
+                Share clear scans and your destination authority&apos;s instructions so we can confirm scope, format, and pricing before work begins.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-6 font-sans">
               <Link href="/contact" className="w-full sm:w-auto">

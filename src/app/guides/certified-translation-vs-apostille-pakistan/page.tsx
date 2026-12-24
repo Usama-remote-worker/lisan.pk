@@ -521,7 +521,9 @@ export default function CertifiedTranslationVsApostilleGuidePage() {
 
 <p className="text-slate-700 leading-relaxed my-4 text-base sm:text-lg">LISAN.PK can quote for translation and advise what information to verify with the competent authority. We <strong>cannot grant government apostilles, certify an academic qualification&apos;s equivalence, or guarantee acceptance by an embassy</strong>.</p>
 
-<p className="text-slate-700 leading-relaxed my-4 text-base sm:text-lg"><strong>__LINK_TOKEN_0__</strong> · <strong>__LINK_TOKEN_1__</strong> · <strong>__LINK_TOKEN_2__</strong></p>
+<p className="text-slate-700 leading-relaxed my-4 text-base sm:text-lg">
+  <Link href="/contact" className="font-semibold text-emerald-800 hover:text-emerald-950 underline decoration-emerald-500/30">Request a translation quote</Link> · <Link href="/services/translation/academic-degree-transcript" className="font-semibold text-emerald-800 hover:text-emerald-950 underline decoration-emerald-500/30">Academic document translation</Link> · <Link href="/services/translation/nikah-nama-marriage-certificate" className="font-semibold text-emerald-800 hover:text-emerald-950 underline decoration-emerald-500/30">Nikah Nama / MRC translation</Link>
+</p>
 
 <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold font-serif text-slate-900 mt-12 mb-5 pt-6 border-t border-slate-200/80 not-prose">Frequently asked questions</h2>
 

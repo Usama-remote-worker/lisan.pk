@@ -196,7 +196,7 @@ export default async function UniversityPage({ params }: PageProps) {
                         <div className="p-8 bg-slate-900 text-white rounded-[2rem] shadow-2xl">
                             <h3 className="text-2xl font-bold mb-4 font-serif text-emerald-400">How Lisan.pk Helps</h3>
                             <p className="text-slate-400 mb-8 leading-relaxed text-sm">
-                                We provide university-specific translation bundles that match the exact portal requirements of {university.name}. 100% acceptance guaranteed.
+                                We prepare document translation sets aligned with the published submission guidelines of {university.name}. Final admission and verification decisions rest with the university.
                             </p>
                             <ul className="space-y-3 mb-8 text-sm">
                                 {["Portal-ready PDF scans", "Certified Arabic stamps & signature", "MA Arabic expert proofreading", "Same-day priority service", "All document types covered"].map((item) => (

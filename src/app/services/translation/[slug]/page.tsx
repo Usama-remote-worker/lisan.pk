@@ -9,8 +9,8 @@ const serviceData = {
         title: "Certified Arabic Translation Services in Pakistan | Lisan.pk",
         h1: "Official Arabic Translation & Attestation Support",
         description: "Professional Arabic translation for Saudi & Gulf visas. MOFA & embassy certified translation services in Lahore, Karachi & Islamabad.",
-        content: "Lisan.pk has been the premier choice for Arabic translation in Pakistan for over 40 years. Our certified Arabic translations are meticulously formatted and stamped, meeting the documentation standards of the Saudi Embassy, UAE Embassy, MOFA, and Gulf consulates. We specialize in translating all types of documents including legal, academic, commercial, and personal records into legally recognized Arabic.",
-        features: ["Saudi Embassy Recognized", "MOFA Compliant", "40+ Years Legacy", "Same-Day Delivery Available"],
+        content: "Lisan.pk provides certified Arabic translation services across Pakistan for legal, academic, commercial, and personal records. Our Arabic translations are formatted with signed accuracy declarations tailored to the stated documentation instructions of universities, employers, and receiving authorities.",
+        features: ["Signed Accuracy Certificate", "MOFA Preparation Guidance", "MA Arabic Review", "Digital & Courier Delivery"],
         checklist: ["Original English/Urdu Document", "Passport Copy for name spellings", "CNIC Copy"],
         faqs: [
             { q: "Is this translation valid for Saudi work visas?", a: "Yes, our certified translations are recognized by the Saudi Embassy and Cultural Attaché for all visa categories." },
@@ -44,9 +44,9 @@ const serviceData = {
     "legal-translation": {
         title: "Certified Legal Translation Services Pakistan | Lisan.pk",
         h1: "Certified Legal Translation | Contracts, Power of Attorney & Court Docs",
-        description: "Professional legal translation services in Pakistan. Recognized translations for contracts, court documents, and affidavits by sworn translators.",
-        content: "Legal documentation requires absolute precision and knowledge of jurisprudence. Lisan.pk offers certified legal translation services for partnership deeds, lease agreements, powers of attorney, birth/marriage certificates, and judicial records. Handled by legal experts and officially stamped, guaranteeing admissibility in courts locally and internationally.",
-        features: ["Sworn Translators", "Legal Terminology Experts", "Strict Confidentiality", "Notarization Available"],
+        description: "Professional legal translation services in Pakistan for contracts, court documents, and affidavits with signed accuracy declarations.",
+        content: "Legal documentation requires careful terminology and attention to detail. Lisan.pk offers certified legal translation services for partnership deeds, lease agreements, powers of attorney, birth/marriage certificates, and judicial records, accompanied by a signed accuracy statement. Confirm any court-specific notarization or authentication requirements with the receiving body.",
+        features: ["Certified Legal Translators", "Legal Terminology Experts", "Strict Confidentiality", "Notarization Guidance"],
         checklist: ["Original Legal Agreement/Document", "Identities of contracting parties", "Authorized signatory details"],
         faqs: [
             { q: "Are your translations accepted in local courts?", a: "Yes, our certified translations are stamped and registered, making them fully admissible in Pakistani courts and official government registries." },
@@ -83,7 +83,7 @@ const serviceData = {
         h1: "Certified Police Character Certificate Translation",
         description: "Official Arabic & English translation of Police Character Certificates. Required for Saudi, UAE, Qatar work visas, and global immigration.",
         content: "A Police Character Certificate (PCC) or Police Clearance Certificate is a mandatory legal requirement for most work visas, residency permits, and immigration applications worldwide. It proves your clean criminal record. We provide highly accurate, certified translations of PCCs issued by local police departments or regional offices across Pakistan. Our translations accurately convey legal terminologies and clearance statuses, ensuring they are instantly recognized and accepted by all major embassies, consulates, and border agencies.",
-        features: ["Embassy Certified for Visas", "24-Hour Express Delivery", "Legal Validity Guaranteed", "Accurate Police Terminology", "Matches Original Layout"],
+        features: ["Visa-Ready Formatting", "Fast Turnaround", "Accurate Legal Terminology", "Accurate Police Terminology", "Matches Original Layout"],
         checklist: ["Original Police Character Certificate", "Passport copy for name matching", "CNIC copy", "Purpose of translation (Country/Visa type)"],
         faqs: [
             { q: "Is this translation valid for Saudi work visas?", a: "Yes, our certified translations are recognized and accepted by the Saudi Embassy, MOFA, and Cultural Attaché for all visa categories." },
@@ -96,7 +96,7 @@ const serviceData = {
         h1: "Certified Divorce Certificate & Legal Deeds Translation",
         description: "Legal translation of divorce certificates and effectiveness deeds for official record updates and immigration. Accepted by embassies globally.",
         content: "When updating your marital status for immigration, legal records, or a new marriage abroad, a certified translation of your Divorce Certificate (Talaq Nama) or Certificate of Effectiveness is strictly required. We provide precise, legally sound translations of family court judgments, arbitration council certificates, and NADRA divorce registration certificates. Our legal translators ensure that all judicial terminologies, dates of effectiveness, and party details are translated with absolute accuracy for foreign legal systems.",
-        features: ["Legal Terminology Experts", "NADRA & Court Format Matching", "Embassy & MOFA Accepted", "Absolute Confidentiality", "Sworn Translators"],
+        features: ["Legal Terminology Experts", "NADRA & Court Format Matching", "Signed Accuracy Declaration", "Absolute Confidentiality", "Certified Translators"],
         checklist: ["Original Divorce Certificate / Court Order", "Passport copies of the applicant", "CNIC copies for verification"],
         faqs: [
             { q: "Is the translation of a local Union Council certificate accepted abroad?", a: "Yes, provided it is a legally issued document and our certified translation accompanies it, it is fully accepted by foreign courts and immigration bodies." },
@@ -120,9 +120,9 @@ const serviceData = {
     "legal-document-translation": {
         title: "Certified Legal Document Translation | Lisan.pk",
         h1: "Certified Legal Translation for Court Cases & Affidavits",
-        description: "Professional translation for court judgments, power of attorney, affidavits, and legal agreements. Sworn translation services.",
-        content: "Legal proceedings and international business operations demand flawlessly translated documents. Lisan.pk provides sworn and certified translations for a wide spectrum of legal documents, including Power of Attorney, Affidavits, Court Judgments, FIRs, Corporate Agreements, and Partnership Deeds. Our legal translators possess deep expertise in both Pakistani jurisprudence and international law, ensuring that every clause and legal nuance is perfectly preserved and legally binding in the target language.",
-        features: ["Sworn Legal Translators", "Court Judgment Specialists", "Notarization Support", "Corporate Law Expertise", "100% Confidentiality"],
+        description: "Professional certified translation for court judgments, power of attorney, affidavits, and legal agreements.",
+        content: "Legal proceedings and international transactions require carefully translated documents. Lisan.pk provides certified translations with signed accuracy declarations for Power of Attorney, Affidavits, Court Judgments, FIRs, Corporate Agreements, and Partnership Deeds. Final admissibility and any notarization or legalisation steps depend on the receiving court or authority.",
+        features: ["Certified Legal Translators", "Court Judgment Specialists", "Notarization Guidance", "Corporate Law Expertise", "Strict Confidentiality"],
         checklist: ["Original Legal Document / Court Order", "ID copies of involved parties", "Signatory verification details"],
         faqs: [
             { q: "Are your translations admissible in international courts?", a: "Yes, our certified and sworn translations are accompanied by an official declaration, making them admissible in foreign courts and arbitration panels." },
@@ -262,7 +262,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                         {/* Main Content */}
                         <div className="md:col-span-2 space-y-12">
                             <div className="prose prose-slate max-w-none">
-                                <h1 className="text-3xl font-extrabold text-slate-900 mb-6 font-serif">{data.h1}</h1>
+                                <h2 className="text-3xl font-extrabold text-slate-900 mb-6 font-serif">{data.h1}</h2>
                                 <p className="text-lg text-slate-600 leading-relaxed mb-8">
                                     {data.content}
                                 </p>
@@ -357,11 +357,11 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                                     </Link>
                                 </div>
                                 <div className="mt-8 pt-8 border-t border-slate-100 text-center font-sans">
-                                    <p className="text-sm text-slate-500 italic mb-4">"Trusted by 50,000+ clients over 40 years."</p>
+                                    <p className="text-sm text-slate-500 italic mb-4">Reviewed and formatted to your receiving authority&apos;s stated translation guidelines.</p>
                                     <div className="flex justify-center gap-4">
                                         <div className="text-center">
-                                            <div className="font-bold text-emerald-800">4.9/5</div>
-                                            <div className="text-[10px] uppercase text-slate-400 font-bold">Google Rating</div>
+                                            <div className="font-bold text-emerald-800">Verified</div>
+                                            <div className="text-[10px] uppercase text-slate-400 font-bold">Accuracy Check</div>
                                         </div>
                                         <div className="text-center">
                                             <div className="font-bold text-emerald-800">Certified</div>

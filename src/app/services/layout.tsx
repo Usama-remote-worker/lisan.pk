@@ -2,7 +2,7 @@ import { Metadata } from "next"
 
 export const metadata: Metadata = {
     title: "Expert Arabic Translation & Embassy Attestation Services",
-    description: "Verified Arabic Translation, MOFA Attestation, and HEC Degree Verification services. Trusted by 100k+ clients for Saudi Embassy & Gulf document legalization.",
+    description: "Certified Arabic, English, and Urdu document translation with MOFA and HEC preparation guidance across Pakistan.",
 }
 
 

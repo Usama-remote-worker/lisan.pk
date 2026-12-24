@@ -57,7 +57,7 @@ const faqData = [
   { q: "Do you provide hard-copy certified translations by mail?", a: "Yes. We can courier hard copies with wet-ink signatures to addresses in Pakistan and internationally." },
   { q: "Can I get a certified translation for a K-1 visa?", a: "Yes. We regularly translate birth certificates, police clearances, and civil status documents for K-1 fiancé visa petitions." },
   { q: "What format does the USCIS certified translation need to be in?", a: "The translation must mirror the original document's format as closely as possible and include a signed certification statement on the translator's letterhead." },
-  { q: "Is Lisan.pk recognized for USCIS translations?", a: "Lisan.pk has 40+ years of experience in certified translation. Our translations include a proper certification statement that fully meets USCIS requirements." },
+  { q: "Is Lisan.pk recognized for USCIS translations?", a: "USCIS does not accredit private agencies. Under 8 CFR 103.2(b)(3), any competent translator may certify a full English translation; our translations include a signed certification of completeness, accuracy, and competence." },
 ]
 
 const structuredData = {

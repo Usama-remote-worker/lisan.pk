@@ -176,7 +176,7 @@ export function ContactForm() {
         </div>
       )}
 
-      <form onSubmit={handleSubmit} className="space-y-6">
+      <form onSubmit={handleSubmit} data-track-manual="true" className="space-y-6">
         {/* Contact and identity fields */}
         <div className="space-y-4">
           <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider border-b border-slate-100 pb-1">

@@ -54,7 +54,7 @@ export function TestimonialSection() {
                     <div className="text-center mb-16">
                         <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-6 font-serif tracking-tight">Success Verified by Results</h2>
                         <p className="text-slate-500 text-lg max-w-2xl mx-auto">
-                            Join 100,000+ satisfied clients. We don't just translate; we ensure your documents are portal-ready and embassy-approved.
+                            Review sample document layouts and feedback from students and professionals across Pakistan. Final acceptance always rests with the receiving authority.
                         </p>
                     </div>
                 </ScrollReveal>

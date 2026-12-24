@@ -56,10 +56,9 @@ export default async function TurkeyUniversityPage({ params }: PageProps) {
         "@id": "https://www.lisan.pk#organization",
         "name": "Lisan.pk",
         "url": "https://www.lisan.pk",
-        "description": "Pakistan's most trusted Arabic translation and international education consultancy. 40+ years of expertise led by MA Arabic & Islamiyat qualified founder.",
+        "description": "Independent certified document translation and international education guidance platform in Pakistan.",
         "telephone": "+923288155866",
         "email": "lisan.pk.services@gmail.com",
-        "foundingDate": "1984",
         "founder": {
             "@type": "Person",
             "name": "Muhammad Iftikhar Zahid",

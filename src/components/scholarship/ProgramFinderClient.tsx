@@ -207,9 +207,9 @@ export function ProgramFinderClient() {
             </button>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight">
             Saudi Fully Funded Scholarship Program Finder 2026/27
-          </h1>
+          </h2>
 
           <p className="text-slate-200 text-base sm:text-lg max-w-3xl leading-relaxed mb-6">
             Search verified fully funded Bachelor’s, Master’s and PhD programs across top Saudi public universities by university, field, language, gender and applicant type.

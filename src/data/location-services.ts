@@ -477,7 +477,7 @@ export const services: Record<string, ServiceData> = {
             "Madinah portal optimized",
             "All-in-one document set",
             "Verified by Arabic scholars",
-            "100% acceptance guarantee"
+            "Signed accuracy declarations included"
         ]
     },
     "ksu-admission-set": {

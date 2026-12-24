@@ -1,7 +1,7 @@
 const features = [
     {
-        title: "Over 4 Decades",
-        description: "Unmatched expertise in legal and academic Arabic translation since 1980.",
+        title: "Qualified Linguists",
+        description: "Arabic, English, and Urdu document translations reviewed by MA-qualified specialists.",
     },
     {
         title: "Fast Turnaround",
@@ -25,7 +25,7 @@ export function WhyChooseUs() {
             <div className="container mx-auto px-4 max-w-7xl">
                 <ScrollReveal>
                     <div className="text-center mb-16">
-                        <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-6 font-serif tracking-tight">Why Authorities Trust Lisan.pk</h2>
+                        <h2 className="text-3xl md:text-5xl font-bold text-slate-900 mb-6 font-serif tracking-tight">Why Applicants Choose Lisan.pk</h2>
                         <div className="w-20 h-1.5 bg-emerald-600 mx-auto rounded-full"></div>
                     </div>
                 </ScrollReveal>

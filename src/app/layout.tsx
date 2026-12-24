@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     default: "Certified Arabic Translation & Attestation Pakistan | Lisan.pk",
     template: "%s | Lisan.pk"
   },
-  description: "40+ years of certified Arabic translation & attestation in Pakistan. Trusted by Saudi & UAE embassies. Fast doorstep delivery nationwide. 100% acceptance.",
+  description: "Certified Arabic, English, Urdu, and Turkish document translation and attestation guidance in Pakistan. Online quotes and nationwide delivery.",
   authors: [{ name: "Lisan.pk Team" }],
   creator: "Lisan.pk",
   publisher: "Lisan.pk",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title: "Lisan.pk | Certified Arabic Translation & Attestation",
-    description: "Expert Arabic translation and document attestation services in Pakistan. Recognized by all major embassies.",
+    description: "Certified Arabic, English, and Urdu document translation and attestation preparation guidance in Pakistan.",
     url: 'https://www.lisan.pk',
     siteName: 'Lisan.pk',
     locale: 'en_US',

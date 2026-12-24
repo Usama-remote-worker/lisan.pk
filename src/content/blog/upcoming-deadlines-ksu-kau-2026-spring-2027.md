@@ -1,5 +1,6 @@
 ---
 title: "KSU & KAU 2027 Admission Deadlines: Official Updates"
+h1: "King Saud & King Abdulaziz University 2027 Admissions: Confirmed Dates and Next Application Updates"
 date: "2026-05-02"
 modifiedDate: "2026-11-03"
 updated: "2026-11-03"
@@ -36,8 +37,6 @@ howTo:
     - name: "Confirm Translation & Attestation Rules"
       text: "If the receiving authority explicitly needs translation, confirm accepted language and certification wording before paying."
 ---
-
-# King Saud & King Abdulaziz University 2027 Admissions: Confirmed Dates and Next Application Updates
 
 *Last fact-checked: 3 November 2026 | Applies to international applicants, including students from Pakistan*
 
@@ -174,29 +173,29 @@ Have questions about eligibility, university options, document attestation, medi
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## What is the King Abdulaziz University scholarship 2027 last date?
+### What is the King Abdulaziz University scholarship 2027 last date?
 For the officially announced 2026/27 second-semester platform cycle, the deadline was 6 October 2026. A separate deadline for a subsequent 2027/28 international scholarship cycle was not confirmed in the official sources reviewed on 3 November 2026. Check KAU's own announcements rather than using an estimated date.
 
-## When should I apply to King Saud University for 2027?
+### When should I apply to King Saud University for 2027?
 Apply only during the published application period for your exact KSU program and route. KSU directs non-resident scholarship applicants to Study in Saudi; the official academic calendar does not itself establish an application window.
 
-## Are spring 2027 admissions open for Pakistani students right now?
+### Are spring 2027 admissions open for Pakistani students right now?
 The official Study in Saudi 16 September–6 October 2026 platform window has ended. We cannot confirm a new KSU or KAU international-scholarship round open as of 3 November 2026 from the official sources listed here. A specialized program could have a different route, so verify the relevant official notice before drawing a conclusion.
 
-## Does a January 2027 semester start mean I can apply in December 2026?
+### Does a January 2027 semester start mean I can apply in December 2026?
 No. Semester start and application deadline are separate dates. KSU begins its second semester on 10 January 2027 and KAU on 17 January 2027; neither calendar entry establishes a December 2026 application period.
 
-## Do I need certified Arabic translations for every KSU or KAU application?
+### Do I need certified Arabic translations for every KSU or KAU application?
 Not necessarily. The required document language and translation format depend on the specific program and receiving authority. Check the official instructions first. LISAN can help prepare translations when they are actually required; a translation service cannot guarantee university acceptance.
 
-## Can I submit documents after the deadline?
+### Can I submit documents after the deadline?
 Do not assume that late uploads or revisions are accepted. Follow the specific portal instructions and the university's published rules. The [Study in Saudi FAQ](https://studyinsaudi.sa/en/Faq) explains that several application fields cannot be changed after submission.
 
 ---
 
-# Related Saudi Scholarship Guides & Resources
+## Related Saudi Scholarship Guides & Resources
 
 Explore our comprehensive guides to navigate the complete Study in Saudi application, admission, and visa process:
 

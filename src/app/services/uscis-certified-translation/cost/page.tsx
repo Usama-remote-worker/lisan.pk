@@ -99,7 +99,7 @@ export default function CostPage() {
               USCIS Certified Translation <span className="text-emerald-400">Cost & Pricing</span>
             </h1>
             <p className="text-lg text-emerald-50/80 leading-relaxed mb-8">
-              Certified document translations from $15–$20 per page. 100% acceptance guaranteed for immigration, visa, and green card applications.
+              Certified document translations quoted transparently by document scope and page count, formatted to meet USCIS 8 CFR 103.2(b)(3) certification rules.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contact" target="_blank"

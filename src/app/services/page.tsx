@@ -25,7 +25,7 @@ export default function ServicesPage() {
                         "@type": "Organization",
                         "name": "Lisan.pk"
                     },
-                    "description": "Certified and fast translation services in Pakistan. Specialist in document, legal, and website translation with 40+ years experience."
+                    "description": "Certified document translation services in Pakistan for academic, civil, legal, and commercial records."
                 }}
             />
 
@@ -42,7 +42,7 @@ export default function ServicesPage() {
                         Professional <span className="text-emerald-400 italic">Translation</span> Excellence
                     </h1>
                     <p className="text-xl text-emerald-50/70 mb-12 max-w-3xl mx-auto leading-relaxed font-medium font-sans">
-                        Accurate, legally recognized, and embassy-approved translation services. From birth certificates to complex legal contracts, we deliver precision in 50+ languages.
+                        Accurate, certified document translation services prepared to match your receiving authority&apos;s stated format and language requirements.
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
                         <Link href="/contact" target="_blank">

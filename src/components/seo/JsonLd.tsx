@@ -38,7 +38,7 @@ export function generateLocalBusinessSchema(city: string, description: string, u
             "@type": "Organization",
             "name": "Lisan.pk",
             "url": "https://www.lisan.pk",
-            "description": "Pakistan's leading certified Arabic and English document translation service with 40+ years of legal and embassy accreditation."
+            "description": "Private certified Arabic, English, and Urdu document translation service in Pakistan."
         }
     }
 }

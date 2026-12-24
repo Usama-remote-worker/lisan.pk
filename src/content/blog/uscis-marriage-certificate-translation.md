@@ -1,5 +1,6 @@
 ---
 title: "Nikah Nama Translation for NVC & USCIS (2026): MRC Checklist | LISAN.PK"
+h1: "Nikah Nama English Translation for NVC and USCIS (2026): Pakistan Marriage Documents Explained"
 date: "2026-06-12"
 lastModified: "2026-11-05"
 summary: "Applying for a U.S. spouse visa from Pakistan? Learn when to provide your Urdu Nikah Nama, certified English translation and MRC for USCIS, NVC and Islamabad."
@@ -8,8 +9,6 @@ author: "LISAN.PK Editorial Team"
 readingTime: "12 min"
 published: true
 ---
-
-# Nikah Nama English Translation for NVC and USCIS (2026): Pakistan Marriage Documents Explained
 
 **For a Pakistani marriage-based U.S. immigration case, prepare your official Marriage Registration Certificate (MRC) and, when the application or consular instructions call for it, your Urdu Nikah Nama with a complete certified English translation.** USCIS, the National Visa Center (NVC), and the U.S. Embassy in Islamabad handle documents at different stages, so there is **no single three-document rule that automatically applies to every case**. The safest approach is to check your filing stage and bring the marriage records requested for that stage. [Sources: U.S. Department of State — Pakistan Reciprocity; USCIS I-130 Instructions; U.S. Embassy Islamabad.]
 

@@ -76,19 +76,15 @@ export function Testimonials() {
                 <div className="flex flex-col lg:flex-row justify-between items-end mb-16 gap-8">
                     <div className="max-w-2xl">
                         <div className="inline-flex items-center gap-3 mb-6">
-                            <div className="flex items-center gap-1 text-emerald-600 font-bold text-xl font-serif">
-                                4.9
-                            </div>
-                            <div className="w-1 h-1 rounded-full bg-slate-300"></div>
-                            <div className="text-slate-400 font-bold uppercase tracking-widest text-[10px]">
-                                Verified Google Reviews
+                            <div className="text-emerald-700 font-bold uppercase tracking-widest text-xs">
+                                Client Feedback
                             </div>
                         </div>
                         <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900 mb-6 font-serif">
                             Trusted by Students & Professionals
                         </h2>
                         <p className="text-lg text-slate-600 leading-relaxed">
-                            Over 40 years of building trust through precision and reliability. Here is what our clients say about our institutional service standards.
+                            Read feedback from students and professionals who used our certified translation and document-preparation services across Pakistan.
                         </p>
                     </div>
                     

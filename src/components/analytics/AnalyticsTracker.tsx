@@ -91,8 +91,12 @@ export function AnalyticsTracker() {
       }
     };
 
-    // 2. Global Form Submission Tracking
-    const handleGlobalSubmit = (_e: Event) => {
+    // 2. Global Form Submission Tracking (skip forms that fire tracking manually after verified server response)
+    const handleGlobalSubmit = (e: Event) => {
+      const form = e.target as HTMLFormElement | null;
+      if (form && form.getAttribute("data-track-manual") === "true") {
+        return;
+      }
       trackLeadEvent("form");
     };
 

@@ -1,6 +1,6 @@
 ---
-title: "Saudi Scholarship Required Documents 2026?27: Pakistan Checklist, HEC, IBCC & Apostille | LISAN.PK"
-h1: "Saudi Scholarship Required Documents 2026?27: Complete Checklist for Pakistani Students"
+title: "Saudi Scholarship Required Documents 2026–27: Pakistan Checklist, HEC, IBCC & Apostille | LISAN.PK"
+h1: "Saudi Scholarship Required Documents 2026–27: Complete Checklist for Pakistani Students"
 date: "2026-04-26"
 lastModified: "2026-11-05"
 summary: "Saudi scholarship documents for Pakistani applicants: passport, Matric/FSc, degrees, transcripts, references, medical report, HEC/IBCC, MOFA Apostille and translation rules."

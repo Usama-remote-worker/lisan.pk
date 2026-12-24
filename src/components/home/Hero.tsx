@@ -30,7 +30,7 @@ export function Hero() {
                         transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] as any }}
                         className="text-5xl font-bold tracking-tight text-slate-900 sm:text-6xl lg:text-8xl mb-8 font-sans leading-none"
                     >
-                        Pakistan’s #1 <br />
+                        Certified Document <br />
                         <span className="text-emerald-600">Translation Services</span>
                     </motion.h1>
 

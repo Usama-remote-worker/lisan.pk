@@ -207,7 +207,7 @@ export default async function LocationPage({ params }: PageProps) {
                             <div className="prose prose-slate prose-lg max-w-none">
                                 <h2 className="text-4xl font-bold text-slate-900 font-serif leading-tight">Expert Document Legalization for {cityData.name} Clients</h2>
                                 <p className="text-slate-600">
-                                    Residents of {cityData.name} no longer need to travel to Islamabad or Lahore for high-quality translation and attestation. Lisan.pk brings 40+ years of expertise directly to your doorstep. We handle everything from <span className="font-bold text-slate-900">HEC degree verification</span> to <span className="font-bold text-slate-900">Saudi Embassy attestation</span> with secure courier support.
+                                    Residents of {cityData.name} no longer need to travel to Islamabad or Lahore for certified translation and attestation preparation. Lisan.pk provides online review and nationwide courier support for <span className="font-bold text-slate-900">HEC degree verification</span>, <span className="font-bold text-slate-900">MOFA apostille preparation</span>, and destination-specific document translation.
                                 </p>
 
                                 <div className="grid md:grid-cols-2 gap-8 my-12">
@@ -345,10 +345,10 @@ export default async function LocationPage({ params }: PageProps) {
                                 <h4 className="font-bold mb-4 text-emerald-400 uppercase tracking-widest text-xs">Trust Indicators</h4>
                                 <ul className="space-y-4">
                                     {[
-                                        "40+ Years of Excellence",
-                                        "Official Embassy Standard",
-                                        "Certified Arabic Experts",
-                                        "Verified Legal Stamps"
+                                        "MA-Qualified Oversight",
+                                        "Signed Accuracy Declarations",
+                                        "Certified Arabic & English Experts",
+                                        "Document-Specific Formatting"
                                     ].map(t => (
                                         <li key={t} className="flex items-center gap-3 text-sm font-bold">
                                             <span className="text-emerald-400 font-extrabold">✓</span> {t}

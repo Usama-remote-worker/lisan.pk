@@ -467,9 +467,9 @@ export default function UKVICertifiedTranslationPage() {
                   <ShieldCheck className="w-8 h-8 text-blue-600" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-bold text-slate-900 mb-1">100% Acceptance Guarantee</h4>
+                  <h4 className="text-xl font-bold text-slate-900 mb-1">Home Office Formatting &amp; Quality Review</h4>
                   <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-                    Lisan.pk undergoes a strict multi-step QA process. We guarantee that every single Home Office requirement is rigorously met, ensuring zero rejections due to translation errors.
+                    Every translation undergoes multi-step proofreading against UKVI supporting-document guidelines and includes a signed statement of accuracy. Final visa and document acceptance decisions remain with the UK Home Office.
                   </p>
                 </div>
               </div>

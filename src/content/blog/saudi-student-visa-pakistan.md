@@ -1,5 +1,6 @@
 ---
 title: "Saudi Student Visa for Pakistani Students 2026/27: Complete Process"
+h1: "Saudi Student Visa for Pakistani Students 2026/27: From Scholarship Acceptance to Visa & Travel"
 date: "2026-11-03"
 summary: "Complete Saudi student visa process for Pakistani students in 2026/27. Learn what happens after scholarship acceptance, Study in Saudi visa form, passport, medical, insurance, visa processing and travel."
 category: "Visa Guides"
@@ -95,31 +96,30 @@ howTo:
       text: "Report to university campus for ID issuance, housing registration, and residence permit formalities."
 ---
 
-# Saudi Student Visa for Pakistani Students 2026/27: From Scholarship Acceptance to Visa & Travel
 
 A Pakistani student normally begins the Saudi educational-visa stage after receiving final acceptance from the Saudi educational institution. For Study in Saudi applicants, the official student manual says the educational-visa information is completed upon final acceptance, while Saudi Arabia's Ministry of Foreign Affairs states that the study-visa request is initiated by the Saudi educational institution for a person outside the Kingdom.
 
 In simple terms:
 
-# **Scholarship Application**
+**Scholarship Application**
 ↓
-# **University Review**
+**University Review**
 ↓
-# **University Approval**
+**University Approval**
 ↓
-# **Ministry / Final Processing**
+**Ministry / Final Processing**
 ↓
-# **Final Acceptance**
+**Final Acceptance**
 ↓
-# **Study in Saudi Visa Information**
+**Study in Saudi Visa Information**
 ↓
-# **Saudi Institutional / Visa Processing**
+**Saudi Institutional / Visa Processing**
 ↓
-# **Medical, Insurance & Other Requirements**
+**Medical, Insurance & Other Requirements**
 ↓
-# **Visa Issuance**
+**Visa Issuance**
 ↓
-# **Travel to Saudi Arabia**
+**Travel to Saudi Arabia**
 
 Do not treat:
 
@@ -135,7 +135,7 @@ This guide explains the complete process for a Pakistani student from scholarshi
 
 ---
 
-# Saudi Student Visa Pakistan: Quick Answer
+## Saudi Student Visa Pakistan: Quick Answer
 
 For a Pakistani student admitted to a long-term Saudi degree program such as a Bachelor's, Master's or PhD, the typical process is:
 
@@ -168,9 +168,9 @@ The exact order of some later steps can vary depending on the university and ins
 
 ---
 
-# What Type of Visa Does a Saudi Scholarship Student Need?
+## What Type of Visa Does a Saudi Scholarship Student Need?
 
-## Direct Answer
+### Direct Answer
 
 **Bachelor's, Master's and PhD students normally fall under Saudi Arabia's long-term educational visa because these are long-duration academic programs.**
 
@@ -189,9 +189,9 @@ For long-duration academic study or research, including degrees such as:
 
 ---
 
-# Saudi Long-Term Educational Visa Requirements
+## Saudi Long-Term Educational Visa Requirements
 
-## Direct Answer
+### Direct Answer
 
 **Study in Saudi currently lists several core conditions for the long-term educational visa, including a valid passport, university acceptance, financial support or guarantee, medical report, medical insurance and language proficiency.**
 
@@ -209,9 +209,9 @@ Applicants studying the Arabic language are exempt from the language-proficiency
 
 ---
 
-# Does a Fully Funded Scholarship Satisfy the Financial Requirement?
+## Does a Fully Funded Scholarship Satisfy the Financial Requirement?
 
-## Direct Answer
+### Direct Answer
 
 **A scholarship or financial guarantee may satisfy the educational visa's financial-support requirement, depending on the official award and instructions issued for the student.**
 
@@ -227,9 +227,9 @@ However:
 
 ---
 
-# Step 1: Receive Final Acceptance
+## Step 1: Receive Final Acceptance
 
-## Direct Answer
+### Direct Answer
 
 **Do not begin the Study in Saudi educational-visa form merely because your scholarship application shows Submitted or Under Process.**
 
@@ -237,25 +237,25 @@ The official Study in Saudi student manual says educational-visa information is 
 
 Therefore, the important progression is:
 
-# **Submitted**
+**Submitted**
 ↓
-# **University Review**
+**University Review**
 ↓
-# **University Approval**
+**University Approval**
 ↓
-# **Ministry / Official Processing**
+**Ministry / Official Processing**
 ↓
-# **Final Acceptance**
+**Final Acceptance**
 ↓
-# **Visa Stage**
+**Visa Stage**
 
 The exact status text inside your account should take priority over terminology used in WhatsApp or Facebook groups.
 
 ---
 
-# Is University Approval the Same as Final Acceptance?
+## Is University Approval the Same as Final Acceptance?
 
-## Direct Answer
+### Direct Answer
 
 **Not necessarily.**
 
@@ -274,17 +274,17 @@ Do not buy a flight ticket merely because someone tells you: "Your university ap
 
 ---
 
-# Step 2: Open the Educational Visa Section in Study in Saudi
+## Step 2: Open the Educational Visa Section in Study in Saudi
 
 After final acceptance, the official student manual directs applicable students to:
 
-# **My Services** → **My Applications** → **Select Application Number** → **Visa Information**
+**My Services** → **My Applications** → **Select Application Number** → **Visa Information**
 
 The student then completes the required educational-visa information.
 
 ---
 
-# What Information Is Entered in the Study in Saudi Visa Form?
+## What Information Is Entered in the Study in Saudi Visa Form?
 
 The official Study in Saudi manual shows the educational-visa stage involving:
 - visa information,
@@ -296,9 +296,9 @@ The exact fields shown in the live system should always take priority because th
 
 ---
 
-# What Happens After I Submit the Study in Saudi Visa Information?
+## What Happens After I Submit the Study in Saudi Visa Information?
 
-## Direct Answer
+### Direct Answer
 
 **The visa information is sent to the university where you have been accepted.**
 
@@ -310,9 +310,9 @@ This is an important point:
 
 ---
 
-# Step 3: The Saudi Educational Institution Handles the Institutional Visa Request
+## Step 3: The Saudi Educational Institution Handles the Institutional Visa Request
 
-## Direct Answer
+### Direct Answer
 
 **Saudi MOFA defines the study-visa request as a service used by a Saudi educational institution to request a person from outside Saudi Arabia for study.**
 
@@ -323,7 +323,7 @@ The Saudi educational institution is involved in the official request/processing
 
 ---
 
-# Why This Matters for Pakistani Students
+## Why This Matters for Pakistani Students
 
 Many Pakistani applicants ask: *"Where do I apply for my Saudi student visa?"*
 
@@ -339,9 +339,9 @@ Do not start paying agents for a "student visa application" before the universit
 
 ---
 
-# Step 4: Check Your Passport
+## Step 4: Check Your Passport
 
-## Direct Answer
+### Direct Answer
 
 **Study in Saudi currently requires a passport with at least 6 months' validity from the intended date of entry to Saudi Arabia.**
 
@@ -358,7 +358,7 @@ These details should match the information used in your academic application.
 
 ---
 
-# My Passport Will Expire Soon — What Should I Do?
+## My Passport Will Expire Soon — What Should I Do?
 
 If the passport will not satisfy the required validity period by your intended entry date, investigate renewal before final visa processing.
 
@@ -374,9 +374,9 @@ Follow official instructions on how the updated passport should be handled.
 
 ---
 
-# Step 5: Medical Examination
+## Step 5: Medical Examination
 
-## Direct Answer
+### Direct Answer
 
 **A medical report showing freedom from infectious diseases is an official requirement for Saudi Arabia's long-term educational visa.**
 
@@ -386,7 +386,7 @@ But:
 
 ---
 
-# Why Should I Wait Before Doing the Medical?
+## Why Should I Wait Before Doing the Medical?
 
 Medical certificates can have:
 - specific formats,
@@ -398,9 +398,9 @@ If you complete an unofficial medical too early, it may not be accepted when you
 
 ---
 
-# Is Wafid Used in Pakistan?
+## Is Wafid Used in Pakistan?
 
-## Direct Answer
+### Direct Answer
 
 **Pakistan is currently included in the Wafid program administered under the Gulf Health Council for people travelling to GCC states for work or residence.**
 
@@ -412,7 +412,7 @@ However:
 
 ---
 
-# How Does Wafid Appointment Booking Work?
+## How Does Wafid Appointment Booking Work?
 
 Where Wafid applies, its official process currently involves:
 1. Visit Wafid.
@@ -429,13 +429,13 @@ Wafid states that the medical center is assigned automatically based on the sele
 
 ---
 
-# Do Not Book the Medical Too Early
+## Do Not Book the Medical Too Early
 
 Wafid's regulations state that the medical certificate issued by accredited centers has a limited validity period for visa purposes. That is another reason to wait for the correct visa stage. A medical completed too early can expire before visa processing finishes.
 
 ---
 
-# What Does the Saudi Educational Visa Require Medically?
+## What Does the Saudi Educational Visa Require Medically?
 
 Study in Saudi requires a **medical report showing freedom from infectious diseases** for long-term educational visas.
 
@@ -443,9 +443,9 @@ The exact tests and approved medical process should be taken from your visa inst
 
 ---
 
-# Step 6: Medical Insurance
+## Step 6: Medical Insurance
 
-## Direct Answer
+### Direct Answer
 
 **Medical insurance is an official long-term educational-visa requirement.**
 
@@ -457,15 +457,15 @@ The university or official visa instructions may tell scholarship students how t
 
 ---
 
-# Is University Healthcare the Same as Visa Medical Insurance?
+## Is University Healthcare the Same as Visa Medical Insurance?
 
 Not necessarily. A scholarship may provide university healthcare and university medical services, while the visa process separately requires a compliant medical insurance document. Treat them as separate requirements unless your university explicitly tells you otherwise.
 
 ---
 
-# Step 7: Academic Document Authentication
+## Step 7: Academic Document Authentication
 
-## Direct Answer
+### Direct Answer
 
 **The exact academic documents that must be authenticated depend on the Saudi university and stage.**
 
@@ -490,9 +490,9 @@ Applying to Saudi universities requires precision in eligibility verification, d
 
 ---
 
-# Step 8: Complete Pakistan-Side Visa Procedures
+## Step 8: Complete Pakistan-Side Visa Procedures
 
-## Direct Answer
+### Direct Answer
 
 **After the Saudi institutional visa process reaches the appropriate stage, Pakistani students should follow the official visa-submission instructions issued for their case.**
 
@@ -506,7 +506,7 @@ This may involve:
 
 ---
 
-# Does Tasheer Handle Saudi Visa Applications?
+## Does Tasheer Handle Saudi Visa Applications?
 
 Tasheer is the Saudi Company for Visa and Travel Solutions and operates Saudi visa-service centers internationally. Its official services include:
 - checking application documents,
@@ -522,9 +522,9 @@ However, Pakistani educational-visa applicants should follow the provider/locati
 
 ---
 
-# Should I Go Directly to the Saudi Embassy?
+## Should I Go Directly to the Saudi Embassy?
 
-## Direct Answer
+### Direct Answer
 
 **Do not assume you need to walk directly into the Saudi Embassy to submit a student visa.**
 
@@ -532,7 +532,7 @@ Modern Saudi visa processes can involve electronic platforms, authorized service
 
 ---
 
-# Saudi Embassy in Pakistan — Official Contacts
+## Saudi Embassy in Pakistan — Official Contacts
 
 For official clarification where necessary:
 
@@ -548,7 +548,7 @@ For official clarification where necessary:
 
 ---
 
-# Step 9: Visa Processing
+## Step 9: Visa Processing
 
 After all required information and documents have been submitted, the application enters official visa processing.
 
@@ -561,9 +561,9 @@ Wait for the official result.
 
 ---
 
-# How Long Does a Saudi Student Visa Take?
+## How Long Does a Saudi Student Visa Take?
 
-## Direct Answer
+### Direct Answer
 
 **There is no responsible universal processing time that should be promised to every Pakistani student.**
 
@@ -578,9 +578,9 @@ Processing depends on:
 
 ---
 
-# Step 10: Check Your Visa After Issuance
+## Step 10: Check Your Visa After Issuance
 
-## Direct Answer
+### Direct Answer
 
 **Do not book travel before checking that the issued visa matches your passport and study route.**
 
@@ -597,19 +597,19 @@ If something is incorrect, resolve it before travelling. Use Saudi MOFA's offici
 
 ---
 
-# Step 11: Do Not Buy Your Ticket Too Early
+## Step 11: Do Not Buy Your Ticket Too Early
 
-## Direct Answer
+### Direct Answer
 
 **The safest time to finalize travel is after the visa is issued and your university reporting instructions are clear.**
 
 Use this sequence:
 
-# **Final Acceptance → Educational Visa Info → Visa Requirements → Visa Issued → Reporting Date Confirmed → Flight Confirmed → Ticket → Travel**
+**Final Acceptance → Educational Visa Info → Visa Requirements → Visa Issued → Reporting Date Confirmed → Flight Confirmed → Ticket → Travel**
 
 ---
 
-# Does the Saudi Scholarship Pay for the Flight?
+## Does the Saudi Scholarship Pay for the Flight?
 
 Many external Saudi scholarships include travel benefits, but the exact arrangement differs. Your university may:
 - issue the ticket,
@@ -621,7 +621,7 @@ Do not independently purchase a non-refundable ticket expecting automatic reimbu
 
 ---
 
-# Step 12: Confirm Your University Reporting Date
+## Step 12: Confirm Your University Reporting Date
 
 Before departure, confirm:
 - orientation date,
@@ -634,7 +634,7 @@ Before departure, confirm:
 
 ---
 
-# Step 13: Prepare Your Travel Folder
+## Step 13: Prepare Your Travel Folder
 
 Carry essential documents in your hand luggage:
 - passport,
@@ -652,15 +652,15 @@ Keep digital copies as backup. Do not place originals only in checked luggage.
 
 ---
 
-# Step 14: Travel to Saudi Arabia
+## Step 14: Travel to Saudi Arabia
 
 At entry, use the passport connected to your educational visa. Have your university admission, accommodation, and university contact details available if requested.
 
 ---
 
-# Step 15: Report to the University After Arrival
+## Step 15: Report to the University After Arrival
 
-## Direct Answer
+### Direct Answer
 
 **Entering Saudi Arabia does not complete the scholarship process. You still need to complete university onboarding.**
 
@@ -676,9 +676,9 @@ Formalities include original-document verification, academic registration, stude
 
 ---
 
-# Does a Saudi Educational Visa Require a Sponsor?
+## Does a Saudi Educational Visa Require a Sponsor?
 
-## Direct Answer
+### Direct Answer
 
 **Study in Saudi currently lists "no sponsor required" as one of the advantages of the educational visa.**
 
@@ -686,15 +686,15 @@ This is a significant feature of Saudi Arabia's newer educational-visa system de
 
 ---
 
-# Can International Students Bring Family Members?
+## Can International Students Bring Family Members?
 
 Study in Saudi currently lists the ability to bring dependants among the advantages of the educational visa. However, the student's scholarship, housing, dependent costs, insurance, and visa requirements must still be checked separately. Do not assume the university scholarship automatically pays all costs for the student's family.
 
 ---
 
-# Can Students Work on the Saudi Educational Visa?
+## Can Students Work on the Saudi Educational Visa?
 
-## Direct Answer
+### Direct Answer
 
 **Study in Saudi currently lists part-time work during study and full-time work during official vacations among the educational visa's advantages.**
 
@@ -702,7 +702,7 @@ It also lists practical training opportunities after graduation under the educat
 
 ---
 
-# Long-Term vs Short-Term Saudi Educational Visa
+## Long-Term vs Short-Term Saudi Educational Visa
 
 | Feature | Short-Term | Long-Term |
 |---|---|---|
@@ -720,7 +720,7 @@ It also lists practical training opportunities after graduation under the educat
 
 ---
 
-# Need Guidance on Your Saudi Visa or Post-Acceptance Process?
+## Need Guidance on Your Saudi Visa or Post-Acceptance Process?
 
 If your Saudi scholarship application has been accepted or is under process, and you need guidance on visa procedures, medical requirements, or certified translations:
 
@@ -733,89 +733,89 @@ If your Saudi scholarship application has been accepted or is under process, and
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## When does the Saudi student visa process start?
+### When does the Saudi student visa process start?
 After final acceptance. Study in Saudi's official student manual says applicable international students complete educational-visa information upon final acceptance.
 
-## Can I apply for the Saudi student visa before admission?
+### Can I apply for the Saudi student visa before admission?
 No normal scholarship applicant should treat the visa as an independent pre-admission process. University acceptance is one of the official educational-visa requirements.
 
-## Does the university apply for the Saudi student visa?
+### Does the university apply for the Saudi student visa?
 The Saudi MOFA visa platform describes the study-visa request as a service through which a Saudi educational institution requests a person from outside the Kingdom for study.
 
-## What do I do after final scholarship acceptance?
+### What do I do after final scholarship acceptance?
 Open your Study in Saudi application and follow the educational-visa information process when it becomes available.
 
-## Where is the visa form in Study in Saudi?
+### Where is the visa form in Study in Saudi?
 The official manual shows: **My Services → My Applications → Application Number → Visa Information**.
 
-## Does submitting the visa form mean my visa is approved?
+### Does submitting the visa form mean my visa is approved?
 No. It means your visa information has been submitted for further processing.
 
-## What visa do Bachelor's students need?
+### What visa do Bachelor's students need?
 Long-term educational visa.
 
-## What visa do Master's students need?
+### What visa do Master's students need?
 Long-term educational visa.
 
-## What visa do PhD students need?
+### What visa do PhD students need?
 Long-term educational visa.
 
-## How long is the Saudi long-term educational visa?
+### How long is the Saudi long-term educational visa?
 Study in Saudi currently states one year, renewable annually.
 
-## How old must I be?
+### How old must I be?
 Study in Saudi currently states at least 16 years old for the educational visa.
 
-## How much passport validity is required?
+### How much passport validity is required?
 At least six months from the intended date of entry.
 
-## Is a medical required?
+### Is a medical required?
 Yes. A medical report showing freedom from infectious diseases is currently listed as a long-term educational-visa requirement.
 
-## Is health insurance required?
+### Is health insurance required?
 Yes. Study in Saudi currently lists medical insurance among the long-term educational-visa conditions.
 
-## Should I do the medical immediately after scholarship acceptance?
+### Should I do the medical immediately after scholarship acceptance?
 Wait until you receive the correct medical/visa instructions so you use the approved process and avoid expiry.
 
-## Is Pakistan included in Wafid?
+### Is Pakistan included in Wafid?
 Yes. Wafid currently lists Pakistan among participating countries for its GCC medical-examination program. Use it only if your official visa instructions direct you to that route.
 
-## Can I choose any Wafid clinic?
+### Can I choose any Wafid clinic?
 Wafid states that the medical center is automatically assigned based on the selected country/city.
 
-## Does the scholarship satisfy the financial requirement?
+### Does the scholarship satisfy the financial requirement?
 A financial guarantee is accepted under the educational-visa conditions, so a qualifying scholarship/financial guarantee can be relevant. Follow your award instructions.
 
-## Do I need IELTS again for the visa?
+### Do I need IELTS again for the visa?
 The educational visa requires proof of proficiency in the language of study, except for Arabic-language students. Your university/admission documentation may establish how this requirement is satisfied.
 
-## Does a Saudi educational visa require a sponsor?
+### Does a Saudi educational visa require a sponsor?
 Study in Saudi lists no sponsor required as an advantage of the educational visa.
 
-## Can students work?
+### Can students work?
 Study in Saudi currently lists part-time work during study and full-time work during vacations among educational-visa advantages, subject to applicable rules.
 
-## Can students bring dependants?
+### Can students bring dependants?
 Study in Saudi lists bringing dependants among the visa's advantages, but costs and conditions should be checked separately.
 
-## Should I buy my ticket after university approval?
+### Should I buy my ticket after university approval?
 No. Wait for final acceptance, visa issuance and university travel instructions.
 
-## Can a consultant guarantee the student visa?
+### Can a consultant guarantee the student visa?
 No.
 
-## Can Pakistani students check their Saudi visa online?
+### Can Pakistani students check their Saudi visa online?
 Saudi MOFA provides an official online visa-search facility using application/passport information.
 
-## Where can I contact the Saudi Embassy in Pakistan?
+### Where can I contact the Saudi Embassy in Pakistan?
 The official Saudi Embassy website currently lists its embassy in Islamabad and consular office in Karachi, together with official contact information.
 
 ---
 
-# Saudi Student Visa Checklist for Pakistani Students
+## Saudi Student Visa Checklist for Pakistani Students
 
 Before travelling, confirm:
 
@@ -858,7 +858,7 @@ Only then should travel be finalized.
 
 ---
 
-# Related Saudi Scholarship Guides & Resources
+## Related Saudi Scholarship Guides & Resources
 
 Explore our comprehensive guides to navigate the complete Study in Saudi application, admission, and visa process:
 
@@ -876,29 +876,29 @@ Explore our comprehensive guides to navigate the complete Study in Saudi applica
 - 📊 **[Study in Saudi Application Status Guide: Under Process & Accepted](/blog/study-in-saudi-application-status-under-process)** — How to track your portal status, understand approval stages, and fix delays.
 - 🛠️ **[Study in Saudi Portal Problems & Technical Error Fixes](/blog/study-in-saudi-portal-problems-errors)** — Practical solutions for registration glitches, passport upload errors, and portal timeouts.
 
-# Final Answer: How Does a Pakistani Student Get a Saudi Student Visa?
+## Final Answer: How Does a Pakistani Student Get a Saudi Student Visa?
 
 **First secure final admission or scholarship acceptance. Then complete the educational-visa information through Study in Saudi when the visa stage becomes available. The Saudi educational institution participates in the official study-visa request, after which the student follows the required medical, insurance, document and Pakistan-side visa instructions until the visa is issued.**
 
 The safest sequence is:
 
-# **Final Acceptance**
+**Final Acceptance**
 ↓
-# **Study in Saudi Visa Form**
+**Study in Saudi Visa Form**
 ↓
-# **University / Saudi Institutional Processing**
+**University / Saudi Institutional Processing**
 ↓
-# **Medical + Insurance + Required Documents**
+**Medical + Insurance + Required Documents**
 ↓
-# **Pakistan-Side Visa Procedures**
+**Pakistan-Side Visa Procedures**
 ↓
-# **Visa Issued**
+**Visa Issued**
 ↓
-# **University Reporting Date**
+**University Reporting Date**
 ↓
-# **Ticket**
+**Ticket**
 ↓
-# **Travel to Saudi Arabia**
+**Travel to Saudi Arabia**
 
 Three rules matter most:
 1. Do not start the visa process before the academic process reaches final acceptance.
@@ -907,7 +907,7 @@ Three rules matter most:
 
 ---
 
-# Official Sources
+## Official Sources
 
 This guide was verified using primary official sources:
 
@@ -921,7 +921,7 @@ This guide was verified using primary official sources:
 
 ---
 
-# Important Disclaimer
+## Important Disclaimer
 
 LISAN.PK provides independent scholarship information, education guidance, translation, document support and application assistance.
 

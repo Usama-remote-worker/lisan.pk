@@ -675,7 +675,7 @@ export default function ApostillePakistanGuidePage() {
 </ol>
 
 <div className="bg-slate-100/90 border border-slate-200 rounded-2xl p-4 my-5 text-xs text-slate-600 leading-relaxed italic not-prose">
-  <p><strong>Editorial update note:</strong> This guide was researched against the official sources on <strong>3 November 2026</strong> for scheduled publication on <strong>6 November 2026</strong>. Set the public <em>publication date</em> to the real date it first goes live; recheck government portal notices, fees, country guidance and all hyperlinks at deployment. The source-verification date is not a claim of a later live check.</p>
+  <p><strong>Editorial verification note:</strong> This guide was verified against the official MOFA and HCCH sources listed above on <strong>3 November 2026</strong> (published 5 November 2026). Always recheck official government portal notices, fees, and country guidance before submitting documents.</p>
 </div>
 
         </article>

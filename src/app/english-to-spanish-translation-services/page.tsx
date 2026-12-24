@@ -199,8 +199,8 @@ export default function EnglishToSpanishTranslationPage() {
                                         <span className="material-symbols-outlined">workspace_premium</span>
                                     </div>
                                     <div>
-                                        <h4 className="text-[20px] font-semibold text-[#004e3a] mb-2">Guaranteed Acceptance</h4>
-                                        <p className="text-[#3f4944]">Our certified true translations for police character certificates and legal papers have a 100% acceptance rate with embassies globally.</p>
+                                        <h4 className="text-[20px] font-semibold text-[#004e3a] mb-2">Authority-Aligned Formatting</h4>
+                                        <p className="text-[#3f4944]">Our certified translations for police character certificates and legal papers are formatted with signed accuracy declarations aligned to the destination authority&apos;s stated guidelines.</p>
                                     </div>
                                 </div>
                                 <div className="flex gap-6">

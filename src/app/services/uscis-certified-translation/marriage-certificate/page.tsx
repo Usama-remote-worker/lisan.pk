@@ -16,7 +16,7 @@ import {
 
 export const metadata: Metadata = {
   title: "USCIS Marriage Certificate Translation Services | Lisan.pk",
-  description: "Certified translation of Urdu Nikah Nama & NADRA marriage registration certificates for USCIS. 100% acceptance guaranteed for spousal visas.",
+  description: "Certified translation of Urdu Nikah Nama & NADRA marriage registration certificates for USCIS with signed accuracy declarations compliant with 8 CFR 103.2(b)(3).",
   alternates: { canonical: "https://www.lisan.pk/services/uscis-certified-translation/marriage-certificate" },
   openGraph: {
     title: "USCIS Marriage Certificate Translation Services | Lisan.pk",

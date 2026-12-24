@@ -3,8 +3,8 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-    title: "Certified Document Translation Services | Embassy Approved",
-    description: "Official, certified translation services for legal documents, certificates, and transcripts in Pakistan. 100% acceptance guaranteed across all foreign embassies.",
+    title: "Certified Document Translation Services in Pakistan | Lisan.pk",
+    description: "Certified translation services for legal documents, civil certificates, and academic transcripts in Pakistan with signed accuracy declarations.",
     alternates: {
         canonical: "https://www.lisan.pk/certified-document-translation",
     },

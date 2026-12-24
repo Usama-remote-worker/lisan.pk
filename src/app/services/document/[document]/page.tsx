@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (!doc) return { title: 'Translation Services' };
 
     return {
-        title: `Certified ${doc.name} Translation Services | Embassies Approved`,
+        title: `Certified ${doc.name} Translation Services in Pakistan`,
         description: doc.description,
         alternates: {
             canonical: `https://www.lisan.pk/${document}-translation-services`,
@@ -56,7 +56,7 @@ export default async function DocumentTranslationPage({ params }: Props) {
                             Certified <span className="text-emerald-400">{doc.name}</span> Translation
                         </h1>
                         <p className="text-lg md:text-xl text-emerald-100/80 mb-10 max-w-2xl mx-auto leading-relaxed">
-                            {doc.description} We guarantee 100% acceptance by foreign embassies, HEC, MOFA, and international authorities.
+                            {doc.description} Formatted with signed accuracy declarations according to your receiving authority&apos;s stated guidelines.
                         </p>
                         
                         <div className="flex flex-col sm:flex-row justify-center gap-4">
@@ -87,7 +87,7 @@ export default async function DocumentTranslationPage({ params }: Props) {
                             </p>
                             <ul className="space-y-4">
                                 {[
-                                    "100% Acceptance Rate Guaranteed",
+                                    "Signed Certificate of Translation Accuracy Included",
                                     "Stamped and Signed by MA-qualified Arabic Experts",
                                     "Fast Turnaround with Express Nationwide Delivery",
                                     "Strict Quality Control and Verification Checks"

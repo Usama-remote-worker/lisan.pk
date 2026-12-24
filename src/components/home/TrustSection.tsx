@@ -21,8 +21,8 @@ export function TrustSection() {
         <section className="border-y border-slate-200 bg-white overflow-hidden font-sans">
             {/* Marquee Area */}
             <div className="py-12 bg-slate-50 relative">
-                <p className="text-center text-xs font-black text-slate-500 uppercase tracking-[0.3em] mb-10">
-                    Recognized & Trusted Standards
+                <p className="text-center text-xs font-black text-slate-500 uppercase tracking-[0.25em] mb-10">
+                    Common Receiving & Authentication Authorities (Independent Translation Support)
                 </p>
 
                 <div className="relative flex items-center group">
