@@ -33,4 +33,10 @@
   - `/saudi-scholarships/program-finder` (Day 13): `2 H1s → 1 H1` (`645334a`)
   - All 16 `/services/translation/[slug]` routes: `2 H1s → 1 H1` (`645334a`)
 - **GA4/GTM Form Lead Double-Fire Fix:** Guarded `AnalyticsTracker.tsx` with `data-track-manual="true"` on `ContactForm.tsx` (`645334a`).
-- **Automated Regression Script:** `scripts/seo-regression-check.mjs` runs across all 238 `src/` files (`645334a`, `f5ca304`, `6d0cd2a`).
+- **Automated Regression Script:** `scripts/seo-regression-check.mjs` runs across all 239 `src/` files and all 107 blog files (`645334a`, `f5ca304`, `6d0cd2a`, `4a62962`).
+- **Day 17 Bonus Technical Fixes (`85cd3c3`):**
+  - Removed literal `\n` characters rendering inside JSX on `src/app/services/translation/page.tsx` (line 104).
+  - Removed legacy `"HEC Approved Workflow"` title and `"Accepted Worldwide: Our stamps are accepted by WES, HEC, MOFA..."` overclaim on `src/app/certified-document-translation/degree-transcript/page.tsx`.
+- **Day 17 Secondary Open Blockers (`B:T17` / `A:T30` — Recorded Honestly, Not Auto-Merged):**
+  - Overlapping degree/transcript service URLs remain live pending owner consolidation approval & ChatGPT copy: `/services/translation/academic-degree-transcript` (11 GSC clicks, primary commercial target — FAQ #2 still references *"comprehensive consultancy and logistics support for the entire HEC and MOFA verification process"* and *"HEC and MOFA compliant"*), `/services/translation/degree-translation` (1 GSC click), and `/certified-document-translation/degree-transcript` (3 GSC clicks).
+  - Urgent-intent earning blog `/blog/urgent-degree-translation-arabic-pakistan` (2 GSC clicks) and `/blog/transcript-translation-for-saudi-scholarship` (1 GSC click) are preserved intact with `200 OK` and `1 H1`.

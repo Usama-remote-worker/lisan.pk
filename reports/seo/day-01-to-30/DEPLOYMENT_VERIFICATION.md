@@ -1,6 +1,6 @@
 # Deployment Verification Report — LISAN.PK (Days 1–30 Full Recovery & P0 Remediation)
 
-**Final Verification Timestamp:** `2026-12-24T17:59:28Z` UTC  
+**Final Verification Timestamp:** `2026-12-24T18:11:21Z` UTC  
 **Production Host:** `https://www.lisan.pk` (`https://lisan.pk` → single-hop `307` redirect verified)  
 **Repository / Branch:** `https://github.com/Usama-remote-worker/lisan.pk` (`main`)
 
@@ -15,7 +15,9 @@
 | `5b60c19` | Added Days 1–15 recovery reports, December restart 30-day matrix, and Day 16 audit | Repo docs |
 | `6d0cd2a` | Resolved all remaining P0 public-audit findings: Apostille HEC unpublished-page leak, Madinah universal Arabic & seasonal claims, broad embassy/court-admissibility claims on service pages, Editorial Correction Notice on archived "Why Arabic Translation is Mandatory" post, and expanded `/site-map` links | Yes (`17:42Z`, 11/11 checks PASS) |
 | `6894450` | Added complete `reports/seo/day-01-to-30/` acceptance suite | Repo docs |
-| **`4a62962`** | **Normalized all 917 remaining body `<h1>` tags across all 16 older blog posts** (including Day 21 `/blog/saudi-scholarship-application-cost-pakistan`, KAU `150→1`, Accepted/What Next `137→1`, Engineering `110→1`, Medical Test `108→1`, CS/AI `89→1`, Benefits `80→1`, Female Scholarships `79→1`, Roadmap `51→1`, Checklist `30→1`, Programs `29→1`, Portal Problems `26→1`) and expanded `scripts/seo-regression-check.mjs` to enforce single-H1 across all **107 blog files** | **Yes (`17:59:28Z`, 16/16 live URLs `200 OK`, `h1=1`, `PRERENDER`)** |
+| `4a62962` | Normalized all 917 remaining body `<h1>` tags across all 16 older blog posts and expanded `scripts/seo-regression-check.mjs` to all 107 blog files | Yes (`17:59:28Z`, 16/16 `200 OK`, `h1=1`, `PRERENDER`) |
+| `7de38b7` | Updated reports for `4a62962` and committed completion verification audit | Repo docs |
+| **`85cd3c3`** (`85cd3c305db60602bbd8863f132c01d9721a4e2c`) | **Day 17 — Published `/services/attestation/uae` verbatim from approved copy, added to `sitemap.ts` (`270` URLs), `/site-map`, and 6 contextual crosslink source pages; fixed JSX `\n` bug on `/services/translation` and cleaned legacy `"HEC Approved Workflow"` overclaim on `/certified-document-translation/degree-transcript`** | **Yes (`18:11:21Z`, `200 OK`, `h1=1`, `PRERENDER`, `bom1::d4p2j-1798135872428-1f994176178f`, apex `307→www`, `sitemap.xml` `270` URLs, 10/10 outbound & 7/7 inbound links verified)** |
 
 ---
 
