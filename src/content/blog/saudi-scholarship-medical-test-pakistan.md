@@ -1,5 +1,6 @@
 ---
 title: "Saudi Scholarship Medical Test Pakistan 2026/27: Wafid & Requirements"
+h1: "Saudi Scholarship Medical Test Pakistan 2026/27: Requirements, Wafid, Timing & Process"
 date: "2026-11-03"
 summary: "Learn when Pakistani Saudi scholarship students need a medical test, whether Wafid is required, what the Saudi educational visa requires, medical validity, appointment process and common mistakes."
 category: "Visa Guides"
@@ -73,55 +74,53 @@ howTo:
       text: "Visit the accredited medical center with your original passport, copies, photos, and appointment slip to complete the medical examination."
 ---
 
-# Saudi Scholarship Medical Test Pakistan 2026/27: Requirements, Wafid, Timing & Process
-
 **Yes. A medical report showing that the student is free from infectious diseases is an official requirement for Saudi Arabia's long-term educational visa used for degrees such as Bachelor's, Master's and PhD.** However, students should normally **wait until their application reaches the visa stage and follow the medical instructions issued for their specific case** rather than taking a random medical immediately after applying for a scholarship.
 
 For Pakistani students, **Wafid is an official Gulf Health Council medical system available in Pakistan**, but the Study in Saudi educational-visa page does not state that every Pakistani scholarship student must automatically use Wafid. Use Wafid when your official visa instructions direct you to that route.
 
 The safest sequence is:
 
-# Scholarship Application
+## Scholarship Application
 
 ↓
 
-# University Review
+## University Review
 
 ↓
 
-# Final Acceptance
+## Final Acceptance
 
 ↓
 
-# Educational Visa Stage
+## Educational Visa Stage
 
 ↓
 
-# Medical Instructions
+## Medical Instructions
 
 ↓
 
-# Approved Medical Examination
+## Approved Medical Examination
 
 ↓
 
-# Medical Result
+## Medical Result
 
 ↓
 
-# Visa Processing
+## Visa Processing
 
 Not:
 
-# Scholarship Application
+## Scholarship Application
 
 ↓
 
-# Random Medical Immediately
+## Random Medical Immediately
 
 ---
 
-# Quick Answer: Saudi Scholarship Medical Test
+## Quick Answer: Saudi Scholarship Medical Test
 
 | Question | Answer |
 
@@ -158,9 +157,9 @@ Not:
 
 ---
 
-# Is a Medical Test Required for a Saudi Student Visa?
+## Is a Medical Test Required for a Saudi Student Visa?
 
-## Direct Answer
+### Direct Answer
 
 **Yes, for the long-term educational visa.**
 
@@ -186,7 +185,7 @@ The same official conditions also include:
 
 ---
 
-# Which Saudi Students Need the Long-Term Educational Visa?
+## Which Saudi Students Need the Long-Term Educational Visa?
 
 The long-term educational visa is intended for longer academic study such as:
 
@@ -202,9 +201,9 @@ Therefore, most international scholarship students studying a full university de
 
 ---
 
-# Does a Short-Term Educational Visa Require the Same Medical?
+## Does a Short-Term Educational Visa Require the Same Medical?
 
-## Direct Answer
+### Direct Answer
 
 **The Study in Saudi page does not list the same medical-report requirement under its short-term visa conditions.**
 
@@ -224,19 +223,19 @@ Do not automatically apply long-term degree requirements to every short educatio
 
 ---
 
-# When Should a Saudi Scholarship Student Do the Medical?
+## When Should a Saudi Scholarship Student Do the Medical?
 
-## Direct Answer
+### Direct Answer
 
 **Do the medical when your scholarship process reaches the appropriate visa stage and you receive the applicable instructions.**
 
 The medical is part of the:
 
-# Visa / post-acceptance stage
+## Visa / post-acceptance stage
 
 not the:
 
-# Initial scholarship application stage.
+## Initial scholarship application stage.
 
 Doing it too early can create unnecessary problems because:
 
@@ -250,11 +249,11 @@ Doing it too early can create unnecessary problems because:
 
 ---
 
-# Why You Should Not Do the Medical Too Early
+## Why You Should Not Do the Medical Too Early
 
 If your eventual process uses Wafid, its regulations state that the medical certificate issued by an accredited center is valid for:
 
-# **2 months**
+**2 months**
 
 for visa issuance or approval purposes.
 
@@ -264,41 +263,41 @@ If you complete a medical months before your visa case is ready, the certificate
 
 ---
 
-# Correct Timing
+## Correct Timing
 
 A safer sequence is:
 
-# Final Acceptance
+## Final Acceptance
 
 ↓
 
-# Educational Visa Information
+## Educational Visa Information
 
 ↓
 
-# University / Visa Instructions
+## University / Visa Instructions
 
 ↓
 
-# Medical Requirement Confirmed
+## Medical Requirement Confirmed
 
 ↓
 
-# Medical Appointment
+## Medical Appointment
 
 ↓
 
-# Result
+## Result
 
 ↓
 
-# Visa Processing
+## Visa Processing
 
 ---
 
-# What Is Wafid?
+## What Is Wafid?
 
-## Direct Answer
+### Direct Answer
 
 **Wafid is an official Gulf Health Council program for medical examinations of people travelling to GCC countries for work or residence. Pakistan is currently included in the Wafid program.**
 
@@ -316,35 +315,35 @@ Wafid provides:
 
 ---
 
-# Is GAMCA the Same as Wafid?
+## Is GAMCA the Same as Wafid?
 
-## Direct Answer
+### Direct Answer
 
 **Wafid is the current Gulf Health Council system students should refer to when the official process requires the GCC medical route.**
 
 Many Pakistani applicants still use the older term:
 
-# **GAMCA medical**
+**GAMCA medical**
 
 when discussing Gulf medical examinations.
 
 Today, the official online platform is:
 
-# **Wafid**
+**Wafid**
 
 Therefore, old guides referring only to “GAMCA” should be checked against the current Wafid system.
 
 ---
 
-# Is Wafid Mandatory for Every Pakistani Saudi Scholarship Student?
+## Is Wafid Mandatory for Every Pakistani Saudi Scholarship Student?
 
-## Direct Answer
+### Direct Answer
 
 **Do not state that it is universally mandatory unless your current visa instructions specifically require it.**
 
 Study in Saudi's long-term educational visa rules state that the student must provide:
 
-# **a medical report showing freedom from infectious diseases**
+**a medical report showing freedom from infectious diseases**
 
 but that page does not itself specify:
 
@@ -360,15 +359,15 @@ Do not book merely because another student used it.
 
 ---
 
-# How to Book a Wafid Medical in Pakistan
+## How to Book a Wafid Medical in Pakistan
 
 If your visa instructions require Wafid, the official Wafid process is straightforward.
 
-## Step 1
+### Step 1
 
 Go to the official Wafid appointment system.
 
-## Step 2
+### Step 2
 
 Choose:
 
@@ -378,7 +377,7 @@ Choose:
 
 - destination: **Saudi Arabia**
 
-## Step 3
+### Step 3
 
 Enter your personal information carefully, including:
 
@@ -406,19 +405,19 @@ Enter your personal information carefully, including:
 
 - phone number.
 
-## Step 4
+### Step 4
 
 Select the appointment type.
 
-## Step 5
+### Step 5
 
 Pay the appointment fee.
 
-## Step 6
+### Step 6
 
 Download/generate your medical examination slip.
 
-## Step 7
+### Step 7
 
 Attend the assigned or selected accredited medical center.
 
@@ -426,19 +425,19 @@ Wafid's official FAQ warns applicants to carefully check all entered passport an
 
 ---
 
-# Current Wafid Appointment Fees
+## Current Wafid Appointment Fees
 
 As of **3 November 2026**, Wafid's live booking system currently displays two appointment options:
 
 ### Standard Appointment
 
-# **USD 10**
+**USD 10**
 
 The appointment is arranged based on availability.
 
 ### Premium Appointment
 
-# **USD 25**
+**USD 25**
 
 The current booking interface allows additional flexibility, including medical-center/date selection.
 
@@ -460,9 +459,9 @@ Always check the live system before payment because fees can change.
 
 ---
 
-# Can I Choose My Wafid Medical Center?
+## Can I Choose My Wafid Medical Center?
 
-## Direct Answer
+### Direct Answer
 
 **The current answer depends on the appointment type shown in the live Wafid booking system.**
 
@@ -470,7 +469,7 @@ Wafid's standard FAQ describes the traditional process where the medical center 
 
 However, the current live booking page now also displays a:
 
-# **Premium Appointment**
+**Premium Appointment**
 
 option allowing the applicant to choose a preferred medical center and appointment date.
 
@@ -486,9 +485,9 @@ For premium booking, follow the options currently shown in Wafid.
 
 ---
 
-# Are There Wafid Medical Centers in Pakistan?
+## Are There Wafid Medical Centers in Pakistan?
 
-## Direct Answer
+### Direct Answer
 
 **Yes. Wafid currently lists accredited medical centers in Pakistan.**
 
@@ -516,7 +515,7 @@ Use the live Wafid directory immediately before booking.
 
 ---
 
-# Example: Wafid Centers in Lahore
+## Example: Wafid Centers in Lahore
 
 As of **3 November 2026**, the Wafid live directory shows multiple accredited centers in Lahore, including centers in areas such as:
 
@@ -540,7 +539,7 @@ Always verify the center directly through Wafid.
 
 ---
 
-# Which Pakistani Cities Have Wafid Centers?
+## Which Pakistani Cities Have Wafid Centers?
 
 Wafid allows applicants to search medical centers by:
 
@@ -556,9 +555,9 @@ This is particularly important for applicants travelling from smaller cities.
 
 ---
 
-# What Happens at the Medical Examination?
+## What Happens at the Medical Examination?
 
-## Direct Answer
+### Direct Answer
 
 **The purpose of the medical is to determine whether the applicant meets the health requirements applicable to the visa/residence route.**
 
@@ -580,9 +579,9 @@ Students should not self-order tests based only on an online checklist.
 
 ---
 
-# What Diseases Does Wafid Screen For?
+## What Diseases Does Wafid Screen For?
 
-## Direct Answer
+### Direct Answer
 
 Wafid's medical-fitness regulations list several infectious conditions that can affect medical fitness, including:
 
@@ -610,7 +609,7 @@ The scholarship requirement and the visa medical requirement are separate from a
 
 ---
 
-# Does Saudi Scholarship Admission Require You to Be Medically Fit?
+## Does Saudi Scholarship Admission Require You to Be Medically Fit?
 
 Saudi universities may include medical-fitness requirements in scholarship/admission rules.
 
@@ -628,9 +627,9 @@ depending on the route.
 
 ---
 
-# Is the Medical Test Required Before Scholarship Acceptance?
+## Is the Medical Test Required Before Scholarship Acceptance?
 
-## Direct Answer
+### Direct Answer
 
 **Usually, do not assume so.**
 
@@ -650,9 +649,9 @@ Otherwise, do not convert a visa-stage requirement into a universal initial-appl
 
 ---
 
-# How Long Is a Wafid Medical Report Valid?
+## How Long Is a Wafid Medical Report Valid?
 
-## Direct Answer
+### Direct Answer
 
 **Wafid regulations state that a medical certificate issued by an accredited center is valid for two months for visa issuance/approval purposes.**
 
@@ -668,19 +667,19 @@ Do not take the medical months before:
 
 ---
 
-# Can I Repeat the Wafid Medical?
+## Can I Repeat the Wafid Medical?
 
 Wafid's current FAQ states that if an applicant already has a valid medical report in the system, a new appointment can be booked:
 
-# **2 months after the date of the existing report.**
+**2 months after the date of the existing report.**
 
 Follow the live Wafid rules if a repeat examination is needed.
 
 ---
 
-# How Can I Check My Wafid Medical Result?
+## How Can I Check My Wafid Medical Result?
 
-## Direct Answer
+### Direct Answer
 
 **Wafid allows applicants to check medical results online.**
 
@@ -700,15 +699,15 @@ or:
 
 A result may display medical status such as:
 
-# **Fit**
+**Fit**
 
 when the applicable requirements have been satisfied.
 
 ---
 
-# What If My Passport Details Are Wrong on the Wafid Slip?
+## What If My Passport Details Are Wrong on the Wafid Slip?
 
-## Direct Answer
+### Direct Answer
 
 **Do not ignore the error.**
 
@@ -744,7 +743,7 @@ Applying to Saudi universities requires precision in eligibility verification, d
 
 ---
 
-# What Documents Should I Carry to the Medical Center?
+## What Documents Should I Carry to the Medical Center?
 
 The exact center instructions should be checked on your appointment slip.
 
@@ -762,7 +761,7 @@ Do not rely on a third-party checklist instead of the official appointment instr
 
 ---
 
-# Should I Carry Passport Photos?
+## Should I Carry Passport Photos?
 
 Some medical/visa processes may request photographs.
 
@@ -774,7 +773,7 @@ This avoids unnecessary or incorrect preparation.
 
 ---
 
-# Does the Medical Center Keep My Passport?
+## Does the Medical Center Keep My Passport?
 
 Do not assume a universal rule.
 
@@ -790,9 +789,9 @@ Never hand your passport to an unverified agent.
 
 ---
 
-# Do Female Scholarship Students Need the Same Medical?
+## Do Female Scholarship Students Need the Same Medical?
 
-## Direct Answer
+### Direct Answer
 
 **The Study in Saudi long-term educational-visa requirement applies to educational-visa applicants generally, not only male students.**
 
@@ -802,15 +801,15 @@ Specific examination procedures are handled by the authorized medical route.
 
 ---
 
-# Is Pregnancy an Automatic Saudi Student Visa Rejection?
+## Is Pregnancy an Automatic Saudi Student Visa Rejection?
 
-## Direct Answer
+### Direct Answer
 
 **Do not apply Wafid's work-visa pregnancy rule automatically to a student visa.**
 
 Wafid regulations specifically mention pregnancy in relation to:
 
-# **work visa applicants**.
+**work visa applicants**.
 
 Therefore, it would be inaccurate to tell a female scholarship student that pregnancy automatically makes her medically unfit for a Saudi educational visa based solely on that Wafid work-related provision.
 
@@ -818,9 +817,9 @@ She should follow the visa instructions applicable to her educational case.
 
 ---
 
-# Does a Scholarship Pay for the Medical Test?
+## Does a Scholarship Pay for the Medical Test?
 
-## Direct Answer
+### Direct Answer
 
 **Do not assume so.**
 
@@ -840,7 +839,7 @@ budget for these costs yourself.
 
 ---
 
-# Is Wafid Medical Included in the Scholarship Stipend?
+## Is Wafid Medical Included in the Scholarship Stipend?
 
 Usually this is a pre-departure visa-related expense rather than a monthly scholarship benefit.
 
@@ -850,9 +849,9 @@ The safest rule is:
 
 ---
 
-# How Much Does the Saudi Scholarship Medical Cost in Pakistan?
+## How Much Does the Saudi Scholarship Medical Cost in Pakistan?
 
-## Direct Answer
+### Direct Answer
 
 **There is no responsible single total amount to publish for every student.**
 
@@ -882,15 +881,15 @@ Check your current appointment and center instructions.
 
 ---
 
-# Medical Test vs Medical Insurance
+## Medical Test vs Medical Insurance
 
 These are different.
 
-## Medical Test
+### Medical Test
 
 Checks health/medical fitness for the applicable visa process.
 
-## Medical Insurance
+### Medical Insurance
 
 Provides insurance coverage during the period required by the educational visa.
 
@@ -906,7 +905,7 @@ Completing your medical test does not automatically complete the insurance requi
 
 ---
 
-# Medical Test vs University Healthcare
+## Medical Test vs University Healthcare
 
 These are also different.
 
@@ -922,9 +921,9 @@ That does not replace the pre-entry medical requirement unless the competent aut
 
 ---
 
-# What If the Medical Result Is “Unfit”?
+## What If the Medical Result Is “Unfit”?
 
-## Direct Answer
+### Direct Answer
 
 **Follow the official Wafid/visa process rather than relying on an agent's interpretation.**
 
@@ -952,21 +951,21 @@ Medical documents used for immigration must be genuine.
 
 ---
 
-# Can I Use a Private Laboratory Instead of Wafid?
+## Can I Use a Private Laboratory Instead of Wafid?
 
-## Direct Answer
+### Direct Answer
 
 **Only if your official visa instructions accept that route.**
 
 If Wafid is required, use the:
 
-# accredited Wafid medical-center system.
+## accredited Wafid medical-center system.
 
 A report from an ordinary laboratory may be medically valid for personal use but still not satisfy the required immigration process.
 
 ---
 
-# Can I Do the Medical in Another Country?
+## Can I Do the Medical in Another Country?
 
 Wafid's current FAQ states that an applicant can book in another participating country by selecting:
 
@@ -978,51 +977,51 @@ However, scholarship students should first check whether their visa instructions
 
 ---
 
-# Medical Test for Pakistani Bachelor’s Students
+## Medical Test for Pakistani Bachelor’s Students
 
 For a Bachelor’s student:
 
-# Scholarship Application
+## Scholarship Application
 
 ↓
 
-# University/Ministry Approval
+## University/Ministry Approval
 
 ↓
 
-# Final Acceptance
+## Final Acceptance
 
 ↓
 
-# Long-Term Educational Visa
+## Long-Term Educational Visa
 
 ↓
 
-# Medical When Instructed
+## Medical When Instructed
 
 Do not perform the visa medical merely because your application has been submitted.
 
 ---
 
-# Medical Test for Pakistani Master’s Students
+## Medical Test for Pakistani Master’s Students
 
 The same principle applies:
 
-# Final Admission First
+## Final Admission First
 
 ↓
 
-# Visa Stage
+## Visa Stage
 
 ↓
 
-# Correct Medical Route
+## Correct Medical Route
 
 Your degree level does not change the fundamental Study in Saudi requirement for a long-term visa.
 
 ---
 
-# Medical Test for Pakistani PhD Students
+## Medical Test for Pakistani PhD Students
 
 PhD candidates also fall under the long-term educational-study route.
 
@@ -1038,7 +1037,7 @@ the applicable Saudi immigration health requirements must still be followed.
 
 ---
 
-# Example: Correct Medical Timing
+## Example: Correct Medical Timing
 
 Suppose a Pakistani student applies for a Saudi Master's scholarship.
 
@@ -1066,13 +1065,13 @@ Final acceptance received and educational-visa process starts.
 
 The student receives medical instructions.
 
-# **Now complete the required medical through the instructed route.**
+**Now complete the required medical through the instructed route.**
 
 This avoids expiry and duplicate costs.
 
 ---
 
-# Example: Wrong Medical Timing
+## Example: Wrong Medical Timing
 
 A student submits an application and immediately:
 
@@ -1092,7 +1091,7 @@ That is why:
 
 ---
 
-# Pakistani Students: Medical Preparation Checklist
+## Pakistani Students: Medical Preparation Checklist
 
 Before booking, confirm:
 
@@ -1146,63 +1145,63 @@ Before booking, confirm:
 
 ---
 
-# Common Medical-Test Mistakes
+## Common Medical-Test Mistakes
 
-## Mistake 1: Doing Medical Immediately After Scholarship Application
+### Mistake 1: Doing Medical Immediately After Scholarship Application
 
 Wait for the visa stage unless the university explicitly requests it earlier.
 
 ---
 
-## Mistake 2: Assuming Wafid Is Automatically Required
+### Mistake 2: Assuming Wafid Is Automatically Required
 
 Use it when the official process requires it.
 
 ---
 
-## Mistake 3: Visiting Any Private Clinic
+### Mistake 3: Visiting Any Private Clinic
 
 If Wafid is required, use an accredited Wafid center.
 
 ---
 
-## Mistake 4: Using an Old Clinic List
+### Mistake 4: Using an Old Clinic List
 
 Always check the live official directory.
 
 ---
 
-## Mistake 5: Entering the Wrong Passport Number
+### Mistake 5: Entering the Wrong Passport Number
 
 Check every digit before paying.
 
 ---
 
-## Mistake 6: Completing the Medical Too Early
+### Mistake 6: Completing the Medical Too Early
 
 Wafid certificates have limited validity.
 
 ---
 
-## Mistake 7: Believing USD 10 Is the Entire Medical Cost
+### Mistake 7: Believing USD 10 Is the Entire Medical Cost
 
 That is the current Wafid standard appointment booking amount shown online—not necessarily the complete examination cost.
 
 ---
 
-## Mistake 8: Paying an Agent to Choose an “Easy” Clinic
+### Mistake 8: Paying an Agent to Choose an “Easy” Clinic
 
 Use only the official medical process.
 
 ---
 
-## Mistake 9: Assuming the Medical Replaces Insurance
+### Mistake 9: Assuming the Medical Replaces Insurance
 
 The long-term educational visa currently requires both.
 
 ---
 
-## Mistake 10: Using Work-Visa Rules as Student-Visa Rules
+### Mistake 10: Using Work-Visa Rules as Student-Visa Rules
 
 Only apply requirements relevant to your actual visa category.
 
@@ -1221,149 +1220,149 @@ Have questions about your scholarship documents, IBCC/HEC attestation, Wafid med
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## Is a medical test required for a Saudi scholarship student visa?
+### Is a medical test required for a Saudi scholarship student visa?
 
 **Yes.** Study in Saudi currently requires a medical report showing freedom from infectious diseases for the long-term educational visa.
 
-## When should I do the medical?
+### When should I do the medical?
 
 After your process reaches the appropriate visa stage and you receive the relevant instructions.
 
-## Should I do medical while my scholarship is Under Process?
+### Should I do medical while my scholarship is Under Process?
 
 Normally, no. Wait unless your university specifically instructs otherwise.
 
-## Is Wafid available in Pakistan?
+### Is Wafid available in Pakistan?
 
 Yes. Pakistan is currently included in the Wafid program.
 
-## Is Wafid required for every Saudi student visa from Pakistan?
+### Is Wafid required for every Saudi student visa from Pakistan?
 
 Study in Saudi does not state that every Pakistani student must universally use Wafid. Use the route specified by your current official visa instructions.
 
-## Is Wafid the same as GAMCA?
+### Is Wafid the same as GAMCA?
 
 Wafid is the current Gulf Health Council medical platform commonly associated with the older GAMCA terminology.
 
-## How much is Wafid booking?
+### How much is Wafid booking?
 
 The live booking system currently shows **USD 10 for Standard** and **USD 25 for Premium** appointments.
 
-## Can I choose a Wafid clinic?
+### Can I choose a Wafid clinic?
 
 The current live booking system offers a Premium option with medical-center/date selection. Standard appointments are based on the normal allocation/availability process.
 
-## Are there Wafid centers in Lahore?
+### Are there Wafid centers in Lahore?
 
 Yes. Wafid currently lists multiple accredited medical centers in Lahore.
 
-## Are there Wafid centers elsewhere in Pakistan?
+### Are there Wafid centers elsewhere in Pakistan?
 
 Yes. Use Wafid's live medical-center search to see currently accredited centers by city.
 
-## What diseases are checked?
+### What diseases are checked?
 
 Study in Saudi requires freedom from infectious diseases. Where Wafid applies, its fitness regulations include conditions such as HIV, hepatitis B/C, malaria, leprosy and specified chest-X-ray findings including tuberculosis-related abnormalities.
 
-## Is a chest X-ray part of Wafid medical assessment?
+### Is a chest X-ray part of Wafid medical assessment?
 
 Wafid's fitness regulations specifically include chest-X-ray findings among its medical-fitness criteria.
 
-## How long is Wafid medical valid?
+### How long is Wafid medical valid?
 
 Its regulations state **two months** for visa issuance/approval purposes.
 
-## Can I check my medical online?
+### Can I check my medical online?
 
 Yes. Wafid provides an online medical-result search using passport/nationality or slip number.
 
-## What does “Fit” mean on Wafid?
+### What does “Fit” mean on Wafid?
 
 It indicates that the candidate has been assessed as medically fit under the Wafid process shown in the official result system.
 
-## What if my Wafid information is wrong?
+### What if my Wafid information is wrong?
 
 Contact the medical center and use Wafid's official correction-request process.
 
-## Can I book another test immediately?
+### Can I book another test immediately?
 
 Wafid currently says a new appointment can be booked two months after the existing medical report date when a valid report already exists.
 
-## Do I need medical insurance too?
+### Do I need medical insurance too?
 
 Yes. Study in Saudi separately requires medical insurance for the long-term educational visa.
 
-## Does scholarship healthcare replace visa insurance?
+### Does scholarship healthcare replace visa insurance?
 
 Do not assume so. University healthcare and visa medical insurance are separate concepts.
 
-## Does a fully funded scholarship pay for the medical?
+### Does a fully funded scholarship pay for the medical?
 
 Not automatically. Check your university's scholarship terms.
 
-## Can I use any Pakistani laboratory?
+### Can I use any Pakistani laboratory?
 
 Only if the official process accepts it. If Wafid is required, use the approved Wafid system.
 
-## Should I use an agent to book medical?
+### Should I use an agent to book medical?
 
 It is safer to use the official Wafid system directly when Wafid is required.
 
-## Does pregnancy automatically make a female student medically unfit?
+### Does pregnancy automatically make a female student medically unfit?
 
 Do not apply Wafid's work-visa pregnancy provision automatically to an educational visa; the published pregnancy condition is specifically framed in relation to work visas.
 
 ---
 
-# The Correct Medical Process in One Flow
+## The Correct Medical Process in One Flow
 
-# Final Scholarship Acceptance
-
-↓
-
-# Educational Visa Stage
+## Final Scholarship Acceptance
 
 ↓
 
-# Receive Official Medical Instruction
+## Educational Visa Stage
 
 ↓
 
-# Determine Whether Wafid Applies
+## Receive Official Medical Instruction
 
 ↓
 
-# Book Through Official System
+## Determine Whether Wafid Applies
 
 ↓
 
-# Attend Accredited Medical Center
+## Book Through Official System
 
 ↓
 
-# Complete Medical Examination
+## Attend Accredited Medical Center
 
 ↓
 
-# Check Official Result
+## Complete Medical Examination
 
 ↓
 
-# Submit / Continue Visa Processing
+## Check Official Result
 
 ↓
 
-# Visa Issuance
+## Submit / Continue Visa Processing
 
 ↓
 
-# Travel
+## Visa Issuance
+
+↓
+
+## Travel
 
 ---
 
-# The Most Important Rule
+## The Most Important Rule
 
 Do not ask only:
 
@@ -1387,7 +1386,7 @@ That one question can prevent:
 
 ---
 
-# Related Saudi Scholarship Guides & Resources
+## Related Saudi Scholarship Guides & Resources
 
 Explore our comprehensive guides to navigate the complete Study in Saudi application, admission, and visa process:
 
@@ -1405,33 +1404,33 @@ Explore our comprehensive guides to navigate the complete Study in Saudi applica
 - 📊 **[Study in Saudi Application Status Guide: Under Process & Accepted](/blog/study-in-saudi-application-status-under-process)** — How to track your portal status, understand approval stages, and fix delays.
 - 🛠️ **[Study in Saudi Portal Problems & Technical Error Fixes](/blog/study-in-saudi-portal-problems-errors)** — Practical solutions for registration glitches, passport upload errors, and portal timeouts.
 
-# Final Answer: What Medical Does a Pakistani Saudi Scholarship Student Need?
+## Final Answer: What Medical Does a Pakistani Saudi Scholarship Student Need?
 
 **For a long-term Saudi educational visa, the student must provide a medical report confirming freedom from infectious diseases. Pakistani students should normally complete this only when their visa process reaches the medical stage and should use the medical route specified in their official instructions.**
 
 If Wafid is required:
 
-# Pakistan
+## Pakistan
 
 ↓
 
-# Wafid Appointment
+## Wafid Appointment
 
 ↓
 
-# Accredited Medical Center
+## Accredited Medical Center
 
 ↓
 
-# Examination
+## Examination
 
 ↓
 
-# Online Result
+## Online Result
 
 ↓
 
-# Visa Processing
+## Visa Processing
 
 Pakistan is currently supported by Wafid, and accredited medical centers can be searched directly through its official system.
 
@@ -1447,7 +1446,7 @@ Most importantly:
 
 ---
 
-# Official Sources Used
+## Official Sources Used
 
 This guide was verified using primary official sources including:
 
@@ -1469,7 +1468,7 @@ This guide was verified using primary official sources including:
 
 ---
 
-# Important Disclaimer
+## Important Disclaimer
 
 LISAN.PK provides independent scholarship information, education guidance, translation, document support and application assistance.
 

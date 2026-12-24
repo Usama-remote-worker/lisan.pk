@@ -1,5 +1,6 @@
 ---
 title: "Saudi Scholarship Benefits 2026: Stipend, Housing, Flights & Tuition"
+h1: "Saudi Scholarship Benefits 2026/27: Stipend, Housing, Flights, Healthcare & Tuition"
 date: "2026-11-03"
 summary: "What does a fully funded Saudi scholarship cover? See verified 2026 benefits including tuition, monthly stipend, accommodation, healthcare, annual flights, arrival allowance and university-specific funding."
 category: "Scholarship Guides"
@@ -67,8 +68,6 @@ howTo:
       text: "If an item is not explicitly confirmed, contact the university international office before making assumptions."
 ---
 
-# Saudi Scholarship Benefits 2026/27: Stipend, Housing, Flights, Healthcare & Tuition
-
 What does a **fully funded Saudi scholarship** actually cover?
 
 Students often see claims such as:
@@ -120,7 +119,7 @@ Instead, we separate:
 
 ---
 
-# Saudi Scholarship Benefits at a Glance
+## Saudi Scholarship Benefits at a Glance
 
 For a **full external scholarship**, official Saudi sources identify or support benefits that can include:
 
@@ -142,7 +141,7 @@ For a **full external scholarship**, official Saudi sources identify or support 
 
 The safest principle is:
 
-# **Full scholarship does not mean every university provides every benefit in exactly the same form.**
+**Full scholarship does not mean every university provides every benefit in exactly the same form.**
 
 ---
 
@@ -153,7 +152,7 @@ The safest principle is:
 
 ---
 
-# 1. Does a Saudi Full Scholarship Cover Tuition?
+## 1. Does a Saudi Full Scholarship Cover Tuition?
 
 For a genuine **full scholarship**, yes—the official Study in Saudi description states that full scholarships cover the **costs of study**, including services provided by the university or educational institution.
 
@@ -178,7 +177,7 @@ Saudi Ministry guidance officially distinguishes these three categories.
 
 ---
 
-# 2. Do Saudi Scholarship Students Receive a Monthly Stipend?
+## 2. Do Saudi Scholarship Students Receive a Monthly Stipend?
 
 Many full scholarship students do receive a **monthly financial allowance**, but there is an important warning:
 
@@ -190,17 +189,17 @@ Individual universities publish their own stipend information.
 
 ---
 
-# How Much Is the Saudi Scholarship Monthly Stipend?
+## How Much Is the Saudi Scholarship Monthly Stipend?
 
 The correct answer is:
 
-# **It depends on the university and scholarship program.**
+**It depends on the university and scholarship program.**
 
 Some official university examples show this clearly.
 
 ---
 
-# King Saud University Stipend
+## King Saud University Stipend
 
 King Saud University's current official stipend page states that stipends are paid to both eligible Saudi students and **foreign scholarship students**.
 
@@ -224,7 +223,7 @@ That would be inaccurate.
 
 ---
 
-# Princess Nourah University Monthly Stipend
+## Princess Nourah University Monthly Stipend
 
 Princess Nourah bint Abdulrahman University's current external-scholarship page states that scholarship students receive:
 
@@ -240,7 +239,7 @@ The accurate statement is simply:
 
 ---
 
-# King Abdulaziz University Monthly Stipend
+## King Abdulaziz University Monthly Stipend
 
 King Abdulaziz University's current international-scholarship page explicitly lists a:
 
@@ -258,7 +257,7 @@ Therefore, LISAN.PK does not invent one.
 
 ---
 
-# Umm Al-Qura University Monthly Stipend
+## Umm Al-Qura University Monthly Stipend
 
 Umm Al-Qura University's current external-scholarship page confirms:
 
@@ -275,7 +274,7 @@ Again, the current external-scholarship page confirms the benefit without requir
 
 ---
 
-# 3. Is Accommodation Free for Saudi Scholarship Students?
+## 3. Is Accommodation Free for Saudi Scholarship Students?
 
 Housing is one of the benefits identified in official Saudi scholarship guidance.
 
@@ -291,7 +290,7 @@ This can include:
 
 ---
 
-# King Saud University Housing
+## King Saud University Housing
 
 KSU's official international-student information states that its scholarship program includes:
 
@@ -299,13 +298,13 @@ KSU's official international-student information states that its scholarship pro
 
 ---
 
-# University of Tabuk Housing
+## University of Tabuk Housing
 
 The University of Tabuk states that it provides scholarship students with **fully equipped housing**, managed through the university's student-housing administration.
 
 ---
 
-# King Abdulaziz University Housing
+## King Abdulaziz University Housing
 
 KAU lists accommodation among its international scholarship benefits, but the current page specifically says it is:
 
@@ -323,13 +322,13 @@ into:
 
 ---
 
-# Princess Nourah University Housing
+## Princess Nourah University Housing
 
 PNU officially lists university housing among the benefits available to external scholarship students.
 
 ---
 
-# Is Saudi Scholarship Accommodation Always a Private Room?
+## Is Saudi Scholarship Accommodation Always a Private Room?
 
 No universal rule supports that claim.
 
@@ -345,7 +344,7 @@ Students should check the accommodation instructions issued after acceptance.
 
 ---
 
-# 4. Does a Saudi Scholarship Include Healthcare?
+## 4. Does a Saudi Scholarship Include Healthcare?
 
 Healthcare is one of the clearest recurring scholarship benefits.
 
@@ -355,31 +354,31 @@ Several universities independently confirm healthcare benefits.
 
 ---
 
-# King Abdulaziz University
+## King Abdulaziz University
 
 KAU's international scholarship program lists **healthcare services for the student**.
 
 ---
 
-# King Saud University
+## King Saud University
 
 KSU states that international scholarship students receive **free healthcare at the university medical center**.
 
 ---
 
-# University of Tabuk
+## University of Tabuk
 
 The University of Tabuk confirms **free healthcare through its university medical center** for scholarship students.
 
 ---
 
-# Princess Nourah University
+## Princess Nourah University
 
 PNU states that external scholarship students receive **full healthcare coverage throughout the study period**.
 
 ---
 
-# Does Healthcare Cover the Student's Family?
+## Does Healthcare Cover the Student's Family?
 
 Saudi Ministry guidance says healthcare may also apply to family members brought to reside with the scholarship student **if the applicable regulations provide for it**.
 
@@ -387,7 +386,7 @@ This should therefore not be advertised as an unconditional benefit for every de
 
 ---
 
-# 5. Does a Saudi Scholarship Include Free Flight Tickets?
+## 5. Does a Saudi Scholarship Include Free Flight Tickets?
 
 Annual travel tickets are explicitly mentioned among the benefits available to external scholarship students under Saudi Ministry guidance, subject to applicable regulations.
 
@@ -395,7 +394,7 @@ Individual universities also confirm this benefit.
 
 ---
 
-# King Abdulaziz University Flights
+## King Abdulaziz University Flights
 
 KAU currently lists:
 
@@ -403,19 +402,19 @@ KAU currently lists:
 
 ---
 
-# King Saud University Flights
+## King Saud University Flights
 
 KSU's international-student page states that scholarship students receive a **free return ticket during the summer vacation**.
 
 ---
 
-# Umm Al-Qura University Flights
+## Umm Al-Qura University Flights
 
 UQU states that eligible external scholarship students receive **round-trip travel tickets at the end of each academic year**, subject to specified rules.
 
 ---
 
-# Princess Nourah University Flights
+## Princess Nourah University Flights
 
 PNU currently states that external scholarship students receive:
 
@@ -424,7 +423,7 @@ PNU currently states that external scholarship students receive:
 
 ---
 
-# Does the University Buy My First Ticket to Saudi Arabia?
+## Does the University Buy My First Ticket to Saudi Arabia?
 
 Do not assume this is handled identically everywhere.
 
@@ -443,7 +442,7 @@ Do not purchase a flight immediately after seeing an application status change.
 
 ---
 
-# 6. Is There an Arrival Allowance?
+## 6. Is There an Arrival Allowance?
 
 Yes, an arrival financial reward is recognized in Saudi Ministry scholarship guidance.
 
@@ -451,19 +450,19 @@ Several universities give more detail.
 
 ---
 
-# Princess Nourah University Arrival Allowance
+## Princess Nourah University Arrival Allowance
 
 PNU's current external scholarship page states that students receive a **two-month allowance** to help cover preparation expenses after arrival.
 
 ---
 
-# Umm Al-Qura University Arrival Allowance
+## Umm Al-Qura University Arrival Allowance
 
 UQU similarly lists an **additional two-month stipend as an arrival/preparation allowance**.
 
 ---
 
-# King Abdulaziz University Arrival Allowance
+## King Abdulaziz University Arrival Allowance
 
 KAU lists an arrival allowance among its international scholarship benefits.
 
@@ -471,7 +470,7 @@ The exact implementation should be confirmed from the scholarship award or unive
 
 ---
 
-# 7. Do Saudi Scholarships Include Meals?
+## 7. Do Saudi Scholarships Include Meals?
 
 Meals are **not best presented as one universal national benefit**.
 
@@ -479,25 +478,25 @@ Some universities explicitly provide meal support.
 
 ---
 
-# University of Tabuk
+## University of Tabuk
 
 The University of Tabuk states that scholarship students receive **free meals throughout their stay**.
 
 ---
 
-# King Abdulaziz University
+## King Abdulaziz University
 
 KAU lists **subsidized meals** among its international scholarship benefits.
 
 ---
 
-# Princess Nourah University
+## Princess Nourah University
 
 PNU states that external scholarship students receive **subsidized meals**.
 
 ---
 
-# Umm Al-Qura University
+## Umm Al-Qura University
 
 UQU also lists **discounted meals** for external scholarship students.
 
@@ -515,7 +514,7 @@ Applying to Saudi universities requires precision in eligibility verification, d
 
 ---
 
-# 8. Are There Book or Academic Allowances?
+## 8. Are There Book or Academic Allowances?
 
 Some universities provide additional academic support beyond tuition and stipend.
 
@@ -523,7 +522,7 @@ These benefits are particularly relevant to postgraduate students.
 
 ---
 
-# King Abdulaziz University Postgraduate Benefits
+## King Abdulaziz University Postgraduate Benefits
 
 KAU's current international scholarship page includes:
 
@@ -532,13 +531,13 @@ KAU's current international scholarship page includes:
 
 ---
 
-# Umm Al-Qura University Graduation Allowance
+## Umm Al-Qura University Graduation Allowance
 
 UQU states that external scholarship students can receive a **three-month graduation allowance for shipping books**.
 
 ---
 
-# Taibah University International Student Benefits
+## Taibah University International Student Benefits
 
 Taibah University's International Student Administration describes financial support including:
 
@@ -552,7 +551,7 @@ This again illustrates why students should investigate the **specific university
 
 ---
 
-# 9. Do High-Achieving Students Receive Extra Awards?
+## 9. Do High-Achieving Students Receive Extra Awards?
 
 Some universities provide additional excellence rewards.
 
@@ -566,7 +565,7 @@ They should not be added to the student's expected monthly budget as guaranteed 
 
 ---
 
-# 10. Are University Facilities Included?
+## 10. Are University Facilities Included?
 
 A full scholarship may provide more than money.
 
@@ -582,7 +581,7 @@ KAU lists access to its central library and academic/social/cultural support as 
 
 ---
 
-# What Does "Fully Funded" Actually Mean in Saudi Arabia?
+## What Does "Fully Funded" Actually Mean in Saudi Arabia?
 
 Based on Study in Saudi's official description:
 
@@ -602,7 +601,7 @@ The actual scholarship package is governed by the institution and applicable reg
 
 ---
 
-# Full Scholarship vs Partial Scholarship
+## Full Scholarship vs Partial Scholarship
 
 This distinction can completely change the student's financial planning.
 
@@ -631,7 +630,7 @@ Therefore, before accepting an offer, check exactly what is written under:
 
 ---
 
-# Do Not Confuse "International Admission" With "Fully Funded Scholarship"
+## Do Not Confuse "International Admission" With "Fully Funded Scholarship"
 
 A university may offer international students:
 
@@ -650,7 +649,7 @@ Always verify the funding category.
 
 ---
 
-# University-by-University Benefit Comparison
+## University-by-University Benefit Comparison
 
 The following table uses benefits currently stated on official university pages.
 
@@ -668,7 +667,7 @@ Always treat the exact scholarship award as the final authority for your own ben
 
 ---
 
-# KAUST: A Different Fully Funded Model
+## KAUST: A Different Fully Funded Model
 
 King Abdullah University of Science and Technology operates a separate graduate funding model rather than the normal Study in Saudi scholarship structure.
 
@@ -700,7 +699,7 @@ KAUST estimates the total value of its fellowship at approximately **USD 70,000�
 
 These are:
 
-# **KAUST Fellowship figures**
+**KAUST Fellowship figures**
 
 They are **not Saudi Arabia's universal scholarship stipend rates**.
 
@@ -708,7 +707,7 @@ KAUST operates its own graduate admissions and funding model.
 
 ---
 
-# Why Do Saudi Scholarship Stipend Figures Online Differ?
+## Why Do Saudi Scholarship Stipend Figures Online Differ?
 
 You may see websites claiming:
 
@@ -720,22 +719,22 @@ You may see websites claiming:
 
 Several things can explain this:
 
-## Degree Level
+### Degree Level
 Undergraduate and postgraduate policies may differ.
 
-## Academic Field
+### Academic Field
 Some university stipend systems distinguish scientific from humanities/social-science studies.
 
-## Scholarship Program
+### Scholarship Program
 A standard external scholarship may differ from a research fellowship.
 
-## Additional Research Funding
+### Additional Research Funding
 Some graduate students may receive extra research-related support.
 
-## University-Specific Programs
+### University-Specific Programs
 Special initiatives may have their own funding.
 
-## Old Information
+### Old Information
 Some websites repeat stipend figures that may refer to older rules or different programs.
 
 Therefore:
@@ -744,7 +743,7 @@ Therefore:
 
 ---
 
-# Example: Why SAR 1,000 Is Not a Universal Saudi Scholarship Amount
+## Example: Why SAR 1,000 Is Not a Universal Saudi Scholarship Amount
 
 King Saud University's current general stipend policy lists:
 
@@ -764,7 +763,7 @@ This distinction is essential if scholarship information is going to remain accu
 
 ---
 
-# Can a Saudi Scholarship Cover Family Members?
+## Can a Saudi Scholarship Cover Family Members?
 
 Do not assume your scholarship automatically covers all dependents.
 
@@ -782,7 +781,7 @@ If you plan to bring dependents, ask your university what your specific scholars
 
 ---
 
-# Is Medical Insurance the Same as Scholarship Healthcare?
+## Is Medical Insurance the Same as Scholarship Healthcare?
 
 Not always.
 
@@ -804,7 +803,7 @@ Follow the instructions issued for your visa and scholarship.
 
 ---
 
-# Does the Scholarship Pay for Document Translation?
+## Does the Scholarship Pay for Document Translation?
 
 Do not assume so.
 
@@ -824,7 +823,7 @@ Scholarship benefits generally begin after acceptance/enrollment according to th
 
 ---
 
-# Does the Scholarship Pay for IELTS or TOEFL?
+## Does the Scholarship Pay for IELTS or TOEFL?
 
 There is no Saudi-wide official rule stating that every scholarship reimburses applicants for their pre-admission English test.
 
@@ -834,7 +833,7 @@ Do not assume your test fee will be refunded.
 
 ---
 
-# Does the Scholarship Pay for Attestation?
+## Does the Scholarship Pay for Attestation?
 
 Again, do not assume it.
 
@@ -844,7 +843,7 @@ Applicants should treat pre-application and pre-visa document costs separately u
 
 ---
 
-# When Do Scholarship Benefits Start?
+## When Do Scholarship Benefits Start?
 
 The timing can vary by university.
 
@@ -869,7 +868,7 @@ Students should not assume a stipend begins from the day they submit an applicat
 
 ---
 
-# When Does the Monthly Stipend Start?
+## When Does the Monthly Stipend Start?
 
 There is no single national start date that LISAN.PK can responsibly promise for all universities.
 
@@ -886,7 +885,7 @@ Ask your university after final admission.
 
 ---
 
-# Should You Choose a Saudi University Based on the Highest Stipend?
+## Should You Choose a Saudi University Based on the Highest Stipend?
 
 Usually not.
 
@@ -904,45 +903,45 @@ A slightly higher monthly allowance is not useful if the program does not match 
 
 ---
 
-# What Should You Verify Before Accepting a Saudi Scholarship?
+## What Should You Verify Before Accepting a Saudi Scholarship?
 
 Before making financial or travel plans, obtain clarity on:
 
-## Tuition
+### Tuition
 Is the program fully covered?
 
-## Monthly Allowance
+### Monthly Allowance
 Is there a stipend? What amount does the university currently state?
 
-## Housing
+### Housing
 Is housing included? Is it guaranteed or subject to availability?
 
-## Healthcare
+### Healthcare
 What healthcare arrangement applies?
 
-## Meals
+### Meals
 Free, subsidized or self-funded?
 
-## Travel
+### Travel
 Are annual flights included? Who books the first ticket?
 
-## Arrival Allowance
+### Arrival Allowance
 Is one provided?
 
-## Postgraduate Support
+### Postgraduate Support
 Are books, research or thesis costs supported?
 
-## Dependents
+### Dependents
 What, if anything, is covered?
 
-## Visa / Relocation
+### Visa / Relocation
 Which expenses are provided by the scholarship?
 
 Use the official scholarship letter and university instructions as the final authority.
 
 ---
 
-# Which Benefits Should You Never Assume?
+## Which Benefits Should You Never Assume?
 
 Unless your official scholarship terms confirm them, do not automatically assume:
 
@@ -963,9 +962,9 @@ A strong scholarship guide distinguishes **confirmed benefits** from assumptions
 
 ---
 
-# Benefits Confirmed at Selected Saudi Universities
+## Benefits Confirmed at Selected Saudi Universities
 
-## King Abdulaziz University
+### King Abdulaziz University
 Officially confirms:
 - monthly stipend,
 - arrival allowance,
@@ -979,7 +978,7 @@ Officially confirms:
 
 ---
 
-## King Saud University
+### King Saud University
 Official international-student information confirms:
 - free education,
 - free accommodation based on marital status,
@@ -992,7 +991,7 @@ KSU separately publishes exact stipend amounts under its stipend policy.
 
 ---
 
-## Princess Nourah bint Abdulrahman University
+### Princess Nourah bint Abdulrahman University
 Officially confirms:
 - healthcare,
 - university housing,
@@ -1005,7 +1004,7 @@ Officially confirms:
 
 ---
 
-## Umm Al-Qura University
+### Umm Al-Qura University
 Officially confirms:
 - monthly stipend,
 - two-month arrival allowance,
@@ -1019,7 +1018,7 @@ Officially confirms:
 
 ---
 
-## University of Tabuk
+### University of Tabuk
 Officially confirms:
 - fully equipped housing,
 - free healthcare,
@@ -1030,7 +1029,7 @@ Its current benefits page does not provide a monthly stipend figure, so one shou
 
 ---
 
-## Imam Mohammad Ibn Saud Islamic University
+### Imam Mohammad Ibn Saud Islamic University
 Its official international-student information states that the university awards full scholarships to students from outside Saudi Arabia and provides:
 - free housing,
 - free healthcare,
@@ -1038,7 +1037,7 @@ Its official international-student information states that the university awards
 
 ---
 
-# What Is the Best Saudi Scholarship Financially?
+## What Is the Best Saudi Scholarship Financially?
 
 There is no single answer.
 
@@ -1056,7 +1055,7 @@ But:
 
 ---
 
-# Full Scholarship Benefits vs Your Personal Expenses
+## Full Scholarship Benefits vs Your Personal Expenses
 
 Even with a full scholarship, students should expect some personal expenses.
 
@@ -1081,99 +1080,99 @@ It does not mean the student will never spend personal money.
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## What does a fully funded Saudi scholarship cover?
+### What does a fully funded Saudi scholarship cover?
 
 Study in Saudi states that a full scholarship covers study costs and university/institutional services and provides financial assistance. Saudi Ministry guidance also identifies benefits such as healthcare, housing, arrival allowance and annual travel tickets under applicable regulations.
 
-## Is tuition free on a Saudi full scholarship?
+### Is tuition free on a Saudi full scholarship?
 
 A full scholarship is officially described as covering study costs.
 
-## Do Saudi scholarship students receive a monthly stipend?
+### Do Saudi scholarship students receive a monthly stipend?
 
 Many external scholarship routes include a monthly stipend, but the amount varies by university and program.
 
-## How much is the Saudi scholarship stipend per month?
+### How much is the Saudi scholarship stipend per month?
 
 There is no reliable single Saudi-wide figure that should be applied to every scholarship. Individual universities publish different policies.
 
-## How much does King Saud University pay?
+### How much does King Saud University pay?
 
 KSU's current stipend page lists SAR 1,000/month for scientific studies, SAR 850 for social sciences/humanities and SAR 900 for graduate studies, including foreign scholarship students under that policy.
 
-## Does King Abdulaziz University provide a stipend?
+### Does King Abdulaziz University provide a stipend?
 
 Yes. Its official international-scholarship page confirms a monthly stipend, although the current page does not state one universal monthly SAR amount.
 
-## Is accommodation free?
+### Is accommodation free?
 
 Housing is a recognized scholarship benefit, and several universities explicitly provide free or university accommodation. The precise arrangement varies.
 
-## Does King Saud University provide accommodation?
+### Does King Saud University provide accommodation?
 
 Yes. Its international-student information states that scholarship students receive free accommodation based on marital status.
 
-## Does University of Tabuk provide accommodation?
+### Does University of Tabuk provide accommodation?
 
 Yes. Its official external-scholarship page states that fully equipped student housing is provided.
 
-## Does a Saudi scholarship include healthcare?
+### Does a Saudi scholarship include healthcare?
 
 Healthcare is a recognized external-scholarship benefit, and several universities independently confirm free/university healthcare.
 
-## Does a Saudi scholarship include flight tickets?
+### Does a Saudi scholarship include flight tickets?
 
 Saudi Ministry guidance lists annual travel tickets subject to applicable regulations among external scholarship benefits.
 
-## Do I receive a flight every year?
+### Do I receive a flight every year?
 
 Several universities explicitly confirm annual or academic-year round-trip tickets, but students must follow each institution's rules.
 
-## Does the scholarship include the first flight to Saudi Arabia?
+### Does the scholarship include the first flight to Saudi Arabia?
 
 This varies. PNU, for example, currently states that it reimburses the initial ticket for eligible external scholarship students. Other universities may follow different arrangements.
 
-## Do scholarship students receive an arrival allowance?
+### Do scholarship students receive an arrival allowance?
 
 Saudi Ministry guidance identifies an arrival financial reward as a possible scholarship benefit. Some universities, including PNU and UQU, specify a two-month preparation allowance.
 
-## Are meals free?
+### Are meals free?
 
 Not universally. University of Tabuk states that scholarship students receive free meals, while KAU, PNU and UQU describe subsidized or discounted meal arrangements.
 
-## Do Master's and PhD students get extra benefits?
+### Do Master's and PhD students get extra benefits?
 
 Some institutions offer additional postgraduate support. KAU, for example, lists thesis-printing and graduation-related allowances.
 
-## Does the scholarship cover my family?
+### Does the scholarship cover my family?
 
 Do not assume complete dependent coverage. Saudi Ministry guidance states that healthcare can extend to family members in applicable circumstances, but other family benefits depend on regulations and the university.
 
-## Does the scholarship pay for IELTS?
+### Does the scholarship pay for IELTS?
 
 There is no universal official rule saying Saudi scholarships reimburse applicants for IELTS or TOEFL.
 
-## Does the scholarship pay for document translation?
+### Does the scholarship pay for document translation?
 
 Do not assume so. Translation is generally part of pre-admission application preparation unless the specific scholarship says otherwise.
 
-## Does the scholarship pay for attestation?
+### Does the scholarship pay for attestation?
 
 Not automatically. Authentication may be required, but applicants should check who bears the cost.
 
-## Does fully funded mean I need no personal money?
+### Does fully funded mean I need no personal money?
 
 No. Students can still have personal and pre-departure expenses.
 
-## Is KAUST funding different?
+### Is KAUST funding different?
 
 Yes. KAUST operates a separate graduate fellowship. Its current funding page lists full tuition, stipend, accommodation, health insurance and relocation support, with an estimated fellowship value of USD 70,000–80,000 annually depending on circumstances.
 
 ---
 
-# How to Verify Your Own Scholarship Benefits
+## How to Verify Your Own Scholarship Benefits
 
 Before relying on any scholarship blog, use this sequence:
 
@@ -1205,7 +1204,7 @@ Do not assume that another student's scholarship package is identical to yours.
 
 ---
 
-# Need Guidance on Saudi Scholarship Benefits & Applications?
+## Need Guidance on Saudi Scholarship Benefits & Applications?
 
 If you are evaluating scholarship offers, verifying whether a program is genuinely fully funded, or need certified document translation for your Saudi application:
 
@@ -1218,49 +1217,49 @@ If you are evaluating scholarship offers, verifying whether a program is genuine
 
 ---
 
-# Continue Your Saudi Scholarship Research
+## Continue Your Saudi Scholarship Research
 
-## Which Universities Offer Scholarships?
+### Which Universities Offer Scholarships?
 
 👉 **[Saudi Universities Offering Scholarships 2026/27 for International Students](/blog/saudi-universities-offering-scholarships)**
 
-## Find Actual Programs
+### Find Actual Programs
 
 👉 **[Saudi Arabia Fully Funded Scholarship Programs 2026/27: Bachelor, Master & PhD List](/blog/saudi-fully-funded-scholarship-programs-2026)**
 
-## Check Eligibility
+### Check Eligibility
 
 👉 **[Saudi Scholarship Eligibility for Pakistani Students 2026: Age, Marks, CGPA & Requirements](/blog/saudi-scholarship-eligibility-pakistani-students)**
 
-## Understand the Complete Process
+### Understand the Complete Process
 
 👉 **[Complete Saudi Scholarship Roadmap 2026/27: From Eligibility to Arrival in Saudi Arabia](/blog/saudi-scholarship-complete-roadmap)**
 
-## Understand Scholarship Costs Before Selection
+### Understand Scholarship Costs Before Selection
 
 👉 **[Saudi Scholarship Application Cost in Pakistan 2026: Translation, Documents & Full Support](/blog/saudi-scholarship-application-cost-pakistan)**
 
 ---
 
-# Final Answer: What Does a Saudi Scholarship Cover?
+## Final Answer: What Does a Saudi Scholarship Cover?
 
 A genuine full Saudi scholarship can offer an exceptionally strong funding package.
 
 Official Saudi sources support benefits including:
 
-# **Tuition / Study Costs**
+**Tuition / Study Costs**
 +
-# **Financial Assistance**
+**Financial Assistance**
 +
-# **Housing**
+**Housing**
 +
-# **Healthcare**
+**Healthcare**
 +
-# **Arrival Allowance**
+**Arrival Allowance**
 +
-# **University Student Benefits**
+**University Student Benefits**
 +
-# **Annual Travel Tickets**
+**Annual Travel Tickets**
 
 subject to the rules of the scholarship and educational institution.
 
@@ -1283,7 +1282,7 @@ Therefore, the most accurate answer is:
 
 ---
 
-# Related Saudi Scholarship Guides & Resources
+## Related Saudi Scholarship Guides & Resources
 
 Explore our comprehensive guides to navigate the complete Study in Saudi application, admission, and visa process:
 
@@ -1301,7 +1300,7 @@ Explore our comprehensive guides to navigate the complete Study in Saudi applica
 - 📊 **[Study in Saudi Application Status Guide: Under Process & Accepted](/blog/study-in-saudi-application-status-under-process)** — How to track your portal status, understand approval stages, and fix delays.
 - 🛠️ **[Study in Saudi Portal Problems & Technical Error Fixes](/blog/study-in-saudi-portal-problems-errors)** — Practical solutions for registration glitches, passport upload errors, and portal timeouts.
 
-# Official Sources Used for This Guide
+## Official Sources Used for This Guide
 
 This article was verified using official Saudi government and university information, including:
 
@@ -1317,7 +1316,7 @@ This article was verified using official Saudi government and university informa
 
 ---
 
-# Important Disclaimer
+## Important Disclaimer
 
 LISAN.PK provides independent scholarship information, education guidance, document support and application assistance.
 

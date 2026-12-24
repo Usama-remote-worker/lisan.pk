@@ -1,5 +1,6 @@
 ---
 title: "Saudi Scholarship Application Cost in Pakistan 2026: Translation, Documents & Full Support"
+h1: "Saudi Scholarship Application Cost in Pakistan 2026: Translation, Documents & Full Support"
 date: "2026-09-05"
 summary: "See Saudi scholarship application costs in Pakistan for 2026, including PKR 12,000 Bachelor’s and PKR 15,000 Master’s/PhD document packages, translation rates and application support."
 category: "Scholarship Guides"
@@ -21,8 +22,6 @@ faqs:
   - q: "Does LISAN.PK charge the official Study in Saudi application fee?"
     a: "No. LISAN.PK's prices are private service charges for professional translation and document support, separate from any official government or university fee."
 ---
-
-# Saudi Scholarship Application Cost in Pakistan 2026: Translation, Documents & Full Support
 
 How much does it cost to apply for a Saudi scholarship from Pakistan in 2026?
 
@@ -50,7 +49,7 @@ Official government full scholarships cover tuition and university fees, while p
 
 ---
 
-# Quick Price Guide for 2026
+## Quick Price Guide for 2026
 
 Here are LISAN.PK's current document and translation prices:
 
@@ -70,7 +69,7 @@ Attestation fees, government charges, courier charges, and language-test fees ar
 
 ---
 
-# Fixed Translation Packages: Bachelor’s, Master’s & PhD
+## Fixed Translation Packages: Bachelor’s, Master’s & PhD
 
 ### Bachelor’s Package — PKR 12,000
 Covers translation of standard undergraduate application files (Matric, FSc/FA/ICS, CNIC/B-Form). For document checklists, see our [Bachelor Scholarship Applications Guide](/blog/bachelor-scholarship-applications-2026-documents-you-need-before-21-may).
@@ -83,7 +82,7 @@ Covers translation of doctoral application document sets (Bachelor's and Master'
 
 ---
 
-# Individual Translation Rates
+## Individual Translation Rates
 
 If you only need one or two documents translated:
 * **Normal Document / Degree:** PKR 1,200 per document
@@ -93,7 +92,7 @@ Order certified translation services via our [Certified Arabic Translation Page]
 
 ---
 
-# Complete Application Support Pricing
+## Complete Application Support Pricing
 
 For applicants needing comprehensive guidance (profile assessment, program search, shortlisting, IELTS/MOI review, Study in Saudi portal filing, and final review), **Complete Application Support is quoted after profile assessment**.
 
@@ -107,7 +106,7 @@ Facing errors on the portal? Troubleshoot using our [Study in Saudi Portal Probl
 
 ---
 
-## Send Your Documents for an Exact Quote
+### Send Your Documents for an Exact Quote
 
 **Usama Aimen — KSA Education Consultant**  
 **Call / WhatsApp:** **[0304 4296295](https://wa.me/923044296295?text=Assalamualaikum%2C%20I%20want%20an%20exact%20quote%20for%20my%20Saudi%20scholarship%20documents.)**  

@@ -1,5 +1,6 @@
 ---
 title: "Saudi Scholarship Accepted 2026: What Happens Next? Visa & Travel"
+h1: "Saudi Scholarship Accepted: What Happens Next? Visa, Medical, Ticket & Arrival"
 date: "2026-11-03"
 summary: "Saudi scholarship accepted? Learn what happens next after university or final acceptance: Study in Saudi visa information, medical, insurance, documents, ticket, travel and university registration."
 category: "Scholarship Guides"
@@ -75,53 +76,51 @@ howTo:
       text: "Finalize document verification, obtain your residence permit (Iqama), collect student ID, and receive your study schedule."
 ---
 
-# Saudi Scholarship Accepted: What Happens Next? Visa, Medical, Ticket & Arrival
-
 **If your Saudi scholarship application is accepted, first check whether the portal shows preliminary/university acceptance or final acceptance.** If you have only been “accepted in principle,” further approval may still be pending. Once final acceptance is reached, applicable international students outside Saudi Arabia move into the educational-visa stage through Study in Saudi.
 
 The general post-acceptance journey is:
 
-# Acceptance
+## Acceptance
 
 ↓
 
-# Confirm Whether It Is Final
+## Confirm Whether It Is Final
 
 ↓
 
-# Complete Educational Visa Information
+## Complete Educational Visa Information
 
 ↓
 
-# University / Official Visa Processing
+## University / Official Visa Processing
 
 ↓
 
-# Medical + Insurance + Required Documents
+## Medical + Insurance + Required Documents
 
 ↓
 
-# Visa Issued
+## Visa Issued
 
 ↓
 
-# Confirm Reporting Date & Ticket
+## Confirm Reporting Date & Ticket
 
 ↓
 
-# Travel to Saudi Arabia
+## Travel to Saudi Arabia
 
 ↓
 
-# Report to University
+## Report to University
 
 ↓
 
-# Residence / University Registration
+## Residence / University Registration
 
 ↓
 
-# Begin Study
+## Begin Study
 
 Do **not** immediately:
 
@@ -139,7 +138,7 @@ Acceptance begins the **post-admission phase**. It does not automatically mean y
 
 ---
 
-# Quick Answer: What Should I Do After Saudi Scholarship Acceptance?
+## Quick Answer: What Should I Do After Saudi Scholarship Acceptance?
 
 | Stage | What You Should Do |
 
@@ -180,25 +179,25 @@ Acceptance begins the **post-admission phase**. It does not automatically mean y
 
 ---
 
-# Step 1: Determine What “Accepted” Actually Means
+## Step 1: Determine What “Accepted” Actually Means
 
-## Direct Answer
+### Direct Answer
 
 **Not every acceptance status means the entire Saudi scholarship process is finished.**
 
 The Study in Saudi student manual shows an example where the student is:
 
-# **“accepted in principle successfully”**
+**“accepted in principle successfully”**
 
 but the application still says:
 
-# **“Waiting for final acceptance into the program.”**
+**“Waiting for final acceptance into the program.”**
 
 Therefore, first identify the exact wording in your application.
 
 ---
 
-# Preliminary / Initial Acceptance
+## Preliminary / Initial Acceptance
 
 This generally means the university has taken a positive action, but another stage may remain.
 
@@ -238,9 +237,9 @@ At this stage:
 
 ---
 
-# Final Acceptance
+## Final Acceptance
 
-## Direct Answer
+### Direct Answer
 
 **Final acceptance is the stage that can trigger the educational-visa process for eligible applicants outside Saudi Arabia.**
 
@@ -248,19 +247,19 @@ The official Study in Saudi student manual states that, upon final acceptance, n
 
 This is the transition from:
 
-# Academic Admission
+## Academic Admission
 
 to:
 
-# Immigration / Visa Processing
+## Immigration / Visa Processing
 
 ---
 
-# Step 2: Open Your Application in Study in Saudi
+## Step 2: Open Your Application in Study in Saudi
 
 After acceptance, keep using:
 
-# My Services
+## My Services
 
 → # My Applications
 
@@ -268,7 +267,7 @@ The official manual states that applicants can see all submitted applications an
 
 Click your:
 
-# **Application Number**
+**Application Number**
 
 to open the details.
 
@@ -278,9 +277,9 @@ The live portal should remain one of your primary sources.
 
 ---
 
-# Step 3: Look for “Complete Visa Application”
+## Step 3: Look for “Complete Visa Application”
 
-## Direct Answer
+### Direct Answer
 
 **When your application reaches the appropriate final-acceptance stage, Study in Saudi may change the application status to a visa-action stage such as “Complete Visa Application.”**
 
@@ -288,43 +287,43 @@ The official student manual shows exactly this type of status under My Applicati
 
 The application page then provides:
 
-# **Visa Information**
+**Visa Information**
 
 for the applicant to complete.
 
 ---
 
-# Do I Fill the Visa Form After Preliminary Acceptance?
+## Do I Fill the Visa Form After Preliminary Acceptance?
 
-## Direct Answer
+### Direct Answer
 
 **Not merely because you have preliminary acceptance.**
 
 The official manual specifically connects educational-visa completion with:
 
-# **final acceptance.**
+**final acceptance.**
 
 Wait for the action available in your actual portal account.
 
 ---
 
-# Step 4: Complete the Study in Saudi Visa Information
+## Step 4: Complete the Study in Saudi Visa Information
 
 The official Study in Saudi manual shows this route:
 
-# My Services
+## My Services
 
 ↓
 
-# My Applications
+## My Applications
 
 ↓
 
-# Application Number
+## Application Number
 
 ↓
 
-# Visa Information
+## Visa Information
 
 The applicant completes:
 
@@ -336,7 +335,7 @@ The applicant completes:
 
 ---
 
-# What Does the Visa Form Include?
+## What Does the Visa Form Include?
 
 The official manual shows visa information including fields related to:
 
@@ -372,9 +371,9 @@ Never copy another student's answers.
 
 ---
 
-# Step 5: Submit Visa Information Carefully
+## Step 5: Submit Visa Information Carefully
 
-## Direct Answer
+### Direct Answer
 
 **Review everything before sending because the visa information is forwarded to the university where you were accepted.**
 
@@ -386,21 +385,21 @@ After confirmation, the portal displays a message indicating that the educationa
 
 ---
 
-# Does Submitting Visa Information Mean My Visa Is Issued?
+## Does Submitting Visa Information Mean My Visa Is Issued?
 
-# **No.**
+**No.**
 
 This is one of the most important distinctions.
 
-# Final Acceptance
+## Final Acceptance
 
 ≠
 
-# Visa Form Submitted
+## Visa Form Submitted
 
 ≠
 
-# Visa Issued
+## Visa Issued
 
 Visa submission begins the next stage.
 
@@ -408,9 +407,9 @@ Do not book travel merely because you completed the Study in Saudi visa form.
 
 ---
 
-# Step 6: Check Your Passport Immediately
+## Step 6: Check Your Passport Immediately
 
-## Direct Answer
+### Direct Answer
 
 **Your passport should have at least six months of validity remaining for the long-term Saudi educational visa.**
 
@@ -440,7 +439,7 @@ Check:
 
 ---
 
-# What If My Passport Has Changed?
+## What If My Passport Has Changed?
 
 Do not ignore the difference.
 
@@ -460,9 +459,9 @@ Do not create false data to bypass the mismatch.
 
 ---
 
-# Step 7: Prepare for the Medical Requirement
+## Step 7: Prepare for the Medical Requirement
 
-## Direct Answer
+### Direct Answer
 
 **A medical report proving freedom from infectious diseases is part of the Saudi study/long-term educational visa requirements.**
 
@@ -476,7 +475,7 @@ Wait for the instructions applicable to your visa case.
 
 ---
 
-# Why Not Take the Medical Immediately?
+## Why Not Take the Medical Immediately?
 
 Because the process may specify:
 
@@ -498,23 +497,23 @@ Use the separate guide:
 
 ---
 
-# Step 8: Complete Medical Insurance
+## Step 8: Complete Medical Insurance
 
-## Direct Answer
+### Direct Answer
 
 **Long-term educational-visa applicants should be prepared to satisfy the medical-insurance requirement applicable to their visa.**
 
 Do not confuse:
 
-# Medical Examination
+## Medical Examination
 
 with:
 
-# Medical Insurance
+## Medical Insurance
 
 and do not confuse either with:
 
-# University Healthcare Benefits.
+## University Healthcare Benefits.
 
 They are different concepts.
 
@@ -524,9 +523,9 @@ Follow the instructions for your actual case.
 
 ---
 
-# Step 9: Prepare Any Required Authenticated Documents
+## Step 9: Prepare Any Required Authenticated Documents
 
-## Direct Answer
+### Direct Answer
 
 **Only authenticate the documents your university or visa process actually requires.**
 
@@ -554,7 +553,7 @@ Use the full guide:
 
 ---
 
-# Step 10: Wait for Official Visa Processing
+## Step 10: Wait for Official Visa Processing
 
 Once your:
 
@@ -582,9 +581,9 @@ No consultant can guarantee:
 
 ---
 
-# How Long Does the Visa Take After Acceptance?
+## How Long Does the Visa Take After Acceptance?
 
-## Direct Answer
+### Direct Answer
 
 **There is no single official processing time that applies to every international scholarship student.**
 
@@ -612,11 +611,11 @@ There is no responsible universal rule like that.
 
 ---
 
-# Step 11: Do Not Stop Checking Study in Saudi
+## Step 11: Do Not Stop Checking Study in Saudi
 
 Even after acceptance, continue monitoring:
 
-# My Applications
+## My Applications
 
 The official Study in Saudi manual says the applications area is where students track submitted applications and their statuses.
 
@@ -630,9 +629,9 @@ Also check:
 
 ---
 
-# Step 12: Wait Until the Visa Is Actually Issued
+## Step 12: Wait Until the Visa Is Actually Issued
 
-## Direct Answer
+### Direct Answer
 
 **Do not treat acceptance or visa-form submission as permission to travel.**
 
@@ -656,27 +655,27 @@ Resolve errors before travelling.
 
 ---
 
-# The Four Different Milestones Students Commonly Confuse
+## The Four Different Milestones Students Commonly Confuse
 
-# 1. University / Preliminary Acceptance
+## 1. University / Preliminary Acceptance
 
 A positive academic decision.
 
 ↓
 
-# 2. Final Acceptance
+## 2. Final Acceptance
 
 The admission process reaches the stage needed for the next official action.
 
 ↓
 
-# 3. Visa Application / Visa Information
+## 3. Visa Application / Visa Information
 
 Educational-visa data is submitted.
 
 ↓
 
-# 4. Visa Issued
+## 4. Visa Issued
 
 Immigration authorization has actually been granted.
 
@@ -684,9 +683,9 @@ These are not the same event.
 
 ---
 
-# Step 13: Confirm Your University Reporting Date
+## Step 13: Confirm Your University Reporting Date
 
-## Direct Answer
+### Direct Answer
 
 **Do not assume the visa issue date is automatically the date you should fly.**
 
@@ -722,15 +721,15 @@ The actual arrival arrangements differ by institution.
 
 ---
 
-# Step 14: Confirm Who Handles the Flight Ticket
+## Step 14: Confirm Who Handles the Flight Ticket
 
-## Direct Answer
+### Direct Answer
 
 **Do not automatically purchase a ticket expecting reimbursement.**
 
 Saudi Ministry guidance lists:
 
-# **annual travel tickets**
+**annual travel tickets**
 
 among benefits external scholarship students may receive, subject to applicable regulations.
 
@@ -748,7 +747,7 @@ Ask the university.
 
 ---
 
-# Questions to Ask Before Buying the Ticket
+## Questions to Ask Before Buying the Ticket
 
 Ask:
 
@@ -780,9 +779,9 @@ Do this **before paying**.
 
 ---
 
-# Does Every Saudi Full Scholarship Include a Free First Ticket?
+## Does Every Saudi Full Scholarship Include a Free First Ticket?
 
-## Direct Answer
+### Direct Answer
 
 **Do not make that universal claim.**
 
@@ -802,7 +801,7 @@ Your scholarship award and university instruction are the final authority.
 
 ---
 
-# Step 15: Prepare for Arrival Allowance, Housing & Healthcare
+## Step 15: Prepare for Arrival Allowance, Housing & Healthcare
 
 Saudi Ministry guidance lists several potential benefits of external scholarships, including:
 
@@ -834,9 +833,9 @@ The university may need to complete:
 
 ---
 
-# Will I Receive Money at the Airport?
+## Will I Receive Money at the Airport?
 
-## Direct Answer
+### Direct Answer
 
 **Do not assume the arrival allowance is physically handed to every student at the airport.**
 
@@ -854,7 +853,7 @@ Applying to Saudi universities requires precision in eligibility verification, d
 
 ---
 
-# Step 16: Prepare a Hand-Luggage Document Folder
+## Step 16: Prepare a Hand-Luggage Document Folder
 
 Do not place all important originals in checked baggage.
 
@@ -886,9 +885,9 @@ Also keep secure digital copies.
 
 ---
 
-# Should I Carry Original Degrees to Saudi Arabia?
+## Should I Carry Original Degrees to Saudi Arabia?
 
-## Direct Answer
+### Direct Answer
 
 **If your university instructs you to bring original or authenticated academic documents, carry them.**
 
@@ -902,7 +901,7 @@ Follow the exact university enrollment instructions.
 
 ---
 
-# Step 17: Travel to Saudi Arabia
+## Step 17: Travel to Saudi Arabia
 
 After:
 
@@ -920,7 +919,7 @@ Keep admission details accessible during travel.
 
 ---
 
-# Step 18: University Reception / International Student Office
+## Step 18: University Reception / International Student Office
 
 The official Study in Saudi long-program process includes:
 
@@ -946,7 +945,7 @@ Confirm before travelling.
 
 ---
 
-# Step 19: Report to the University
+## Step 19: Report to the University
 
 After arrival, follow the university's instructions.
 
@@ -968,7 +967,7 @@ Do this within the required time.
 
 ---
 
-# Step 20: Complete Original Document Verification
+## Step 20: Complete Original Document Verification
 
 The university may verify:
 
@@ -988,9 +987,9 @@ Do not assume final online admission eliminates document verification.
 
 ---
 
-# Step 21: Complete Residence / Iqama Formalities
+## Step 21: Complete Residence / Iqama Formalities
 
-## Direct Answer
+### Direct Answer
 
 **Saudi Ministry of Education guidance states that scholarship recipients may obtain a free residence permit for the duration of study after arrival, based on a letter from the university; the university's passport department normally handles the process.**
 
@@ -998,21 +997,21 @@ This is a post-arrival process.
 
 A student should therefore distinguish:
 
-# Educational Visa
+## Educational Visa
 
 used to enter Saudi Arabia
 
 from:
 
-# Residence Permit / Iqama
+## Residence Permit / Iqama
 
 handled after arrival under the applicable process.
 
 ---
 
-# Do I Need to Apply for Iqama Before Traveling?
+## Do I Need to Apply for Iqama Before Traveling?
 
-## Direct Answer
+### Direct Answer
 
 **The Ministry guidance places the scholarship student's residence-permit process after arrival.**
 
@@ -1020,7 +1019,7 @@ Follow your university's instructions once you reach Saudi Arabia.
 
 ---
 
-# Step 22: Complete Student Registration
+## Step 22: Complete Student Registration
 
 The university may then activate:
 
@@ -1040,7 +1039,7 @@ The official Study in Saudi long-program sequence specifically includes receivin
 
 ---
 
-# Step 23: Complete Scholarship Financial Setup
+## Step 23: Complete Scholarship Financial Setup
 
 Depending on the university, this may include:
 
@@ -1066,7 +1065,7 @@ The university may first need to confirm:
 
 ---
 
-# Step 24: Complete Housing
+## Step 24: Complete Housing
 
 If your scholarship includes university accommodation, follow the university's allocation process.
 
@@ -1086,11 +1085,11 @@ can vary.
 
 ---
 
-# Step 25: Attend International Student Orientation
+## Step 25: Attend International Student Orientation
 
 The official Study in Saudi process includes an:
 
-# **induction program for international students**
+**induction program for international students**
 
 after arrival and university coordination.
 
@@ -1114,11 +1113,11 @@ It can explain:
 
 ---
 
-# Step 26: Receive Your Study Schedule
+## Step 26: Receive Your Study Schedule
 
 The official Study in Saudi process lists receiving the:
 
-# **study schedule**
+**study schedule**
 
 before beginning studies.
 
@@ -1144,29 +1143,29 @@ Postgraduate students may additionally receive information about:
 
 ---
 
-# Step 27: Begin Study
+## Step 27: Begin Study
 
 At this point the major scholarship application journey is complete.
 
 You have moved from:
 
-# Applicant
+## Applicant
 
 ↓
 
-# Accepted Student
+## Accepted Student
 
 ↓
 
-# Visa Holder
+## Visa Holder
 
 ↓
 
-# Arrived International Student
+## Arrived International Student
 
 ↓
 
-# Registered Scholarship Student
+## Registered Scholarship Student
 
 Your responsibility shifts toward:
 
@@ -1182,9 +1181,9 @@ Your responsibility shifts toward:
 
 ---
 
-# What Should I Do in the First 24 Hours After Final Acceptance?
+## What Should I Do in the First 24 Hours After Final Acceptance?
 
-## Direct Answer
+### Direct Answer
 
 Do these five things first:
 
@@ -1234,7 +1233,7 @@ Wait for the required next action.
 
 ---
 
-# What Should I Do in the First Week?
+## What Should I Do in the First Week?
 
 If the visa stage has opened:
 
@@ -1258,7 +1257,7 @@ Do not create another application to “fix” the delay.
 
 ---
 
-# Accepted in Principle vs Final Acceptance
+## Accepted in Principle vs Final Acceptance
 
 | Status | Meaning | Action |
 
@@ -1278,9 +1277,9 @@ This distinction is one of the most important parts of the entire Saudi scholars
 
 ---
 
-# What If My Status Says “Accepted” but I Cannot See Visa Information?
+## What If My Status Says “Accepted” but I Cannot See Visa Information?
 
-## Direct Answer
+### Direct Answer
 
 **First determine whether the acceptance is preliminary or final.**
 
@@ -1302,19 +1301,19 @@ Do not create duplicate applications.
 
 ---
 
-# What If I Receive Final Acceptance but My Passport Is Expiring?
+## What If I Receive Final Acceptance but My Passport Is Expiring?
 
 Resolve it before visa/travel completion.
 
 The current Study in Saudi FAQ states that the educational visa requires at least:
 
-# **6 months passport validity.**
+**6 months passport validity.**
 
 If renewal is necessary, preserve both old and new passport information and obtain official instructions for updating the visa case.
 
 ---
 
-# What If My Name Is Wrong?
+## What If My Name Is Wrong?
 
 Do not proceed silently.
 
@@ -1332,7 +1331,7 @@ Use official correction/support routes before the error reaches the visa or trav
 
 ---
 
-# What If I Have Not Attested My Degree Yet?
+## What If I Have Not Attested My Degree Yet?
 
 Do not panic.
 
@@ -1352,7 +1351,7 @@ Use the separate **[Saudi Scholarship Document Attestation Pakistan 2026 Guide](
 
 ---
 
-# What If I Have Not Done the Medical Yet?
+## What If I Have Not Done the Medical Yet?
 
 That can be completely normal.
 
@@ -1366,9 +1365,9 @@ Different cases can move at different speeds.
 
 ---
 
-# What If Someone Else Got a Visa Before Me?
+## What If Someone Else Got a Visa Before Me?
 
-## Direct Answer
+### Direct Answer
 
 **Do not assume there is a problem with your application solely because another student's visa moved faster.**
 
@@ -1392,7 +1391,7 @@ Follow your own status.
 
 ---
 
-# What If My Friend Received a Ticket but I Did Not?
+## What If My Friend Received a Ticket but I Did Not?
 
 Ticket arrangements can vary by:
 
@@ -1408,7 +1407,7 @@ Saudi Ministry guidance recognizes annual travel tickets among external scholars
 
 ---
 
-# What If My Scholarship Says Fully Funded?
+## What If My Scholarship Says Fully Funded?
 
 A full scholarship may provide substantial benefits.
 
@@ -1432,9 +1431,9 @@ Wait for university instructions.
 
 ---
 
-# Should I Resign From My Job After Acceptance?
+## Should I Resign From My Job After Acceptance?
 
-## Direct Answer
+### Direct Answer
 
 **Do not make an irreversible decision based only on preliminary acceptance.**
 
@@ -1450,7 +1449,7 @@ Your personal circumstances may differ, but preliminary acceptance alone should 
 
 ---
 
-# Should I Buy Clothes, Luggage and Everything Immediately?
+## Should I Buy Clothes, Luggage and Everything Immediately?
 
 Basic preparation is fine.
 
@@ -1466,71 +1465,71 @@ The safest preparation is staged.
 
 ---
 
-# Common Post-Acceptance Mistakes
+## Common Post-Acceptance Mistakes
 
-## Mistake 1: Treating Preliminary Acceptance as Final
+### Mistake 1: Treating Preliminary Acceptance as Final
 
 The official manual shows they are different.
 
 ---
 
-## Mistake 2: Buying the Ticket Immediately
+### Mistake 2: Buying the Ticket Immediately
 
 Wait for visa issuance and university instructions.
 
 ---
 
-## Mistake 3: Doing Medical Too Early
+### Mistake 3: Doing Medical Too Early
 
 Complete it at the appropriate visa stage.
 
 ---
 
-## Mistake 4: Assuming Visa Information Submission Means Visa Issued
+### Mistake 4: Assuming Visa Information Submission Means Visa Issued
 
 It does not.
 
 ---
 
-## Mistake 5: Ignoring Passport Validity
+### Mistake 5: Ignoring Passport Validity
 
 Six-month validity is required under the current educational-visa conditions.
 
 ---
 
-## Mistake 6: Ignoring Study in Saudi After Acceptance
+### Mistake 6: Ignoring Study in Saudi After Acceptance
 
 The portal remains important for post-acceptance actions.
 
 ---
 
-## Mistake 7: Paying an Agent Who Guarantees Visa Approval
+### Mistake 7: Paying an Agent Who Guarantees Visa Approval
 
 No private person controls official visa issuance.
 
 ---
 
-## Mistake 8: Booking Any Flight and Expecting Reimbursement
+### Mistake 8: Booking Any Flight and Expecting Reimbursement
 
 Confirm the university's ticket process first.
 
 ---
 
-## Mistake 9: Travelling Without Required Originals
+### Mistake 9: Travelling Without Required Originals
 
 Follow university enrollment instructions.
 
 ---
 
-## Mistake 10: Assuming Arrival Ends the Process
+### Mistake 10: Assuming Arrival Ends the Process
 
 You still need university registration and residence formalities.
 
 ---
 
-# Post-Acceptance Checklist
+## Post-Acceptance Checklist
 
-## Acceptance
+### Acceptance
 
 ☐ Identify preliminary vs final acceptance  
 
@@ -1538,7 +1537,7 @@ You still need university registration and residence formalities.
 
 ☐ Download/save acceptance evidence  
 
-## Passport
+### Passport
 
 ☐ Name correct  
 
@@ -1546,7 +1545,7 @@ You still need university registration and residence formalities.
 
 ☐ Passport has sufficient validity  
 
-## Visa
+### Visa
 
 ☐ Visa Information available  
 
@@ -1554,7 +1553,7 @@ You still need university registration and residence formalities.
 
 ☐ Visa data submitted  
 
-## Documents
+### Documents
 
 ☐ Required authentication checked  
 
@@ -1564,7 +1563,7 @@ You still need university registration and residence formalities.
 
 ☐ Translation completed where required  
 
-## Health
+### Health
 
 ☐ Medical instructions received  
 
@@ -1572,7 +1571,7 @@ You still need university registration and residence formalities.
 
 ☐ Insurance completed where required  
 
-## Visa Issuance
+### Visa Issuance
 
 ☐ Visa actually issued  
 
@@ -1582,7 +1581,7 @@ You still need university registration and residence formalities.
 
 ☐ Visa validity checked  
 
-## Travel
+### Travel
 
 ☐ Reporting date confirmed  
 
@@ -1590,7 +1589,7 @@ You still need university registration and residence formalities.
 
 ☐ Housing instructions received  
 
-## Arrival
+### Arrival
 
 ☐ Report to university  
 
@@ -1621,183 +1620,183 @@ Have questions about preliminary vs final acceptance, Study in Saudi visa inform
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## My Saudi scholarship is accepted. What should I do first?
+### My Saudi scholarship is accepted. What should I do first?
 
 **Check whether your acceptance is preliminary or final.** Preliminary acceptance can still be waiting for final approval.
 
-## What does “accepted in principle” mean?
+### What does “accepted in principle” mean?
 
 The Study in Saudi student manual shows it as a positive university-stage result while the applicant is still waiting for final acceptance.
 
-## Does university acceptance mean my visa is approved?
+### Does university acceptance mean my visa is approved?
 
 No.
 
-## When does the educational visa stage begin?
+### When does the educational visa stage begin?
 
 The official Study in Saudi manual states that applicable international students complete educational-visa information upon final acceptance.
 
-## Where do I complete the visa information?
+### Where do I complete the visa information?
 
 The manual shows:
 
 **My Services → My Applications → Application Number → Visa Information.**
 
-## What does “Complete Visa Application” mean?
+### What does “Complete Visa Application” mean?
 
 It indicates that visa information needs to be completed as part of the post-acceptance process. The official manual shows this as a specific application status.
 
-## Does completing the visa form mean my visa is issued?
+### Does completing the visa form mean my visa is issued?
 
 No. It means the educational-visa information has been submitted for further processing.
 
-## Do I need a medical after acceptance?
+### Do I need a medical after acceptance?
 
 A medical report proving freedom from infectious diseases is part of the current study requirements. Complete it when instructed at the correct visa stage.
 
-## Do I need medical insurance?
+### Do I need medical insurance?
 
 Follow the long-term educational-visa requirements and your university's instructions.
 
-## How much passport validity do I need?
+### How much passport validity do I need?
 
 At least six months under the current educational-visa requirements.
 
-## Should I buy my ticket immediately after acceptance?
+### Should I buy my ticket immediately after acceptance?
 
 No. Wait until visa issuance and university reporting/ticket instructions.
 
-## Does a full Saudi scholarship include flight tickets?
+### Does a full Saudi scholarship include flight tickets?
 
 Saudi Ministry guidance lists annual travel tickets among external scholarship benefits, subject to applicable regulations. Confirm the exact arrangement with your university.
 
-## Does the university provide accommodation?
+### Does the university provide accommodation?
 
 Housing is one of the benefits identified for external scholarship students under Saudi Ministry guidance, subject to the applicable scholarship/regulations.
 
-## Will I receive an arrival allowance?
+### Will I receive an arrival allowance?
 
 Saudi Ministry guidance lists a financial reward on arrival among possible external scholarship benefits. Implementation depends on the university/regulations.
 
-## Do I get healthcare?
+### Do I get healthcare?
 
 Healthcare is listed among external scholarship benefits under the applicable rules.
 
-## What happens after I land in Saudi Arabia?
+### What happens after I land in Saudi Arabia?
 
 The official Study in Saudi process includes arrival, university-coordinated reception where applicable, induction, receiving the study schedule and beginning studies.
 
-## Do scholarship students receive an Iqama?
+### Do scholarship students receive an Iqama?
 
 Saudi Ministry guidance says scholarship recipients may obtain a free residence permit for their study duration after arrival, based on a university letter and generally processed through the university's passport department.
 
-## Is the visa the same as Iqama?
+### Is the visa the same as Iqama?
 
 No. The educational visa is used for entry/study processing; the residence permit is handled after arrival under the applicable process.
 
-## Can a consultant guarantee what happens after acceptance?
+### Can a consultant guarantee what happens after acceptance?
 
 No. Consultants can assist with documents and understanding the process, but cannot guarantee Ministry decisions, visa issuance or university actions.
 
 ---
 
-# The Complete Post-Acceptance Process in One Flow
+## The Complete Post-Acceptance Process in One Flow
 
-# University / Preliminary Acceptance
-
-↓
-
-# Wait for Final Acceptance
+## University / Preliminary Acceptance
 
 ↓
 
-# Final Acceptance
+## Wait for Final Acceptance
 
 ↓
 
-# Open Visa Information
+## Final Acceptance
 
 ↓
 
-# Complete Pledges & Security Information
+## Open Visa Information
 
 ↓
 
-# Complete Educational Visa Data
+## Complete Pledges & Security Information
 
 ↓
 
-# Submit Visa Information
+## Complete Educational Visa Data
 
 ↓
 
-# University / Official Processing
+## Submit Visa Information
 
 ↓
 
-# Medical When Instructed
+## University / Official Processing
 
 ↓
 
-# Insurance & Required Documents
+## Medical When Instructed
 
 ↓
 
-# Visa Issued
+## Insurance & Required Documents
 
 ↓
 
-# Verify Visa
+## Visa Issued
 
 ↓
 
-# Confirm University Reporting Date
+## Verify Visa
 
 ↓
 
-# Confirm Ticket Arrangement
+## Confirm University Reporting Date
 
 ↓
 
-# Travel
+## Confirm Ticket Arrangement
 
 ↓
 
-# University Reception / Reporting
+## Travel
 
 ↓
 
-# Original Document Verification
+## University Reception / Reporting
 
 ↓
 
-# Residence Permit / Iqama Process
+## Original Document Verification
 
 ↓
 
-# Student Registration
+## Residence Permit / Iqama Process
 
 ↓
 
-# Scholarship / Housing Setup
+## Student Registration
 
 ↓
 
-# Orientation
+## Scholarship / Housing Setup
 
 ↓
 
-# Study Schedule
+## Orientation
 
 ↓
 
-# Begin Study
+## Study Schedule
+
+↓
+
+## Begin Study
 
 ---
 
-# The Most Important Rule After Acceptance
+## The Most Important Rule After Acceptance
 
 Do not think:
 
@@ -1805,11 +1804,11 @@ Do not think:
 
 Think:
 
-# **Academic Stage Complete**
+**Academic Stage Complete**
 
 ↓
 
-# **Now Begin the Visa and Arrival Stage**
+**Now Begin the Visa and Arrival Stage**
 
 The student who handles this stage correctly does not rush.
 
@@ -1831,7 +1830,7 @@ They:
 
 ---
 
-# Related Saudi Scholarship Guides & Resources
+## Related Saudi Scholarship Guides & Resources
 
 Explore our comprehensive guides to navigate the complete Study in Saudi application, admission, and visa process:
 
@@ -1849,13 +1848,13 @@ Explore our comprehensive guides to navigate the complete Study in Saudi applica
 - 📊 **[Study in Saudi Application Status Guide: Under Process & Accepted](/blog/study-in-saudi-application-status-under-process)** — How to track your portal status, understand approval stages, and fix delays.
 - 🛠️ **[Study in Saudi Portal Problems & Technical Error Fixes](/blog/study-in-saudi-portal-problems-errors)** — Practical solutions for registration glitches, passport upload errors, and portal timeouts.
 
-# Final Answer: What Happens After Saudi Scholarship Acceptance?
+## Final Answer: What Happens After Saudi Scholarship Acceptance?
 
 **First determine whether the acceptance is preliminary or final. If it is only “accepted in principle,” continue waiting for final acceptance. Once final acceptance is reached, applicable international students move into the Study in Saudi educational-visa process.**
 
 The correct order is:
 
-# **Final Acceptance**
+**Final Acceptance**
 
 → **Educational Visa Information**
 
@@ -1887,7 +1886,7 @@ After arrival, Saudi Ministry guidance says scholarship recipients may obtain th
 
 ---
 
-# Official Sources Used
+## Official Sources Used
 
 This guide was verified using primary Saudi government sources including:
 
@@ -1921,7 +1920,7 @@ The Saudi Ministry of Education separately confirms scholarship-arrival benefits
 
 ---
 
-# Important Disclaimer
+## Important Disclaimer
 
 LISAN.PK provides independent scholarship information, education guidance, translation, document support and application assistance.
 

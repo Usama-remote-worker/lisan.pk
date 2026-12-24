@@ -1,5 +1,6 @@
 ---
 title: "Saudi Scholarship Consultant Pakistan 2026: Application & Program Selection Help"
+h1: "Saudi Scholarship Consultant Pakistan 2026: Application & Program Selection Help"
 date: "2026-09-05"
 summary: "Looking for a Saudi scholarship consultant in Pakistan? Compare DIY vs assisted applications, program selection, eligibility, documents, Study in Saudi support and consultancy services."
 category: "Scholarship Guides"
@@ -19,8 +20,6 @@ faqs:
   - q: "Can LISAN.PK translate scholarship documents?"
     a: "LISAN.PK can assist with certified Arabic translation where a translation is actually required by the target application."
 ---
-
-# Saudi Scholarship Consultant Pakistan 2026: Application & Program Selection Help
 
 Applying for a Saudi scholarship may look straightforward: choose a university, upload your documents and submit the application.
 
@@ -50,7 +49,7 @@ The real value of consultancy is helping you assess your academic profile, ident
 
 ---
 
-# DIY vs Documentation Support vs Full Application Assistance
+## DIY vs Documentation Support vs Full Application Assistance
 
 Not every applicant needs the same level of support.
 
@@ -64,7 +63,7 @@ For a detailed side-by-side comparison of Package 1 (Documents & Translation) vs
 
 ---
 
-# Option 1: Apply for the Saudi Scholarship Yourself (DIY)
+## Option 1: Apply for the Saudi Scholarship Yourself (DIY)
 
 A DIY application is completely valid. Follow this structured process:
 
@@ -77,7 +76,7 @@ A DIY application is completely valid. Follow this structured process:
 
 ---
 
-# Option 2: Saudi Scholarship Documentation Support
+## Option 2: Saudi Scholarship Documentation Support
 
 Some applicants already know where they want to apply, but need help with paperwork. Support includes:
 
@@ -89,7 +88,7 @@ Some applicants already know where they want to apply, but need help with paperw
 
 ---
 
-# Option 3: Full Saudi Scholarship Application Assistance
+## Option 3: Full Saudi Scholarship Application Assistance
 
 Full application support includes end-to-end guidance:
 
@@ -99,7 +98,7 @@ Profile Assessment → Program Shortlisting → Eligibility Verification → IEL
 
 ---
 
-## Get Your Saudi Scholarship Profile Assessed
+### Get Your Saudi Scholarship Profile Assessed
 
 Send us your profile details for one-on-one evaluation:
 
@@ -110,7 +109,7 @@ Send us your profile details for one-on-one evaluation:
 
 ---
 
-# What Can a Saudi Scholarship Consultant Actually Do?
+## What Can a Saudi Scholarship Consultant Actually Do?
 
 1. **Profile Assessment:** Evaluates your age, marks/CGPA, qualification, and target degree (Bachelor's, Master's, or PhD).
 2. **Program Shortlisting:** Filters programs across Engineering, Computer Science, AI, Business, Sciences, and Humanities based on your profile.
@@ -121,7 +120,7 @@ Send us your profile details for one-on-one evaluation:
 
 ---
 
-# What a Saudi Scholarship Consultant Cannot Do
+## What a Saudi Scholarship Consultant Cannot Do
 
 * ❌ Cannot guarantee admission or scholarship selection.
 * ❌ Cannot influence Saudi university admission boards or government authorities.
@@ -130,7 +129,7 @@ Send us your profile details for one-on-one evaluation:
 
 ---
 
-# Warning Signs When Choosing an Agency in Pakistan
+## Warning Signs When Choosing an Agency in Pakistan
 
 Be careful if an agency makes claims such as:
 * *"100% Fully Funded Scholarship Guaranteed"*
@@ -142,7 +141,7 @@ No legitimate consultant can guarantee admissions.
 
 ---
 
-# Get Saudi Scholarship Application Help
+## Get Saudi Scholarship Application Help
 
 ### Application Window: 16 September – 6 October 2026
 

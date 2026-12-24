@@ -1,5 +1,6 @@
 ---
 title: "Saudi Computer Science & AI Scholarships 2026/27"
+h1: "Saudi Computer Science & AI Scholarships 2026/27: Bachelor's, Master's & PhD Programs"
 date: "2026-11-03"
 summary: "Explore verified Computer Science, AI, Data Science, Cybersecurity and IT scholarship opportunities in Saudi Arabia for international students, including Bachelor's, Master's and PhD routes."
 category: "Scholarship Guides"
@@ -75,8 +76,6 @@ howTo:
       text: "Confirm active intake status on Study in Saudi or direct university portals (e.g. KAUST)."
 ---
 
-# Saudi Computer Science & AI Scholarships 2026/27: Bachelor's, Master's & PhD Programs
-
 **Yes. International students can study Computer Science and related technology fields in Saudi Arabia through scholarship routes.** Verified opportunities include Bachelor's programs in Computer Science, Software Engineering, Information Systems and IT, as well as graduate study in Computer Science, Artificial Intelligence, Data Science, Cybersecurity and related research fields.
 
 However, **program availability and funding are not the same thing**. Some programs are fully funded, some receive partial tuition support, some are tuition-free academic programs, and others may be paid. Always verify the exact university, degree, funding type and current intake before applying.
@@ -85,7 +84,7 @@ As of **3 November 2026**, the central Study in Saudi program-search page curren
 
 ---
 
-# Quick Answer: Where Can International Students Study Computer Science or AI in Saudi Arabia?
+## Quick Answer: Where Can International Students Study Computer Science or AI in Saudi Arabia?
 
 Some of the strongest verified options include:
 
@@ -112,7 +111,7 @@ Check all four before applying.
 
 ---
 
-# Are Computer Science Scholarships Available in Saudi Arabia?
+## Are Computer Science Scholarships Available in Saudi Arabia?
 
 **Yes. Saudi universities officially offer scholarship routes that include Computer Science and related computing disciplines.**
 
@@ -124,7 +123,7 @@ KAUST separately offers fully funded graduate study in Computer Science with maj
 
 ---
 
-# Which Computer Science Fields Can International Students Study?
+## Which Computer Science Fields Can International Students Study?
 
 Saudi universities currently offer or document programs in fields including:
 
@@ -149,15 +148,15 @@ Not every field is available at every university or under every scholarship rout
 
 ---
 
-# 1. King Saud University Computer Science Scholarships
+## 1. King Saud University Computer Science Scholarships
 
-## Direct Answer
+### Direct Answer
 
 **King Saud University currently lists several computing degrees under its external scholarship program for international students.** Computer Science, Software Engineering and Information Systems are listed for both male and female applicants; Information Technology is listed for female applicants, while Computer Engineering is currently listed for male applicants.
 
 ---
 
-# KSU Computing Scholarship Programs
+## KSU Computing Scholarship Programs
 
 King Saud University's current external scholarship table lists:
 
@@ -173,13 +172,13 @@ This makes KSU particularly important for international students looking for a *
 
 ---
 
-# Important KSU Academic Condition for Computing Students
+## Important KSU Academic Condition for Computing Students
 
 KSU identifies its Computer Science, Software Engineering, Information Systems and certain related computing programs as routes for **academically distinguished students**.
 
 Students admitted into these distinguished computing programs must maintain a minimum cumulative GPA of:
 
-# **4.0 / 5.0**
+**4.0 / 5.0**
 
 during the first-year courses specified by the university in order to continue in the program.
 
@@ -187,7 +186,7 @@ That condition applies after admission and should not be ignored.
 
 ---
 
-# KSU External Scholarship Requirements
+## KSU External Scholarship Requirements
 
 The current KSU external scholarship page states general conditions including:
 
@@ -203,7 +202,7 @@ Program-specific conditions can also apply.
 
 ---
 
-# Is the KSU Computer Science Scholarship Fully Funded?
+## Is the KSU Computer Science Scholarship Fully Funded?
 
 **KSU officially confirms that its international scholarship program includes free education, accommodation, monthly financial support, healthcare and return travel support.**
 
@@ -218,7 +217,7 @@ KSU's international-student information currently lists:
 
 KSU's current stipend policy also states that foreign scholarship students studying scientific disciplines receive:
 
-# **SAR 1,000 per month**
+**SAR 1,000 per month**
 
 under the general stipend policy.
 
@@ -226,7 +225,7 @@ This is a **KSU-specific amount**, not a universal Saudi scholarship stipend.
 
 ---
 
-# KSU Computer Science for Female International Students
+## KSU Computer Science for Female International Students
 
 **Yes. Female international scholarship applicants can apply to several KSU computing programs.**
 
@@ -246,21 +245,21 @@ This makes KSU one of the clearest Saudi universities for female international s
 
 ---
 
-# 2. King Abdulaziz University Computer Science Scholarships
+## 2. King Abdulaziz University Computer Science Scholarships
 
-## Direct Answer
+### Direct Answer
 
 **King Abdulaziz University offers a verified fully funded international scholarship route and has Bachelor's, Master's and PhD-level computing education.** Its graduate computing programs include Computer Science, Information Technology and Information Systems.
 
 ---
 
-# Is the KAU International Scholarship Fully Funded?
+## Is the KAU International Scholarship Fully Funded?
 
 Yes.
 
 King Abdulaziz University officially describes its international scholarship route for students residing outside Saudi Arabia as:
 
-# **Fully funded educational scholarships**
+**Fully funded educational scholarships**
 
 The published benefits include:
 
@@ -275,7 +274,7 @@ The published benefits include:
 
 ---
 
-# KAU Computer Science Programs
+## KAU Computer Science Programs
 
 KAU's Faculty of Computing and Information Technology offers advanced study in:
 
@@ -292,11 +291,11 @@ The Computer Science department itself also confirms Bachelor's, Master's and do
 
 ---
 
-# Master of Science in Computer Science at KAU
+## Master of Science in Computer Science at KAU
 
 KAU currently lists an official:
 
-# **Master of Science in Computer Science**
+**Master of Science in Computer Science**
 
 The program is:
 
@@ -307,7 +306,7 @@ The program is:
 
 ---
 
-# KAU Graduate Computing Admission Requirements
+## KAU Graduate Computing Admission Requirements
 
 The current FCIT Graduate Handbook lists requirements that include:
 
@@ -336,7 +335,7 @@ Because program and scholarship requirements can overlap, applicants should sati
 
 ---
 
-# Does KAU Offer AI and Cybersecurity Study?
+## Does KAU Offer AI and Cybersecurity Study?
 
 KAU's Computer Science department states that its teaching and research includes areas such as:
 
@@ -360,38 +359,38 @@ Always check the exact program title before applying.
 
 ---
 
-# 3. University of Tabuk: AI, Data Science, Information Security & Computer Science
+## 3. University of Tabuk: AI, Data Science, Information Security & Computer Science
 
-## Direct Answer
+### Direct Answer
 
 **The University of Tabuk has one of the clearest collections of specialized computing programs in Saudi Arabia.** Its Faculty of Computers and Information Technology currently lists Bachelor's programs in Computer Science, IT and Computer Engineering; Master's programs in Artificial Intelligence, Data Science and Information Security; and a PhD in Computer Science.
 
 ---
 
-# University of Tabuk Computing Programs
+## University of Tabuk Computing Programs
 
 The current official program list includes:
 
-## Bachelor's
+### Bachelor's
 - Bachelor of Science in Computer Science
 - Bachelor of Science in Information Technology
 - Bachelor of Science in Computer Engineering
 
-## Master's
+### Master's
 - Master of Science in Artificial Intelligence
 - Master of Science in Data Science
 - Master of Science in Information Security
 
-## PhD
+### PhD
 - PhD in Computer Science
 
 This makes Tabuk particularly useful for students researching specialized postgraduate technology degrees.
 
 ---
 
-# University of Tabuk Master's in Artificial Intelligence
+## University of Tabuk Master's in Artificial Intelligence
 
-## Direct Answer
+### Direct Answer
 
 **Tabuk's Master of Science in Artificial Intelligence is a verified specialized AI degree covering machine learning, computer vision, robotics, deep learning-related technologies and advanced AI applications.**
 
@@ -412,7 +411,7 @@ The program includes subjects such as:
 
 ---
 
-# Tabuk AI Admission Requirements
+## Tabuk AI Admission Requirements
 
 The university currently states that applicants should have:
 
@@ -436,9 +435,9 @@ This makes the Tabuk program especially relevant to students researching **Saudi
 
 ---
 
-# University of Tabuk Master's in Data Science
+## University of Tabuk Master's in Data Science
 
-## Direct Answer
+### Direct Answer
 
 **Tabuk's Master of Science in Data Science accepts relevant applicants from Computer Science, related computing fields, Mathematics or Statistics, subject to its academic requirements.**
 
@@ -458,7 +457,7 @@ Its current admission requirements similarly recognize:
 
 ---
 
-# University of Tabuk Master's in Information Security
+## University of Tabuk Master's in Information Security
 
 The university also offers a verified Master's degree in Information Security.
 
@@ -476,9 +475,9 @@ Its curriculum includes topics such as:
 
 ---
 
-# Are Tabuk AI, Data Science and Information Security Fully Funded?
+## Are Tabuk AI, Data Science and Information Security Fully Funded?
 
-## Direct Answer
+### Direct Answer
 
 **Do not automatically call these three Master's programs fully funded.**
 
@@ -490,19 +489,19 @@ The University of Tabuk's current **1448 AH graduate admission announcement** cl
 
 as:
 
-# **Tuition-based programs**
+**Tuition-based programs**
 
 with:
 
-# **50% scholarships available to selected applicants through competition.**
+**50% scholarships available to selected applicants through competition.**
 
 By contrast, the same announcement lists:
 
-# **PhD in Computer Science**
+**PhD in Computer Science**
 
 under the university's:
 
-# **Regular Tuition-Free Graduate Programs**
+**Regular Tuition-Free Graduate Programs**
 
 This distinction is critical.
 
@@ -512,7 +511,7 @@ For current applicants, the **latest admission announcement should take priority
 
 ---
 
-# Does the Tabuk 50% Scholarship Automatically Apply to International Students?
+## Does the Tabuk 50% Scholarship Automatically Apply to International Students?
 
 Not necessarily.
 
@@ -527,15 +526,15 @@ Do not assume that a domestic graduate funding announcement automatically equals
 
 ---
 
-# 4. Prince Sattam bin Abdulaziz University — Data Science
+## 4. Prince Sattam bin Abdulaziz University — Data Science
 
-## Direct Answer
+### Direct Answer
 
 **Prince Sattam bin Abdulaziz University has a verified Master of Data Science program with published admission criteria.** However, the existence of the program should not itself be interpreted as proof of a currently open fully funded external scholarship.
 
 ---
 
-# Prince Sattam Master of Data Science Requirements
+## Prince Sattam Master of Data Science Requirements
 
 The current official program conditions include:
 
@@ -553,7 +552,7 @@ The current official program conditions include:
 
 The published English requirement is:
 
-# **IELTS 5 or equivalent**
+**IELTS 5 or equivalent**
 
 This is an important example of why "Saudi scholarship without IELTS" should never be treated as a universal rule.
 
@@ -563,7 +562,7 @@ Prince Sattam's published Data Science requirements explicitly ask for IELTS 5 o
 
 ---
 
-# Is Prince Sattam Data Science Fully Funded?
+## Is Prince Sattam Data Science Fully Funded?
 
 The program page verifies the academic program and admission conditions.
 
@@ -578,9 +577,9 @@ Therefore, applicants should separately verify:
 
 ---
 
-# 5. KAUST Computer Science, AI & Machine Learning
+## 5. KAUST Computer Science, AI & Machine Learning
 
-## Direct Answer
+### Direct Answer
 
 **KAUST is one of the strongest fully funded graduate options in Saudi Arabia for Computer Science, AI, Machine Learning, Cybersecurity and advanced computing research.** It does not offer a normal Bachelor's route; its scholarship opportunity is focused on graduate study and research.
 
@@ -594,7 +593,7 @@ routes in Computer Science.
 
 ---
 
-# Is KAUST Computer Science Fully Funded?
+## Is KAUST Computer Science Fully Funded?
 
 Yes, for eligible admitted students receiving the KAUST Fellowship.
 
@@ -608,21 +607,21 @@ The current fellowship includes:
 
 KAUST currently values the full fellowship at approximately:
 
-# **USD 70,000–80,000 per year**
+**USD 70,000–80,000 per year**
 
 depending on the student's circumstances.
 
 ---
 
-# KAUST Computer Science Stipend
+## KAUST Computer Science Stipend
 
 The current KAUST Fellowship publishes the following annual stipend values:
 
 ### MS students
-# **USD 20,000 per year**
+**USD 20,000 per year**
 
 ### PhD students
-# **USD 25,000–30,000 per year**
+**USD 25,000–30,000 per year**
 
 depending on qualifications and academic progress.
 
@@ -632,7 +631,7 @@ They are not universal Saudi scholarship stipend amounts.
 
 ---
 
-# KAUST Computer Science Research Areas
+## KAUST Computer Science Research Areas
 
 KAUST's current Computer Science research areas include:
 
@@ -646,7 +645,7 @@ KAUST's current Computer Science research areas include:
 
 ---
 
-# Does KAUST Have an Artificial Intelligence Degree?
+## Does KAUST Have an Artificial Intelligence Degree?
 
 KAUST's Computer Science program currently includes **Artificial Intelligence** as one of its main computing tracks/research directions rather than presenting a separate general degree titled simply "Master of Artificial Intelligence."
 
@@ -667,7 +666,7 @@ A Computer Science degree with a strong AI research track may be academically mo
 
 ---
 
-# What Does AI Research at KAUST Include?
+## What Does AI Research at KAUST Include?
 
 KAUST's current Artificial Intelligence and Machine Learning research covers areas including:
 
@@ -694,9 +693,9 @@ This makes KAUST particularly relevant for research-oriented students interested
 
 ---
 
-# Are KAUST Computer Science Applications Currently Open?
+## Are KAUST Computer Science Applications Currently Open?
 
-## Direct Answer
+### Direct Answer
 
 **Yes. As of 3 November 2026, KAUST currently shows Fall 2027 applications available for Computer Science MS, MS/PhD and PhD study.**
 
@@ -712,9 +711,9 @@ Applicants should check the live KAUST admissions portal for exact deadlines bef
 
 ---
 
-# Which Saudi Computer Science Scholarships Are Best for Bachelor's Students?
+## Which Saudi Computer Science Scholarships Are Best for Bachelor's Students?
 
-## Direct Answer
+### Direct Answer
 
 **For verified external Bachelor's scholarship routes in computing, King Saud University is currently one of the clearest options because its official scholarship page identifies exact computing programs and gender eligibility.**
 
@@ -732,9 +731,9 @@ Other Saudi universities may also offer computing programs through Study in Saud
 
 ---
 
-# Which Saudi AI Scholarships Are Best for Master's Students?
+## Which Saudi AI Scholarships Are Best for Master's Students?
 
-## Direct Answer
+### Direct Answer
 
 Students interested in AI at Master's level should investigate at least:
 
@@ -759,7 +758,7 @@ Compare:
 
 ---
 
-# Which Saudi Data Science Scholarships Should Students Check?
+## Which Saudi Data Science Scholarships Should Students Check?
 
 Verified Data Science-related routes include:
 
@@ -782,9 +781,9 @@ Students should remember that:
 
 ---
 
-# Which Saudi Cybersecurity Scholarships Should Students Check?
+## Which Saudi Cybersecurity Scholarships Should Students Check?
 
-## Direct Answer
+### Direct Answer
 
 Verified cybersecurity-related study exists at several Saudi institutions, but funding must be checked at the exact program level:
 
@@ -816,9 +815,9 @@ Applying to Saudi universities requires precision in eligibility verification, d
 
 ---
 
-# Computer Science vs Artificial Intelligence: Which Should You Apply For?
+## Computer Science vs Artificial Intelligence: Which Should You Apply For?
 
-## Direct Answer
+### Direct Answer
 
 **Choose AI when you already have the academic foundation required for specialized machine-learning study; choose Computer Science when you want a broader computing foundation or research flexibility.**
 
@@ -844,7 +843,7 @@ Neither is automatically "better." The right choice depends on your academic bac
 
 ---
 
-# Can a Student With BS Computer Science Apply for AI?
+## Can a Student With BS Computer Science Apply for AI?
 
 **Usually this is one of the strongest academic transitions, provided the specific university requirements are satisfied.**
 
@@ -856,7 +855,7 @@ and to have prior coursework in foundational computing subjects.
 
 ---
 
-# Can Software Engineering Students Apply for AI or Data Science?
+## Can Software Engineering Students Apply for AI or Data Science?
 
 Possibly. Eligibility depends on the university.
 
@@ -870,7 +869,7 @@ subject to the remaining requirements. Always use the program's published prereq
 
 ---
 
-# Can IT Students Apply for Data Science?
+## Can IT Students Apply for Data Science?
 
 Some programs accept IT graduates. Prince Sattam's Data Science program explicitly includes Information Technology among acceptable related fields.
 
@@ -878,7 +877,7 @@ Other programs may require more mathematics, statistics or programming preparati
 
 ---
 
-# Can Mathematics or Statistics Graduates Apply for Data Science?
+## Can Mathematics or Statistics Graduates Apply for Data Science?
 
 Yes, at some universities.
 
@@ -891,9 +890,9 @@ That makes Data Science one of the technology fields where strong quantitative g
 
 ---
 
-# Do Saudi Computer Science Scholarships Require IELTS?
+## Do Saudi Computer Science Scholarships Require IELTS?
 
-## Direct Answer
+### Direct Answer
 
 **Not always. Language requirements differ by university and program.**
 
@@ -923,9 +922,9 @@ Therefore:
 
 ---
 
-# Can MOI Replace IELTS for Saudi AI Programs?
+## Can MOI Replace IELTS for Saudi AI Programs?
 
-## Direct Answer
+### Direct Answer
 
 **Only when the specific program officially allows previous English-medium education as evidence.**
 
@@ -935,9 +934,9 @@ That does not make MOI valid at every Saudi university. For example, other unive
 
 ---
 
-# Are Computer Science Scholarships Available for Female Students?
+## Are Computer Science Scholarships Available for Female Students?
 
-## Direct Answer
+### Direct Answer
 
 **Yes. Female international students have verified computing scholarship options in Saudi Arabia.**
 
@@ -951,19 +950,19 @@ under its external scholarship table. Other universities should be checked at pr
 
 ---
 
-# Are Computer Engineering Scholarships Available for Women?
+## Are Computer Engineering Scholarships Available for Women?
 
 At KSU's current external scholarship route:
 
-# **Computer Engineering is listed for male applicants.**
+**Computer Engineering is listed for male applicants.**
 
 That does not prove that no Saudi university offers Computer Engineering opportunities to women. It means only that students should not incorrectly describe KSU's current external Computer Engineering scholarship as open to both genders.
 
 ---
 
-# Do Saudi AI Scholarships Cover Tuition and Living Costs?
+## Do Saudi AI Scholarships Cover Tuition and Living Costs?
 
-## Direct Answer
+### Direct Answer
 
 **Some do; others do not. Funding depends on the scholarship route.**
 
@@ -985,11 +984,11 @@ Always check the funding type.
 
 ---
 
-# Fully Funded vs Tuition-Free vs 50% Scholarship
+## Fully Funded vs Tuition-Free vs 50% Scholarship
 
 These terms mean different things:
 
-## Fully Funded
+### Fully Funded
 Can include:
 - tuition,
 - stipend,
@@ -998,17 +997,17 @@ Can include:
 - travel,
 - other allowances.
 
-## Tuition-Free
+### Tuition-Free
 Means tuition may not be charged under that academic route. It does **not automatically prove** that housing, stipend and travel are also covered.
 
-## 50% Scholarship
+### 50% Scholarship
 Means part of the tuition cost is subsidized. It should not be marketed as fully funded.
 
 This distinction is particularly important when comparing Saudi technology programs.
 
 ---
 
-# Bachelor's vs Master's vs PhD Technology Scholarships
+## Bachelor's vs Master's vs PhD Technology Scholarships
 
 | Feature | Bachelor's | Master's | PhD |
 |---|---|---|---|
@@ -1023,7 +1022,7 @@ This distinction is particularly important when comparing Saudi technology progr
 
 ---
 
-# Which Degree Is Better for an AI Career?
+## Which Degree Is Better for an AI Career?
 
 There is no single answer. Possible routes include:
 
@@ -1052,42 +1051,42 @@ For students aiming at research-heavy AI careers, the **research group and super
 
 ---
 
-# How to Choose a Saudi Computer Science or AI Scholarship
+## How to Choose a Saudi Computer Science or AI Scholarship
 
 Use this sequence:
 
-# 1. Choose Degree Level
+## 1. Choose Degree Level
 Bachelor's / Master's / PhD
 ↓
-# 2. Choose the Field
+## 2. Choose the Field
 CS / AI / Data Science / Cybersecurity / IT / Software Engineering
 ↓
-# 3. Check Academic Match
+## 3. Check Academic Match
 Does your previous qualification qualify?
 ↓
-# 4. Check Gender Eligibility
+## 4. Check Gender Eligibility
 Female / Male / Both
 ↓
-# 5. Check English Requirement
+## 5. Check English Requirement
 IELTS / TOEFL / STEP / English-medium degree / other
 ↓
-# 6. Check Funding
+## 6. Check Funding
 Full / Partial / Tuition-Free / Paid
 ↓
-# 7. Check International Eligibility
+## 7. Check International Eligibility
 Can applicants outside Saudi Arabia apply?
 ↓
-# 8. Check Current Intake
+## 8. Check Current Intake
 Is the route actually open now?
 ↓
-# 9. Apply
+## 9. Apply
 Only after all eight checks.
 
 ---
 
-# Current Study in Saudi Availability
+## Current Study in Saudi Availability
 
-## Direct Answer
+### Direct Answer
 
 **As of 3 November 2026, the central Study in Saudi program-search page currently shows no available programs.**
 
@@ -1101,32 +1100,32 @@ University-specific routes such as KAUST can operate separately from the central
 
 ---
 
-# Are KAUST Applications Open While Study in Saudi Shows No Programs?
+## Are KAUST Applications Open While Study in Saudi Shows No Programs?
 
 Yes.
 
 This is an important example of why students should check both:
 
-# **Study in Saudi**
+**Study in Saudi**
 and
-# **Independent university admissions routes**
+**Independent university admissions routes**
 
 As of **3 November 2026**, KAUST currently displays Fall 2027 application opportunities for Computer Science. Study in Saudi, meanwhile, currently shows no programs in its central program search. Both facts can be true at the same time.
 
 ---
 
-# Pakistani Students: Which Technology Route Should You Start With?
+## Pakistani Students: Which Technology Route Should You Start With?
 
 For Pakistani applicants, a practical strategy is:
 
-## Bachelor's
+### Bachelor's
 Start by investigating:
 ### King Saud University
 because it currently publishes exact external scholarship computing programs and requirements. Then monitor Study in Saudi for new computing programs as the next intake opens.
 
 ---
 
-## Master's
+### Master's
 Investigate:
 ### King Abdulaziz University
 for fully funded graduate scholarship + computing programs.
@@ -1142,7 +1141,7 @@ for Data Science, while checking scholarship availability separately.
 
 ---
 
-## PhD
+### PhD
 Strong verified research routes include:
 ### KAUST Computer Science
 ### King Abdulaziz University computing PhD programs
@@ -1152,35 +1151,35 @@ Funding and international application procedures should still be checked separat
 
 ---
 
-# Common Mistakes When Searching for Saudi AI Scholarships
+## Common Mistakes When Searching for Saudi AI Scholarships
 
-## Mistake 1: Searching Only for "Artificial Intelligence Scholarship"
+### Mistake 1: Searching Only for "Artificial Intelligence Scholarship"
 A Computer Science program may provide a stronger AI research route than a degree literally named Artificial Intelligence.
 
-## Mistake 2: Assuming Every Free Program Is Fully Funded
+### Mistake 2: Assuming Every Free Program Is Fully Funded
 Tuition-free is not automatically the same as: tuition + stipend + housing + flights.
 
-## Mistake 3: Assuming Every University Program Accepts International Students
+### Mistake 3: Assuming Every University Program Accepts International Students
 Program existence does not prove external scholarship eligibility.
 
-## Mistake 4: Assuming IELTS Is Never Required
+### Mistake 4: Assuming IELTS Is Never Required
 Different programs have different language rules.
 
-## Mistake 5: Ignoring Previous Degree Requirements
+### Mistake 5: Ignoring Previous Degree Requirements
 AI and Data Science Master's programs often expect foundational computing or mathematical knowledge.
 
-## Mistake 6: Ignoring Gender Eligibility
+### Mistake 6: Ignoring Gender Eligibility
 Some computing programs have program-level gender restrictions.
 
-## Mistake 7: Using Old Scholarship Lists
+### Mistake 7: Using Old Scholarship Lists
 A program offered in a previous intake may not be open now.
 
-## Mistake 8: Confusing a 50% Scholarship With Fully Funded
+### Mistake 8: Confusing a 50% Scholarship With Fully Funded
 A partial tuition award should be described accurately.
 
 ---
 
-# Need Expert Evaluation for CS & AI Scholarships?
+## Need Expert Evaluation for CS & AI Scholarships?
 
 If you are evaluating computer science, AI, data science, or engineering programs in Saudi Arabia, need assistance verifying whether an intake is fully funded, or require certified document translations:
 
@@ -1206,157 +1205,157 @@ Have questions about eligibility, university options, document attestation, medi
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## Are there fully funded Computer Science scholarships in Saudi Arabia?
+### Are there fully funded Computer Science scholarships in Saudi Arabia?
 
 **Yes.** Verified examples include King Abdulaziz University's fully funded international scholarship route combined with graduate computing programs, KSU's external scholarship computing routes, and the fully funded KAUST Fellowship for graduate Computer Science.
 
-## Can international students study Computer Science in Saudi Arabia for free?
+### Can international students study Computer Science in Saudi Arabia for free?
 
 Yes, through qualifying scholarship routes. Funding depends on the university and program.
 
-## Which Saudi university offers a Computer Science scholarship for Bachelor's students?
+### Which Saudi university offers a Computer Science scholarship for Bachelor's students?
 
 King Saud University's current external scholarship table explicitly includes Computer Science.
 
-## Can female international students get a Computer Science scholarship?
+### Can female international students get a Computer Science scholarship?
 
 Yes. KSU currently lists Computer Science, Software Engineering and Information Systems for both genders and Information Technology for female applicants.
 
-## Is Computer Engineering available on a KSU external scholarship?
+### Is Computer Engineering available on a KSU external scholarship?
 
 Yes, but KSU's current external scholarship table lists Computer Engineering for male applicants.
 
-## Does Saudi Arabia offer AI scholarships?
+### Does Saudi Arabia offer AI scholarships?
 
 Yes. AI study is available through dedicated programs and through Computer Science research tracks.
 
-## Which Saudi university has a Master's in Artificial Intelligence?
+### Which Saudi university has a Master's in Artificial Intelligence?
 
 The University of Tabuk has an official Master of Science in Artificial Intelligence.
 
-## Is University of Tabuk AI fully funded?
+### Is University of Tabuk AI fully funded?
 
 Its current 1448 graduate admission announcement classifies the AI Master's as tuition-based with competitive 50% scholarships for selected students. It should therefore not be described as universally fully funded.
 
-## Does Saudi Arabia offer Data Science scholarships?
+### Does Saudi Arabia offer Data Science scholarships?
 
 There are verified Data Science programs at institutions such as the University of Tabuk and Prince Sattam bin Abdulaziz University. Funding must be checked separately for the exact route.
 
-## Does University of Tabuk have a Master's in Data Science?
+### Does University of Tabuk have a Master's in Data Science?
 
 Yes.
 
-## Can Mathematics graduates apply for Tabuk Data Science?
+### Can Mathematics graduates apply for Tabuk Data Science?
 
 The current Tabuk requirements explicitly include Mathematics and Statistics alongside Computer Science or related fields.
 
-## Does Saudi Arabia offer Cybersecurity scholarships?
+### Does Saudi Arabia offer Cybersecurity scholarships?
 
 Cybersecurity and information-security study exists at several institutions. University of Tabuk offers a Master of Information Security, while KAUST has cybersecurity as a Computer Science research area.
 
-## Is KAUST fully funded?
+### Is KAUST fully funded?
 
 The KAUST Fellowship currently includes full tuition, stipend, accommodation, health insurance and relocation support for eligible fellowship recipients.
 
-## How much is the KAUST Computer Science stipend?
+### How much is the KAUST Computer Science stipend?
 
 KAUST currently lists approximately USD 20,000 annually for MS students and USD 25,000–30,000 for PhD students under its fellowship, depending on qualifications and academic progress.
 
-## Is KAUST accepting Computer Science applications now?
+### Is KAUST accepting Computer Science applications now?
 
 As of 3 November 2026, KAUST's official admissions site shows Fall 2027 Computer Science applications.
 
-## Does KAUST offer Bachelor's Computer Science?
+### Does KAUST offer Bachelor's Computer Science?
 
 No. KAUST is a graduate research university; its relevant routes are MS, MS/PhD and PhD.
 
-## Does KAUST have an AI degree?
+### Does KAUST have an AI degree?
 
 AI is a major research/track area within KAUST Computer Science rather than simply a standalone general degree titled "Artificial Intelligence."
 
-## Does King Abdulaziz University offer fully funded Computer Science study?
+### Does King Abdulaziz University offer fully funded Computer Science study?
 
 KAU confirms a fully funded external scholarship route and offers graduate programs in Computer Science, Information Technology and Information Systems. Applicants must verify whether their exact program is available in the relevant scholarship intake.
 
-## Does KAU require IELTS?
+### Does KAU require IELTS?
 
 Its current international scholarship information lists IELTS 5 or accepted TOEFL equivalents as general English thresholds. Exact program requirements should also be checked.
 
-## Can I study AI in Saudi Arabia without IELTS?
+### Can I study AI in Saudi Arabia without IELTS?
 
 Sometimes. University of Tabuk's AI program currently allows previous English-medium Bachelor's study as one language-evidence route, or standardized English tests such as IELTS, TOEFL or STEP.
 
-## Can MOI replace IELTS at every Saudi university?
+### Can MOI replace IELTS at every Saudi university?
 
 No. MOI/English-medium education is only valid where the exact program accepts it.
 
-## Can Software Engineering graduates apply for Data Science?
+### Can Software Engineering graduates apply for Data Science?
 
 Some programs allow this. Prince Sattam's published Data Science conditions explicitly include Software Engineering among related eligible fields.
 
-## Are all Saudi Computer Science scholarships currently open?
+### Are all Saudi Computer Science scholarships currently open?
 
 No. Availability changes by intake. As of 3 November 2026, the central Study in Saudi search shows no available programs, although independent routes such as KAUST currently have admissions activity.
 
 ---
 
-# Best Saudi Computer Science & AI Scholarship Options by Student Type
+## Best Saudi Computer Science & AI Scholarship Options by Student Type
 
-## Bachelor's Applicant
+### Bachelor's Applicant
 Start with: **King Saud University external computing scholarships**, and monitor Study in Saudi for the next active program intake.
 
-## Master's Applicant Interested in General Computer Science
+### Master's Applicant Interested in General Computer Science
 Check: **King Abdulaziz University** and **KAUST**.
 
-## Master's Applicant Interested Specifically in AI
+### Master's Applicant Interested Specifically in AI
 Check: **KAUST Computer Science — AI/ML** and **University of Tabuk — MSc Artificial Intelligence**.
 
-## Master's Applicant Interested in Data Science
+### Master's Applicant Interested in Data Science
 Check: **University of Tabuk**, **Prince Sattam bin Abdulaziz University**, and **KAUST computing/statistics research routes**.
 
-## Cybersecurity Applicant
+### Cybersecurity Applicant
 Check: **University of Tabuk — Information Security** and **KAUST — Resilient Computing & Cybersecurity**.
 
-## PhD Applicant
+### PhD Applicant
 Check: **KAUST Computer Science**, **King Abdulaziz University computing PhD programs**, and **University of Tabuk PhD Computer Science**.
 
 ---
 
-# Continue Your Saudi Scholarship Research
+## Continue Your Saudi Scholarship Research
 
-## Browse All Scholarship Universities
+### Browse All Scholarship Universities
 
 👉 **[Saudi Universities Offering Scholarships 2026/27 for International Students](/blog/saudi-universities-offering-scholarships)**
 
-## Browse All Scholarship Programs
+### Browse All Scholarship Programs
 
 👉 **[Saudi Arabia Fully Funded Scholarship Programs 2026/27: Bachelor, Master & PhD List](/blog/saudi-fully-funded-scholarship-programs-2026)**
 
-## Check Eligibility
+### Check Eligibility
 
 👉 **[Saudi Scholarship Eligibility for Pakistani Students 2026: Age, Marks, CGPA & Requirements](/blog/saudi-scholarship-eligibility-pakistani-students)**
 
-## Check IELTS / MOI Options
+### Check IELTS / MOI Options
 
 👉 **[Saudi Scholarship Without IELTS 2026: Universities, MOI & English Requirements](/blog/saudi-scholarship-without-ielts)**
 
-## Female Applicant?
+### Female Applicant?
 
 👉 **[Saudi Scholarships for Female International Students 2026/27: Universities, Programs & Eligibility](/blog/saudi-scholarships-female-international-students)**
 
-## Understand Funding
+### Understand Funding
 
 👉 **[Saudi Scholarship Benefits 2026/27: Stipend, Housing, Flights, Healthcare & Tuition](/blog/saudi-scholarship-benefits-stipend-housing)**
 
-## See the Full Process
+### See the Full Process
 
 👉 **[Complete Saudi Scholarship Roadmap 2026/27: From Eligibility to Arrival in Saudi Arabia](/blog/saudi-scholarship-complete-roadmap)**
 
 ---
 
-# Final Answer: Are Saudi Arabia's Computer Science & AI Scholarships Worth Considering?
+## Final Answer: Are Saudi Arabia's Computer Science & AI Scholarships Worth Considering?
 
 **Yes. Saudi Arabia has genuine scholarship and funded-study routes in Computer Science, AI, Data Science, Cybersecurity and related technology fields for international students.**
 
@@ -1383,7 +1382,7 @@ The correct strategy is not simply to search:
 
 Instead, check:
 
-# **Degree**
+**Degree**
 → **Field**
 → **Academic Fit**
 → **International Eligibility**
@@ -1396,7 +1395,7 @@ That is the safest way to find a real Saudi technology scholarship rather than a
 
 ---
 
-# Related Saudi Scholarship Guides & Resources
+## Related Saudi Scholarship Guides & Resources
 
 Explore our comprehensive guides to navigate the complete Study in Saudi application, admission, and visa process:
 
@@ -1414,7 +1413,7 @@ Explore our comprehensive guides to navigate the complete Study in Saudi applica
 - 📊 **[Study in Saudi Application Status Guide: Under Process & Accepted](/blog/study-in-saudi-application-status-under-process)** — How to track your portal status, understand approval stages, and fix delays.
 - 🛠️ **[Study in Saudi Portal Problems & Technical Error Fixes](/blog/study-in-saudi-portal-problems-errors)** — Practical solutions for registration glitches, passport upload errors, and portal timeouts.
 
-# Official Sources
+## Official Sources
 
 This guide was verified using official Saudi university and government sources including:
 
@@ -1435,7 +1434,7 @@ This guide was verified using official Saudi university and government sources i
 
 ---
 
-# Important Disclaimer
+## Important Disclaimer
 
 LISAN.PK provides independent scholarship information, education guidance, translation and application-support services.
 

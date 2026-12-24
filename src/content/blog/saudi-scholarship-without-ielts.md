@@ -1,5 +1,6 @@
 ---
 title: "Saudi Scholarship Without IELTS 2026: Universities, MOI & English Requirements"
+h1: "Saudi Scholarship Without IELTS 2026: Universities, MOI & English Requirements"
 date: "2026-09-05"
 summary: "Can you get a Saudi scholarship without IELTS in 2026? Learn which Saudi programs accept English-medium study, MOI alternatives, TOEFL or STEP, with guidance for Pakistani students."
 category: "Scholarship Guides"
@@ -21,8 +22,6 @@ faqs:
   - q: "What is an MOI certificate?"
     a: "It is an official document issued by your previous university confirming that English was the primary medium of instruction."
 ---
-
-# Saudi Scholarship Without IELTS 2026: Universities, MOI & English Requirements
 
 Can you get a **Saudi scholarship without IELTS in 2026?**
 
@@ -58,7 +57,7 @@ This guide explains how the rules work, provides current examples from official 
 
 ---
 
-# Is IELTS Required for Saudi Scholarships in 2026?
+## Is IELTS Required for Saudi Scholarships in 2026?
 
 **IELTS is not a universal requirement for every Saudi scholarship.**
 
@@ -72,7 +71,7 @@ Depending on the program, accepted evidence might include IELTS, TOEFL, STEP, pr
 
 ---
 
-# What Does “Saudi Scholarship Without IELTS” Actually Mean?
+## What Does “Saudi Scholarship Without IELTS” Actually Mean?
 
 The phrase **without IELTS** can refer to several completely different situations:
 
@@ -85,7 +84,7 @@ Check our general [Saudi Scholarship Eligibility for Pakistani Students 2026 Gui
 
 ---
 
-# Saudi Universities Without IELTS: What We Could Verify
+## Saudi Universities Without IELTS: What We Could Verify
 
 | University / Program                                            | English Requirement                                                   | Previous English-Medium Study Accepted?      | MOI Status                            |
 | --------------------------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------- |
@@ -100,7 +99,7 @@ Check our general [Saudi Scholarship Eligibility for Pakistani Students 2026 Gui
 
 ---
 
-# University of Tabuk: Programs Where English-Medium Study Is Accepted
+## University of Tabuk: Programs Where English-Medium Study Is Accepted
 
 The University of Tabuk provides clear examples where previous English-medium study is accepted:
 
@@ -112,7 +111,7 @@ Suppose you completed a **BS Computer Science in Pakistan** taught in English. F
 
 ---
 
-## No IELTS? Check Your Profile Before Paying for a Test
+### No IELTS? Check Your Profile Before Paying for a Test
 
 If your previous degree was taught in English, send us your academic profile first:
 
@@ -123,7 +122,7 @@ If your previous degree was taught in English, send us your academic profile fir
 
 ---
 
-# What Is an MOI Certificate & What Should It Include?
+## What Is an MOI Certificate & What Should It Include?
 
 **MOI means Medium of Instruction.** An MOI certificate is an official document from your university confirming that your previous qualification was taught in English.
 
@@ -137,7 +136,7 @@ It should include:
 
 ---
 
-# Academic Documents, Translation & Attestation for No-IELTS Applicants
+## Academic Documents, Translation & Attestation for No-IELTS Applicants
 
 Whether applying with IELTS or MOI, your degree certificates and transcripts must meet official portal standards.
 
@@ -145,7 +144,7 @@ Review our complete [Required Documents Checklist for Saudi Scholarships](/blog/
 
 ---
 
-# How to Apply & Important Dates
+## How to Apply & Important Dates
 
 Follow our step-by-step portal submission guide: [How to Apply for Saudi Scholarship: Portal & Document Guide](/blog/how-to-apply-for-saudi-scholarship-step-by-step-portal-document-guide).
 
@@ -157,7 +156,7 @@ Prepare your MOI letter, passport, certified translations, and attestations befo
 
 ---
 
-# Get Your No-IELTS Options Checked
+## Get Your No-IELTS Options Checked
 
 **Usama Aimen — KSA Education Consultant**  
 **Call / WhatsApp:** **[0304 4296295](https://wa.me/923044296295?text=Assalamualaikum%2C%20I%20want%20guidance%20about%20Saudi%20scholarships%20without%20IELTS.)**  

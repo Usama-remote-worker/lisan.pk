@@ -79,25 +79,12 @@ for (const file of appCompFiles) {
   });
 }
 
-// 3. Single-H1 hygiene on key Day 1-16 blog articles (PageHero renders H1; body must have 0 raw "# " H1s)
-const keyBlogSlugs = [
-  'upcoming-deadlines-ksu-kau-2026-spring-2027.md',
-  'saudi-embassy-attested-document-translation-process-pakistan.md',
-  'uscis-marriage-certificate-translation.md',
-  'urdu-to-english-fard-translation-in-lahore.md',
-  'study-in-saudi-application-status-under-process.md',
-  'fully-funded-scholarship-deadlines-saudi-universities-2026.md',
-  'saudi-scholarship-eligibility-pakistani-students.md',
-  'required-documents-saudi-scholarship-2026.md',
-  'saudi-student-visa-pakistan.md',
-];
+// 3. Single-H1 hygiene across ALL blog markdown files (PageHero renders H1; body must have 0 raw "# " H1s)
+const blogDir = path.join(SRC, 'content', 'blog');
+const allBlogFiles = fs.readdirSync(blogDir).filter(f => f.endsWith('.md')).sort();
 
-for (const slug of keyBlogSlugs) {
-  const full = path.join(SRC, 'content', 'blog', slug);
-  if (!fs.existsSync(full)) {
-    errors.push(`[MISSING_BLOG] src/content/blog/${slug}`);
-    continue;
-  }
+for (const slug of allBlogFiles) {
+  const full = path.join(blogDir, slug);
   const raw = fs.readFileSync(full, 'utf8');
   const parts = raw.split(/^---\s*$/m);
   const body = parts.length >= 3 ? parts.slice(2).join('---') : raw;
@@ -113,4 +100,4 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`SEO regression check PASSED (${files.length} files scanned, ${keyBlogSlugs.length} key blog H1 checks passed).`);
+console.log(`SEO regression check PASSED (${files.length} files scanned, ${allBlogFiles.length} blog H1 checks passed).`);

@@ -1,5 +1,6 @@
 ---
 title: "Saudi Scholarship Application Assistance Pakistan: Study in Saudi Complete Support 2026"
+h1: "Saudi Scholarship Application Assistance Pakistan: Study in Saudi Complete Support 2026"
 date: "2026-09-05"
 summary: "Need Saudi scholarship application assistance in Pakistan? Compare document & translation support with complete Study in Saudi application help, program selection and final review."
 category: "Scholarship Guides"
@@ -22,18 +23,16 @@ faqs:
     a: "No. Final admission decisions are made solely by the relevant Saudi university and government authorities."
 ---
 
-# Saudi Scholarship Application Assistance Pakistan: Study in Saudi Complete Support 2026
-
 Applying for a Saudi scholarship from Pakistan does not always mean you need someone to manage your complete application.
 
 Some students have already selected a university, chosen a program, checked their eligibility, and only need help preparing documents or translations. Other applicants are still trying to figure out which programs match their profile, whether they meet age/CGPA limits, if IELTS is required, or how to navigate the portal.
 
 For this reason, LISAN.PK separates its support into two transparent service tiers:
 
-## Package 1 — Documents & Translation
+### Package 1 — Documents & Translation
 For students who already know where they want to apply and mainly need help preparing, checking, or translating their academic documents.
 
-## Package 2 — Complete Application Support
+### Package 2 — Complete Application Support
 For applicants who need end-to-end guidance including profile assessment, program selection, eligibility review, language requirements, document checks, portal submission guidance, and final application review.
 
 Learn more about both tiers on our [Saudi Arabia Scholarship Consultancy & Document Service Hub](/consultancy/saudi-scholarship).
@@ -44,7 +43,7 @@ Learn more about both tiers on our [Saudi Arabia Scholarship Consultancy & Docum
 
 ---
 
-# Service Options: Quick Comparison
+## Service Options: Quick Comparison
 
 | Task                            |  DIY | Package 1: Documents & Translation | Package 2: Complete Application Support |
 | ------------------------------- | ---: | ---------------------------------: | --------------------------------------: |
@@ -64,7 +63,7 @@ For transparent pricing details on fixed document packages (PKR 12,000 Bachelor'
 
 ---
 
-# Package 1: Documents & Translation Support
+## Package 1: Documents & Translation Support
 
 Package 1 is suitable for students who already know their target university, degree program, and eligibility, but need professional help with paperwork.
 
@@ -76,7 +75,7 @@ Services include:
 
 ---
 
-# Package 2: Complete Application Support
+## Package 2: Complete Application Support
 
 Package 2 is designed for students who need comprehensive guidance throughout the entire process:
 
@@ -92,7 +91,7 @@ Compare agency options in our [Saudi Scholarship Consultant Pakistan Guide](/blo
 
 ---
 
-## Choose Your Support Level
+### Choose Your Support Level
 
 **Usama Aimen — KSA Education Consultant**  
 **Call / WhatsApp:** **[0304 4296295](https://wa.me/923044296295?text=Assalamualaikum%2C%20I%20want%20to%20know%20which%20support%20package%20fits%20me.)**  

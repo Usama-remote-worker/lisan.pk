@@ -1,5 +1,6 @@
 ---
 title: "Saudi Engineering Scholarships 2026/27: Civil, Mechanical, Electrical & More"
+h1: "Saudi Engineering Scholarships 2026/27: Civil, Mechanical, Electrical, Chemical, Petroleum & More"
 date: "2026-11-03"
 summary: "Explore verified engineering scholarships in Saudi Arabia for international students, including Civil, Mechanical, Electrical, Chemical, Petroleum, Aerospace and other engineering programs at Bachelor's, Master's and PhD level."
 category: "Scholarship Guides"
@@ -85,8 +86,6 @@ howTo:
       text: "Prepare certified translations and attestations, then submit your complete application."
 ---
 
-# Saudi Engineering Scholarships 2026/27: Civil, Mechanical, Electrical, Chemical, Petroleum & More
-
 **Yes. International students can study engineering in Saudi Arabia through fully funded and other scholarship routes at Bachelor's, Master's and PhD level.** Verified options include Civil, Mechanical, Electrical, Chemical, Petroleum, Aerospace, Industrial, Materials, Environmental, Architectural and other engineering disciplines.
 
 The strongest currently verified routes include **KFUPM, King Saud University, King Abdulaziz University and KAUST**, but the funding model differs: some are fully funded scholarships, some are university scholarship routes, and some programs may only be tuition-free or partially funded.
@@ -99,7 +98,7 @@ Always verify all four.
 
 ---
 
-# Quick Answer: Which Saudi Universities Offer Engineering Scholarships?
+## Quick Answer: Which Saudi Universities Offer Engineering Scholarships?
 
 | University | Engineering Levels | Verified Engineering Fields | Funding Evidence |
 |---|---|---|---|
@@ -120,7 +119,7 @@ As of **3 November 2026**, the central Study in Saudi program search is not curr
 
 ---
 
-# Are Engineering Scholarships Available in Saudi Arabia?
+## Are Engineering Scholarships Available in Saudi Arabia?
 
 **Yes. Saudi universities officially provide international scholarship routes that include engineering programs.**
 
@@ -150,9 +149,9 @@ Not every program is funded in the same way.
 
 ---
 
-# 1. KFUPM Engineering Scholarships
+## 1. KFUPM Engineering Scholarships
 
-## Direct Answer
+### Direct Answer
 
 **King Fahd University of Petroleum & Minerals (KFUPM) is one of the strongest verified engineering scholarship options in Saudi Arabia.** Its official website states that international undergraduate students living outside Saudi Arabia receive a **full scholarship**, while graduate scholarships are available for all PhD programs and selected MS programs.
 
@@ -163,7 +162,7 @@ This makes KFUPM important for both:
 
 ---
 
-# Does KFUPM Offer a Full Scholarship for International Bachelor's Students?
+## Does KFUPM Offer a Full Scholarship for International Bachelor's Students?
 
 **Yes.**
 
@@ -182,7 +181,7 @@ This is unusually clear compared with many generic scholarship listings online.
 
 ---
 
-# Which Engineering Degrees Does KFUPM Offer?
+## Which Engineering Degrees Does KFUPM Offer?
 
 KFUPM currently offers a broad engineering portfolio.
 
@@ -211,7 +210,7 @@ The university also offers engineering-related areas such as:
 
 ---
 
-# KFUPM Civil Engineering
+## KFUPM Civil Engineering
 
 **KFUPM offers a Bachelor of Science in Civil Engineering.**
 
@@ -230,7 +229,7 @@ should investigate the exact program and current admission route.
 
 ---
 
-# KFUPM Mechanical Engineering
+## KFUPM Mechanical Engineering
 
 **Mechanical Engineering is available at undergraduate and graduate level at KFUPM.**
 
@@ -243,7 +242,7 @@ At graduate level, Mechanical Engineering is also available under KFUPM's MS and
 
 ---
 
-# KFUPM Chemical Engineering
+## KFUPM Chemical Engineering
 
 **KFUPM offers both undergraduate and advanced graduate study in Chemical Engineering.**
 
@@ -260,23 +259,23 @@ Chemical Engineering is also among KFUPM's established graduate fields.
 
 ---
 
-# KFUPM Petroleum Engineering
+## KFUPM Petroleum Engineering
 
 **Petroleum Engineering remains one of KFUPM's core engineering disciplines.**
 
 The current undergraduate degree list includes:
 
-# Bachelor of Science in Petroleum Engineering
+## Bachelor of Science in Petroleum Engineering
 
 while graduate study is also available in Petroleum Engineering.
 
 ---
 
-# KFUPM Aerospace Engineering
+## KFUPM Aerospace Engineering
 
 KFUPM currently offers:
 
-# Bachelor of Science in Aerospace Engineering
+## Bachelor of Science in Aerospace Engineering
 
 with internship and summer-training pathways.
 
@@ -284,7 +283,7 @@ Aerospace Engineering is also listed among its graduate MS programs.
 
 ---
 
-# KFUPM Engineering Concentrations
+## KFUPM Engineering Concentrations
 
 One feature that makes KFUPM especially interesting is its large number of additional engineering concentrations.
 
@@ -317,15 +316,15 @@ and
 
 ---
 
-# How Can an International Student Apply to KFUPM Bachelor's?
+## How Can an International Student Apply to KFUPM Bachelor's?
 
-## Direct Answer
+### Direct Answer
 
 **International undergraduate students can currently use KFUPM's admission tracks, including its SAT track.**
 
 For the upcoming SAT route, KFUPM requires a minimum:
 
-# **SAT 1350**
+**SAT 1350**
 
 to apply.
 
@@ -333,7 +332,7 @@ The university states that this route is open to both local and international ap
 
 ---
 
-# KFUPM 2027 Undergraduate Dates
+## KFUPM 2027 Undergraduate Dates
 
 For the upcoming undergraduate cycle, the official admissions site currently lists:
 
@@ -350,7 +349,7 @@ These dates are particularly useful because they are future admissions dates cur
 
 ---
 
-# KFUPM SAT Requirements for International Students
+## KFUPM SAT Requirements for International Students
 
 For the SAT admission route:
 
@@ -365,9 +364,9 @@ Meeting 1350 does **not** guarantee admission. The process is competitive.
 
 ---
 
-# KFUPM Graduate Engineering Scholarships
+## KFUPM Graduate Engineering Scholarships
 
-## Direct Answer
+### Direct Answer
 
 **KFUPM offers full scholarships for all PhD programs and selected Master's programs, while other graduate students may study as self-sponsored applicants.**
 
@@ -385,7 +384,7 @@ The full scholarship includes benefits such as:
 
 ---
 
-# Are KFUPM Graduate Applications Open Now?
+## Are KFUPM Graduate Applications Open Now?
 
 **Yes.**
 
@@ -399,7 +398,7 @@ This is one of the most important currently actionable engineering scholarship o
 
 ---
 
-# KFUPM Master's Scholarship Requirements
+## KFUPM Master's Scholarship Requirements
 
 For scholarship applicants to thesis-based MS programs in engineering/science, KFUPM currently requires:
 
@@ -417,7 +416,7 @@ Accepted English thresholds include:
 
 ---
 
-# KFUPM PhD Requirements
+## KFUPM PhD Requirements
 
 For standard PhD admission, current minimum requirements include:
 
@@ -432,7 +431,7 @@ KFUPM also offers a **Direct PhD route from a four-year Bachelor's degree**.
 
 ---
 
-# Can You Go Directly From Bachelor's to PhD at KFUPM?
+## Can You Go Directly From Bachelor's to PhD at KFUPM?
 
 **Yes.**
 
@@ -444,9 +443,9 @@ This can be particularly attractive to academically strong engineering graduates
 
 ---
 
-# 2. King Saud University Engineering Scholarships
+## 2. King Saud University Engineering Scholarships
 
-## Direct Answer
+### Direct Answer
 
 **King Saud University currently lists several engineering disciplines under its external scholarship route for international applicants.**
 
@@ -462,7 +461,7 @@ The current scholarship table includes:
 
 ---
 
-# KSU Engineering Scholarship Programs
+## KSU Engineering Scholarship Programs
 
 | Engineering Program | Current External Scholarship Gender |
 |---|---|
@@ -482,7 +481,7 @@ This is important for female applicants:
 
 ---
 
-# KSU Engineering Scholarship Requirements
+## KSU Engineering Scholarship Requirements
 
 For the current external Bachelor's scholarship route, King Saud University lists requirements including:
 
@@ -496,11 +495,11 @@ For the current external Bachelor's scholarship route, King Saud University list
 
 ---
 
-# Academically Distinguished KSU Engineering Programs
+## Academically Distinguished KSU Engineering Programs
 
 Some KSU engineering programs are specifically marked for:
 
-# **Academically Distinguished Students**
+**Academically Distinguished Students**
 
 These include certain areas such as:
 
@@ -510,13 +509,13 @@ These include certain areas such as:
 
 Students accepted into these distinguished engineering programs must maintain a cumulative GPA of at least:
 
-# **4.0 / 5.0**
+**4.0 / 5.0**
 
 during the specified first-year courses to continue in the program.
 
 ---
 
-# Is the KSU Engineering Scholarship Fully Funded?
+## Is the KSU Engineering Scholarship Fully Funded?
 
 KSU's international scholarship information confirms benefits including:
 
@@ -532,9 +531,9 @@ Applicants should still verify the exact award and current intake before relying
 
 ---
 
-# 3. King Abdulaziz University Engineering Scholarships
+## 3. King Abdulaziz University Engineering Scholarships
 
-## Direct Answer
+### Direct Answer
 
 **King Abdulaziz University offers a verified fully funded external scholarship route and a very broad engineering portfolio at graduate level.**
 
@@ -542,7 +541,7 @@ Its current international scholarship information describes external scholarship
 
 ---
 
-# What Does the KAU External Scholarship Cover?
+## What Does the KAU External Scholarship Cover?
 
 KAU currently lists benefits including:
 
@@ -557,7 +556,7 @@ KAU currently lists benefits including:
 
 ---
 
-# Which Engineering Master's Programs Does KAU Offer?
+## Which Engineering Master's Programs Does KAU Offer?
 
 The current KAU international postgraduate program list includes engineering areas such as:
 
@@ -578,31 +577,31 @@ The listed engineering programs are taught in **English**.
 
 ---
 
-# KAU Civil Engineering
+## KAU Civil Engineering
 
 The current international graduate list includes:
 
-# **Civil Engineering — Thesis**
+**Civil Engineering — Thesis**
 
 taught in English. Students should verify the department's detailed requirements before applying.
 
 ---
 
-# KAU Mechanical Engineering
+## KAU Mechanical Engineering
 
 KAU currently offers:
 
-# **Master of Science in Mechanical Engineering**
+**Master of Science in Mechanical Engineering**
 
 through its engineering faculty. Mechanical Engineering also appears in its Rabigh engineering graduate offerings.
 
 ---
 
-# KAU Chemical Engineering
+## KAU Chemical Engineering
 
 King Abdulaziz University currently lists a:
 
-# **Master of Science in Chemical Engineering**
+**Master of Science in Chemical Engineering**
 
 as a research-oriented postgraduate program.
 
@@ -618,7 +617,7 @@ The program covers advanced chemical engineering topics including:
 
 ---
 
-# KAU Electrical Engineering
+## KAU Electrical Engineering
 
 KAU's current graduate offerings include:
 
@@ -633,11 +632,11 @@ Its MSc in Electrical Engineering — Power and Electrical Machines is currently
 
 ---
 
-# KAU Aerospace / Aeronautical Engineering
+## KAU Aerospace / Aeronautical Engineering
 
 KAU also offers:
 
-# **Master of Science in Aeronautical Engineering**
+**Master of Science in Aeronautical Engineering**
 
 with study areas including:
 
@@ -650,7 +649,7 @@ with study areas including:
 
 ---
 
-# KAU Graduate Scholarship Requirements
+## KAU Graduate Scholarship Requirements
 
 The current external scholarship information lists general postgraduate conditions including:
 
@@ -672,11 +671,11 @@ Individual engineering programs may impose stricter requirements.
 
 ---
 
-# Are KAU Engineering Scholarships Open Now?
+## Are KAU Engineering Scholarships Open Now?
 
 The most recent KAU announcement for non-Saudi students inside and outside Saudi Arabia set the application period at:
 
-# **16 September – 6 October 2026**
+**16 September – 6 October 2026**
 
 through Study in Saudi.
 
@@ -690,11 +689,11 @@ Applicants should monitor the next official intake rather than attempting to use
 
 ---
 
-# Important Gender Note for KAU Graduate Engineering
+## Important Gender Note for KAU Graduate Engineering
 
 KAU's current international postgraduate program list marks the engineering programs shown there with target group:
 
-# **M**
+**M**
 
 while many other academic programs are listed as M & F.
 
@@ -712,9 +711,9 @@ Applying to Saudi universities requires precision in eligibility verification, d
 
 ---
 
-# 4. KAUST Engineering Scholarships
+## 4. KAUST Engineering Scholarships
 
-## Direct Answer
+### Direct Answer
 
 **KAUST offers some of Saudi Arabia's strongest fully funded graduate engineering routes for international students.** Its programs are research-focused and available at MS, MS/PhD and PhD level rather than standard undergraduate engineering.
 
@@ -722,7 +721,7 @@ The KAUST Fellowship is fully funded for eligible admitted students.
 
 ---
 
-# Which Engineering Fields Does KAUST Offer?
+## Which Engineering Fields Does KAUST Offer?
 
 Current KAUST graduate engineering-related programs include:
 
@@ -736,7 +735,7 @@ Current KAUST graduate engineering-related programs include:
 
 ---
 
-# Is KAUST Engineering Fully Funded?
+## Is KAUST Engineering Fully Funded?
 
 **Yes, for eligible KAUST Fellowship recipients.**
 
@@ -750,27 +749,27 @@ The fellowship currently includes:
 
 The total fellowship value is currently estimated by KAUST at approximately:
 
-# **USD 70,000–80,000 per year**
+**USD 70,000–80,000 per year**
 
 depending on the student's situation.
 
 ---
 
-# KAUST Master's Stipend
+## KAUST Master's Stipend
 
 KAUST currently lists an annual stipend equivalent of approximately:
 
-# **USD 20,000 per year**
+**USD 20,000 per year**
 
 for MS students.
 
 ---
 
-# KAUST PhD Stipend
+## KAUST PhD Stipend
 
 PhD students currently receive approximately:
 
-# **USD 25,000–30,000 per year**
+**USD 25,000–30,000 per year**
 
 depending on qualifications and academic progress.
 
@@ -778,7 +777,7 @@ These are **KAUST-specific figures**, not universal Saudi engineering scholarshi
 
 ---
 
-# Are KAUST Engineering Applications Open?
+## Are KAUST Engineering Applications Open?
 
 **Yes.**
 
@@ -796,7 +795,7 @@ Several also offer Spring 2027 PhD entry.
 
 ---
 
-# KAUST Chemical Engineering
+## KAUST Chemical Engineering
 
 Current KAUST study listings include:
 
@@ -813,7 +812,7 @@ This is a strong option for students interested in:
 
 ---
 
-# KAUST Mechanical Engineering
+## KAUST Mechanical Engineering
 
 KAUST currently lists:
 - MS
@@ -823,7 +822,7 @@ routes in Mechanical Engineering.
 
 ---
 
-# KAUST Electrical and Computer Engineering
+## KAUST Electrical and Computer Engineering
 
 KAUST also currently offers:
 - MS
@@ -833,11 +832,11 @@ in Electrical and Computer Engineering.
 
 ---
 
-# KAUST Petroleum / Energy Engineering
+## KAUST Petroleum / Energy Engineering
 
 The current KAUST graduate portfolio includes:
 
-# **Energy Resources and Petroleum Engineering**
+**Energy Resources and Petroleum Engineering**
 
 at:
 - MS,
@@ -847,11 +846,11 @@ This provides a research-oriented alternative to traditional Petroleum Engineeri
 
 ---
 
-# KAUST Environmental Engineering
+## KAUST Environmental Engineering
 
 KAUST currently offers:
 
-# **Environmental Science and Engineering**
+**Environmental Science and Engineering**
 
 at graduate level. This can be especially relevant to applicants interested in:
 - water,
@@ -862,9 +861,9 @@ at graduate level. This can be especially relevant to applicants interested in:
 
 ---
 
-# 5. University of Tabuk Engineering Programs
+## 5. University of Tabuk Engineering Programs
 
-## Direct Answer
+### Direct Answer
 
 **University of Tabuk has verified engineering programs in Civil, Electrical, Mechanical and Industrial Engineering at Bachelor's level, plus graduate Engineering Management.**
 
@@ -878,7 +877,7 @@ Its current Faculty of Engineering lists:
 
 ---
 
-# Is University of Tabuk Engineering Fully Funded?
+## Is University of Tabuk Engineering Fully Funded?
 
 Do not automatically say yes.
 
@@ -895,7 +894,7 @@ Applicants should check:
 
 ---
 
-# Current Engineering Scholarship Options: Which Are Actually Open Now?
+## Current Engineering Scholarship Options: Which Are Actually Open Now?
 
 As of **3 November 2026**, the current picture is:
 
@@ -916,9 +915,9 @@ Different routes have different dates.
 
 ---
 
-# Which Saudi Engineering Scholarship Is Best for Bachelor's Students?
+## Which Saudi Engineering Scholarship Is Best for Bachelor's Students?
 
-## Direct Answer
+### Direct Answer
 
 **KFUPM and King Saud University are two of the clearest verified Bachelor's engineering scholarship routes for international applicants.**
 
@@ -938,7 +937,7 @@ The right choice depends on eligibility and field.
 
 ---
 
-# Which Is Best for Master's Engineering?
+## Which Is Best for Master's Engineering?
 
 Strong verified routes include:
 
@@ -955,21 +954,21 @@ The right choice depends on whether you want professional engineering, thesis re
 
 ---
 
-# Which Is Best for PhD Engineering?
+## Which Is Best for PhD Engineering?
 
-## Direct Answer
+### Direct Answer
 
 **KAUST and KFUPM are particularly strong verified fully funded PhD engineering routes, while KAU also operates fully funded external graduate scholarships.**
 
 KFUPM currently confirms full scholarships for:
 
-# **all PhD programs**
+**all PhD programs**
 
 while KAUST's fellowship supports eligible admitted PhD students across multiple engineering disciplines.
 
 ---
 
-# Civil Engineering Scholarships in Saudi Arabia
+## Civil Engineering Scholarships in Saudi Arabia
 
 Verified Civil Engineering routes include:
 
@@ -989,7 +988,7 @@ Students should verify the current funding type before applying.
 
 ---
 
-# Mechanical Engineering Scholarships in Saudi Arabia
+## Mechanical Engineering Scholarships in Saudi Arabia
 
 Verified Mechanical Engineering options include:
 
@@ -1010,7 +1009,7 @@ Bachelor's Mechanical Engineering.
 
 ---
 
-# Electrical Engineering Scholarships in Saudi Arabia
+## Electrical Engineering Scholarships in Saudi Arabia
 
 Verified routes include:
 
@@ -1031,7 +1030,7 @@ Bachelor's Electrical Engineering.
 
 ---
 
-# Chemical Engineering Scholarships in Saudi Arabia
+## Chemical Engineering Scholarships in Saudi Arabia
 
 Verified options include:
 
@@ -1049,7 +1048,7 @@ MS, MS/PhD and PhD Chemical Engineering.
 
 ---
 
-# Petroleum Engineering Scholarships in Saudi Arabia
+## Petroleum Engineering Scholarships in Saudi Arabia
 
 Saudi Arabia is a natural destination for students interested in petroleum and energy engineering.
 
@@ -1066,7 +1065,7 @@ Energy Resources and Petroleum Engineering at graduate level.
 
 ---
 
-# Aerospace Engineering Scholarships in Saudi Arabia
+## Aerospace Engineering Scholarships in Saudi Arabia
 
 Verified aerospace-related study includes:
 
@@ -1078,7 +1077,7 @@ MSc Aeronautical Engineering / Aviation and Space Engineering-related graduate s
 
 ---
 
-# Industrial Engineering Scholarships
+## Industrial Engineering Scholarships
 
 Verified options include:
 
@@ -1096,7 +1095,7 @@ Bachelor's Industrial Engineering.
 
 ---
 
-# Environmental Engineering Scholarships
+## Environmental Engineering Scholarships
 
 Students interested in sustainability and environmental engineering should investigate:
 
@@ -1111,7 +1110,7 @@ Civil and Environmental Engineering-related graduate study.
 
 ---
 
-# Materials Engineering Scholarships
+## Materials Engineering Scholarships
 
 Verified graduate and undergraduate options include:
 
@@ -1126,9 +1125,9 @@ Chemical/materials-related advanced engineering routes.
 
 ---
 
-# Do Saudi Engineering Scholarships Require IELTS?
+## Do Saudi Engineering Scholarships Require IELTS?
 
-## Direct Answer
+### Direct Answer
 
 **Some do, and some universities accept other English tests. There is no universal engineering-language rule.**
 
@@ -1152,7 +1151,7 @@ subject to stricter program requirements.
 
 ---
 
-# Can MOI Replace IELTS for Engineering?
+## Can MOI Replace IELTS for Engineering?
 
 Do not assume so.
 
@@ -1168,9 +1167,9 @@ Therefore:
 
 ---
 
-# Can Pakistani Students Apply for Saudi Engineering Scholarships?
+## Can Pakistani Students Apply for Saudi Engineering Scholarships?
 
-## Direct Answer
+### Direct Answer
 
 **Yes. Pakistani students can apply to international engineering scholarship routes where they satisfy the academic and admission requirements.**
 
@@ -1191,7 +1190,7 @@ The important factors are:
 
 ---
 
-# Pakistani Bachelor's Engineering Applicant Example
+## Pakistani Bachelor's Engineering Applicant Example
 
 Suppose a Pakistani student has:
 
@@ -1214,11 +1213,11 @@ The student may also investigate the external Mechanical Engineering scholarship
 
 That is how scholarship shortlisting should work:
 
-# **Profile → Field → University → Requirements → Funding → Current Intake**
+**Profile → Field → University → Requirements → Funding → Current Intake**
 
 ---
 
-# Pakistani Master's Engineering Applicant Example
+## Pakistani Master's Engineering Applicant Example
 
 Suppose the student has:
 
@@ -1241,9 +1240,9 @@ Program fit matters more than simply matching the word "Civil."
 
 ---
 
-# Are Engineering Scholarships Available for Female International Students?
+## Are Engineering Scholarships Available for Female International Students?
 
-## Direct Answer
+### Direct Answer
 
 **Yes, but female eligibility must be checked at the exact university and program level.**
 
@@ -1257,22 +1256,22 @@ Therefore, female applicants should not assume those particular routes are avail
 
 ---
 
-# Fully Funded vs Tuition-Free vs Partial Engineering Scholarship
+## Fully Funded vs Tuition-Free vs Partial Engineering Scholarship
 
 These terms are not interchangeable:
 
-## Fully Funded
+### Fully Funded
 May include: tuition, stipend, housing, healthcare, travel, other benefits. Examples: **KAUST Fellowship**, qualifying **KFUPM full scholarship**, or **KAU external scholarship**.
 
-## Tuition-Free
+### Tuition-Free
 Means tuition may be waived. It does **not automatically prove** that the student also receives housing, stipend, or flights.
 
-## Partial Scholarship
+### Partial Scholarship
 Only part of the cost is funded. Do not describe **50% tuition support** as a **fully funded scholarship.**
 
 ---
 
-# Engineering Bachelor's vs Master's vs PhD
+## Engineering Bachelor's vs Master's vs PhD
 
 | Area | Bachelor's | Master's | PhD |
 |---|---|---|---|
@@ -1286,74 +1285,74 @@ Only part of the cost is funded. Do not describe **50% tuition support** as a **
 
 ---
 
-# Common Engineering Scholarship Mistakes
+## Common Engineering Scholarship Mistakes
 
-## Mistake 1: Searching Only "Saudi Engineering Scholarship"
+### Mistake 1: Searching Only "Saudi Engineering Scholarship"
 Engineering is too broad. Search the specific field: Civil, Mechanical, Electrical, Chemical, Petroleum, Aerospace, Industrial, Environmental, Materials.
 
-## Mistake 2: Assuming Every Engineering Degree Is Fully Funded
+### Mistake 2: Assuming Every Engineering Degree Is Fully Funded
 A program can exist without a scholarship.
 
-## Mistake 3: Confusing International Admission With Scholarship
+### Mistake 3: Confusing International Admission With Scholarship
 A university may accept international students under full scholarship, self-sponsored, paid program, or partial funding.
 
-## Mistake 4: Ignoring Gender Eligibility
+### Mistake 4: Ignoring Gender Eligibility
 KSU's current external engineering scholarship table is a clear example of program-level gender restrictions.
 
-## Mistake 5: Assuming IELTS Is Always 5.0
+### Mistake 5: Assuming IELTS Is Always 5.0
 KFUPM currently requires higher scores for graduate programs.
 
-## Mistake 6: Applying to an Expired Intake
+### Mistake 6: Applying to an Expired Intake
 KAU's September–October 2026 window has already closed.
 
-## Mistake 7: Ignoring Independent University Routes
+### Mistake 7: Ignoring Independent University Routes
 KFUPM and KAUST operate important application routes outside the normal live Study in Saudi program listing.
 
 ---
 
-# How to Choose a Saudi Engineering Scholarship
+## How to Choose a Saudi Engineering Scholarship
 
 Use this sequence:
 
-# 1. Choose Engineering Field
+## 1. Choose Engineering Field
 Civil / Mechanical / Electrical / Chemical / Petroleum / Other
 ↓
-# 2. Choose Degree Level
+## 2. Choose Degree Level
 Bachelor's / Master's / PhD
 ↓
-# 3. Check Academic Match
+## 3. Check Academic Match
 Does your previous education qualify?
 ↓
-# 4. Check International Eligibility
+## 4. Check International Eligibility
 Can overseas students apply?
 ↓
-# 5. Check Funding
+## 5. Check Funding
 Full / Tuition-Free / Partial / Paid
 ↓
-# 6. Check Gender Eligibility
+## 6. Check Gender Eligibility
 Male / Female / Both
 ↓
-# 7. Check English Requirement
+## 7. Check English Requirement
 IELTS / TOEFL / Duolingo / other
 ↓
-# 8. Check Current Intake
+## 8. Check Current Intake
 Open now or closed?
 ↓
-# 9. Apply
+## 9. Apply
 Only after all checks are complete.
 
 ---
 
-# Current Engineering Scholarship Opportunities to Watch
+## Current Engineering Scholarship Opportunities to Watch
 
-## Open Now — KFUPM Graduate
+### Open Now — KFUPM Graduate
 **MS Thesis-Based / PhD**  
 Application period: **1 November – 15 December 2026**  
 Scholarship opportunities include full funding for all PhDs and selected MS programs.
 
 ---
 
-## Open / Available — KAUST Fall 2027
+### Open / Available — KAUST Fall 2027
 Engineering-related Fall 2027 routes currently include:
 - Chemical Engineering
 - Electrical & Computer Engineering
@@ -1365,7 +1364,7 @@ Engineering-related Fall 2027 routes currently include:
 
 ---
 
-## Upcoming — KFUPM Bachelor's 2027
+### Upcoming — KFUPM Bachelor's 2027
 ### Primary Admission
 **10–24 January 2027**
 ### SAT Admission
@@ -1373,12 +1372,12 @@ Engineering-related Fall 2027 routes currently include:
 
 ---
 
-## Closed — KAU 2026 Intake
+### Closed — KAU 2026 Intake
 KAU's latest non-Saudi intake ran: **16 September – 6 October 2026** through Study in Saudi. That period has now ended.
 
 ---
 
-# Need Expert Evaluation for Saudi Engineering Scholarships?
+## Need Expert Evaluation for Saudi Engineering Scholarships?
 
 If you are planning to apply for engineering scholarships at KFUPM, KSU, KAU, or KAUST, need help evaluating your SAT or GPA credentials, or require certified document translations:
 
@@ -1404,224 +1403,224 @@ Have questions about eligibility, university options, document attestation, medi
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## Does Saudi Arabia offer engineering scholarships for international students?
+### Does Saudi Arabia offer engineering scholarships for international students?
 
 **Yes.** Verified routes exist at universities including KFUPM, King Saud University, King Abdulaziz University and KAUST.
 
-## Are there fully funded engineering scholarships in Saudi Arabia?
+### Are there fully funded engineering scholarships in Saudi Arabia?
 
 **Yes.** KFUPM, KAU and KAUST all have verified fully funded scholarship/fellowship routes for qualifying international students.
 
-## Which Saudi university is best for engineering scholarships?
+### Which Saudi university is best for engineering scholarships?
 
 There is no universal best. KFUPM, KAU, KSU and KAUST have different strengths, degree levels and admission structures.
 
-## Does KFUPM offer full scholarships for international students?
+### Does KFUPM offer full scholarships for international students?
 
 Yes. Its official page states that international undergraduates residing outside Saudi Arabia receive a full scholarship. Graduate full scholarships are available for all PhDs and selected MS routes.
 
-## Is KFUPM graduate admission open now?
+### Is KFUPM graduate admission open now?
 
 Yes. As of 3 November 2026, thesis-based MS and PhD applications are open until **15 December 2026**.
 
-## Does KFUPM offer Civil Engineering?
+### Does KFUPM offer Civil Engineering?
 
 Yes, at undergraduate and graduate level.
 
-## Does KFUPM offer Mechanical Engineering?
+### Does KFUPM offer Mechanical Engineering?
 
 Yes.
 
-## Does KFUPM offer Petroleum Engineering?
+### Does KFUPM offer Petroleum Engineering?
 
 Yes, including undergraduate and graduate routes.
 
-## Does KFUPM offer Aerospace Engineering?
+### Does KFUPM offer Aerospace Engineering?
 
 Yes.
 
-## What SAT score is required for KFUPM international undergraduate admission?
+### What SAT score is required for KFUPM international undergraduate admission?
 
 The current SAT track requires at least **1350** to apply. Admission remains competitive.
 
-## Does King Saud University offer engineering scholarships?
+### Does King Saud University offer engineering scholarships?
 
 Yes. Its current external scholarship table includes Civil, Electrical, Mechanical, Chemical, Industrial, Surveying and Petroleum & Natural Gas Engineering.
 
-## Can female international students get KSU engineering scholarships?
+### Can female international students get KSU engineering scholarships?
 
 The traditional engineering programs in KSU's current external scholarship table are marked **Male**. Female applicants should not assume those routes are open to them.
 
-## Does King Abdulaziz University offer engineering scholarships?
+### Does King Abdulaziz University offer engineering scholarships?
 
 Yes. KAU operates a fully funded external scholarship route and lists multiple engineering graduate programs for international students.
 
-## Is KAU engineering scholarship open now?
+### Is KAU engineering scholarship open now?
 
 The most recent 2026 intake closed on **6 October 2026**. Applicants should wait for the next official window.
 
-## Does KAU offer Civil Engineering?
+### Does KAU offer Civil Engineering?
 
 Yes, its international graduate list includes Civil Engineering.
 
-## Does KAU offer Chemical Engineering?
+### Does KAU offer Chemical Engineering?
 
 Yes.
 
-## Does KAU offer Aerospace Engineering?
+### Does KAU offer Aerospace Engineering?
 
 KAU offers graduate Aeronautical / Aviation and Space Engineering-related study.
 
-## Is KAUST fully funded?
+### Is KAUST fully funded?
 
 Yes, eligible KAUST Fellowship recipients receive tuition, stipend, accommodation, health insurance and relocation support.
 
-## Does KAUST offer Mechanical Engineering?
+### Does KAUST offer Mechanical Engineering?
 
 Yes, at MS, MS/PhD and PhD level.
 
-## Does KAUST offer Chemical Engineering?
+### Does KAUST offer Chemical Engineering?
 
 Yes.
 
-## Does KAUST offer Petroleum Engineering?
+### Does KAUST offer Petroleum Engineering?
 
 KAUST offers Energy Resources and Petroleum Engineering at graduate level.
 
-## Does KAUST offer Civil Engineering?
+### Does KAUST offer Civil Engineering?
 
 KAUST does not currently list a general degree titled Civil Engineering on its graduate study page. Civil applicants may find related research in areas such as Environmental Science & Engineering or Earth Science & Engineering, depending on their specialization.
 
-## Can Civil Engineering graduates apply to KAUST?
+### Can Civil Engineering graduates apply to KAUST?
 
 Potentially, if their background fits a specific KAUST graduate program. Applicants should evaluate program-level prerequisites rather than assume degree-title equivalence.
 
-## Do Saudi engineering scholarships require IELTS?
+### Do Saudi engineering scholarships require IELTS?
 
 Requirements vary. KFUPM requires IELTS 6.0 for MS and 6.5 for PhD/Direct PhD, while KAU's general external graduate scholarship threshold currently includes IELTS 5.
 
-## Can MOI replace IELTS?
+### Can MOI replace IELTS?
 
 Only if the specific university/program accepts it. Do not assume a general Medium of Instruction letter replaces IELTS at KFUPM, KAU or every Saudi university.
 
-## Can Pakistani students apply?
+### Can Pakistani students apply?
 
 Yes, where they satisfy the program and international admission requirements.
 
-## Are Saudi engineering scholarships currently open?
+### Are Saudi engineering scholarships currently open?
 
 Some are. KFUPM graduate admissions are currently open, KAUST Fall 2027 applications are available, while KAU's September–October 2026 intake is closed.
 
 ---
 
-# Best Verified Engineering Routes by Degree Level
+## Best Verified Engineering Routes by Degree Level
 
-## Bachelor's
+### Bachelor's
 **KFUPM**  
 **King Saud University**  
 These have some of the clearest current international engineering scholarship evidence.
 
-## Master's
+### Master's
 **KFUPM**  
 **King Abdulaziz University**  
 **KAUST**
 
-## PhD
+### PhD
 **KFUPM**  
 **KAUST**  
 **King Abdulaziz University**
 
 ---
 
-# Best Routes by Engineering Field
+## Best Routes by Engineering Field
 
-## Civil Engineering
+### Civil Engineering
 - KFUPM
 - KSU
 - KAU
 - University of Tabuk
 
-## Mechanical Engineering
-- KFUPM
-- KSU
-- KAU
-- KAUST
-- University of Tabuk
-
-## Electrical Engineering
+### Mechanical Engineering
 - KFUPM
 - KSU
 - KAU
 - KAUST
 - University of Tabuk
 
-## Chemical Engineering
+### Electrical Engineering
+- KFUPM
+- KSU
+- KAU
+- KAUST
+- University of Tabuk
+
+### Chemical Engineering
 - KFUPM
 - KSU
 - KAU
 - KAUST
 
-## Petroleum / Energy Engineering
+### Petroleum / Energy Engineering
 - KFUPM
 - KSU
 - KAUST
 
-## Aerospace / Aeronautical Engineering
+### Aerospace / Aeronautical Engineering
 - KFUPM
 - KAU
 
-## Industrial Engineering
+### Industrial Engineering
 - KFUPM
 - KSU
 - KAU
 - University of Tabuk
 
-## Materials Engineering
+### Materials Engineering
 - KFUPM
 - KAUST
 
-## Environmental Engineering
+### Environmental Engineering
 - KFUPM
 - KAUST
 - KAU-related environmental/civil routes
 
 ---
 
-# Continue Your Saudi Scholarship Research
+## Continue Your Saudi Scholarship Research
 
-## Browse All Saudi Scholarship Universities
+### Browse All Saudi Scholarship Universities
 
 👉 **[Saudi Universities Offering Scholarships 2026/27 for International Students](/blog/saudi-universities-offering-scholarships)**
 
-## Browse All Programs
+### Browse All Programs
 
 👉 **[Saudi Arabia Fully Funded Scholarship Programs 2026/27: Bachelor, Master & PhD List](/blog/saudi-fully-funded-scholarship-programs-2026)**
 
-## Computer Science / AI Student?
+### Computer Science / AI Student?
 
 👉 **[Saudi Computer Science & AI Scholarships 2026/27: Bachelor's, Master's & PhD Programs](/blog/saudi-computer-science-ai-scholarships)**
 
-## Female Applicant?
+### Female Applicant?
 
 👉 **[Saudi Scholarships for Female International Students 2026/27: Universities, Programs & Eligibility](/blog/saudi-scholarships-female-international-students)**
 
-## Check Eligibility
+### Check Eligibility
 
 👉 **[Saudi Scholarship Eligibility for Pakistani Students 2026: Age, Marks, CGPA & Requirements](/blog/saudi-scholarship-eligibility-pakistani-students)**
 
-## Check Scholarship Benefits
+### Check Scholarship Benefits
 
 👉 **[Saudi Scholarship Benefits 2026/27: Stipend, Housing, Flights, Healthcare & Tuition](/blog/saudi-scholarship-benefits-stipend-housing)**
 
-## See the Full Process
+### See the Full Process
 
 👉 **[Complete Saudi Scholarship Roadmap 2026/27: From Eligibility to Arrival in Saudi Arabia](/blog/saudi-scholarship-complete-roadmap)**
 
 ---
 
-# Final Answer: What Are the Best Verified Saudi Engineering Scholarship Routes?
+## Final Answer: What Are the Best Verified Saudi Engineering Scholarship Routes?
 
 **Saudi Arabia has genuine engineering scholarship opportunities for international students at Bachelor's, Master's and PhD level.**
 
@@ -1645,7 +1644,7 @@ The best strategy is not:
 
 It is:
 
-# **Engineering Field**
+**Engineering Field**
 → **Degree Level**
 → **Academic Match**
 → **International Eligibility**
@@ -1659,7 +1658,7 @@ That process gives students a much more accurate shortlist and prevents them fro
 
 ---
 
-# Related Saudi Scholarship Guides & Resources
+## Related Saudi Scholarship Guides & Resources
 
 Explore our comprehensive guides to navigate the complete Study in Saudi application, admission, and visa process:
 
@@ -1677,7 +1676,7 @@ Explore our comprehensive guides to navigate the complete Study in Saudi applica
 - 📊 **[Study in Saudi Application Status Guide: Under Process & Accepted](/blog/study-in-saudi-application-status-under-process)** — How to track your portal status, understand approval stages, and fix delays.
 - 🛠️ **[Study in Saudi Portal Problems & Technical Error Fixes](/blog/study-in-saudi-portal-problems-errors)** — Practical solutions for registration glitches, passport upload errors, and portal timeouts.
 
-# Official Sources Used
+## Official Sources Used
 
 This guide was verified using primary Saudi university sources, including:
 
@@ -1696,7 +1695,7 @@ This guide was verified using primary Saudi university sources, including:
 
 ---
 
-# Important Disclaimer
+## Important Disclaimer
 
 LISAN.PK provides independent scholarship information, education guidance, translation and application-support services.
 

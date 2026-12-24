@@ -65,7 +65,7 @@ This guide explains what to do for the most common **Study in Saudi portal probl
 
 ---
 
-# Study in Saudi Problems: Quick Fix Table
+## Study in Saudi Problems: Quick Fix Table
 
 | Problem | What You Should Do |
 | --- | --- |
@@ -86,7 +86,7 @@ Below, we explain each situation in detail.
 
 ---
 
-# 1. I Forgot My Study in Saudi Password
+## 1. I Forgot My Study in Saudi Password
 
 This is one of the easiest problems to resolve.
 
@@ -106,7 +106,7 @@ If your existing account already contains your profile or application informatio
 
 ---
 
-# 2. Study in Saudi Registration Problem
+## 2. Study in Saudi Registration Problem
 
 The official student guide shows that account registration involves entering the required identity information and receiving verification through the registered email.
 
@@ -126,7 +126,7 @@ If the email or registration process remains stuck, use official technical suppo
 
 ---
 
-# 3. Study in Saudi Login Problem
+## 3. Study in Saudi Login Problem
 
 A login problem can come from several different causes:
 
@@ -149,7 +149,7 @@ These are general technical troubleshooting steps, not official Ministry fixes. 
 
 ---
 
-# 4. I Entered the Wrong Information in My Study in Saudi Application
+## 4. I Entered the Wrong Information in My Study in Saudi Application
 
 This is one of the most important portal rules to understand.
 
@@ -169,7 +169,7 @@ Do not assume you can edit the information yourself. If the mistake is important
 
 ---
 
-# 5. I Entered the Wrong Passport Number
+## 5. I Entered the Wrong Passport Number
 
 Students frequently search: **“Cannot change passport Study in Saudi.”**
 
@@ -177,17 +177,17 @@ The official FAQ does not currently provide a separate passport-edit procedure. 
 
 A passport number is therefore not something you should assume can be freely changed in a submitted application.
 
-## If You Have Not Submitted
+### If You Have Not Submitted
 
 Correct your passport details before submission. Check your full name, passport number, nationality, date of birth, and issue/expiry details against the passport itself.
 
-## If You Already Submitted
+### If You Already Submitted
 
 Use official support. Do **not** create a new application simply to experiment with correcting the passport. That can create another problem, as explained below.
 
 ---
 
-# 6. My Passport Was Renewed After I Applied
+## 6. My Passport Was Renewed After I Applied
 
 A renewed passport is slightly different from entering a wrong passport number. Your old information may have been accurate when you applied, but you now have a new passport.
 
@@ -203,7 +203,7 @@ Do not simply replace numbers in unrelated fields.
 
 ---
 
-# 7. My Qualification Is Wrong in Study in Saudi
+## 7. My Qualification Is Wrong in Study in Saudi
 
 Before an application is submitted, educational qualifications and attachments are entered as part of the applicant's personal profile. So if you notice an error while still preparing the profile, correct it **before submission**.
 
@@ -213,7 +213,7 @@ After submission, the official FAQ says information other than address/contact c
 
 ---
 
-# 8. “You Cannot Apply Because You Previously Received a Scholarship”
+## 8. “You Cannot Apply Because You Previously Received a Scholarship”
 
 This is a very specific Study in Saudi error.
 
@@ -232,7 +232,7 @@ Do not try to bypass the message by using false information.
 
 ---
 
-# 9. I Already Have an Application — Should I Create Another One?
+## 9. I Already Have an Application — Should I Create Another One?
 
 Be very careful here.
 
@@ -246,7 +246,7 @@ Before submitting another program/application, understand what will happen to yo
 
 ---
 
-# 10. Can I Edit My Study in Saudi Application After Submitting?
+## 10. Can I Edit My Study in Saudi Application After Submitting?
 
 The official answer is limited. According to the Study in Saudi FAQ:
 
@@ -261,7 +261,7 @@ This is why applicants should review everything carefully **before pressing Subm
 
 ---
 
-# 11. My Study in Saudi Application Was Returned
+## 11. My Study in Saudi Application Was Returned
 
 A **Returned** application should not automatically be treated as the same thing as a rejection.
 
@@ -277,7 +277,7 @@ Do not guess why the application was returned—the reason shown inside your par
 
 ---
 
-# 12. My Study in Saudi Application Was Rejected
+## 12. My Study in Saudi Application Was Rejected
 
 A rejected application is **not necessarily a portal error**. A rejection may relate to eligibility, academic background, university decision, program requirements, documents, or scholarship availability.
 
@@ -291,7 +291,7 @@ Document the problem and submit an official support request. Never pay anyone wh
 
 ---
 
-# 13. Study in Saudi Application Is Under Process
+## 13. Study in Saudi Application Is Under Process
 
 Seeing **Under Process** for days or weeks can make applicants nervous. But an application needs to move through official review stages.
 
@@ -312,7 +312,7 @@ The current FAQ does **not publish one guaranteed processing time for scholarshi
 
 ---
 
-# 14. Study in Saudi Documents Won't Upload
+## 14. Study in Saudi Documents Won't Upload
 
 Document-upload problems can be caused by file size, unsupported file type, corrupted file, browser issue, connection problem, or portal overload.
 
@@ -330,7 +330,7 @@ If the same valid document repeatedly fails, capture a screenshot and open a tec
 
 ---
 
-# 15. My PDF Is Too Large
+## 15. My PDF Is Too Large
 
 Do not reduce a document so aggressively that text becomes unreadable, stamps disappear, marks cannot be read, QR codes become unusable, or pages are missing.
 
@@ -338,7 +338,7 @@ If the upload field specifies a maximum size, compress the document while preser
 
 ---
 
-# 16. Study in Saudi Submit Button Is Not Working
+## 16. Study in Saudi Submit Button Is Not Working
 
 One common reason applicants cannot begin or complete an application is an incomplete profile.
 
@@ -351,7 +351,7 @@ If the submit button is non-responsive, verify that all sections, preferences, a
 
 ---
 
-# 17. Study in Saudi Portal Is Not Working
+## 17. Study in Saudi Portal Is Not Working
 
 A portal-wide technical problem and an account-specific problem are different.
 
@@ -365,7 +365,7 @@ If a technical failure prevents submission, record the date, time, error message
 
 ---
 
-# 18. Study in Saudi Keeps Showing an Error Page
+## 18. Study in Saudi Keeps Showing an Error Page
 
 If the portal displays a technical error, provide details in your support request rather than just saying "Portal not working."
 
@@ -378,7 +378,7 @@ A useful report includes:
 
 ---
 
-# 19. How to Contact Official Study in Saudi Technical Support
+## 19. How to Contact Official Study in Saudi Technical Support
 
 The official Study in Saudi portal provides both a telephone contact route and a technical-support ticket system.
 
@@ -390,7 +390,7 @@ The official support form asks for your full name, identity number, mobile numbe
 
 ---
 
-# What Should I Write in a Study in Saudi Support Ticket?
+## What Should I Write in a Study in Saudi Support Ticket?
 
 Avoid vague messages. Instead of *"My application has problem fix please,"* write:
 
@@ -400,13 +400,13 @@ Avoid vague messages. Instead of *"My application has problem fix please,"* writ
 
 ---
 
-# Before Contacting Official Support: Save These Details
+## Before Contacting Official Support: Save These Details
 
 Keep your application number, registered email, exact error wording, screenshots, date/time, correct information, and supporting documents ready. **Never send your passwords or OTP verification codes to third parties.**
 
 ---
 
-# Still Stuck? Send the Error Screenshot to LISAN.PK
+## Still Stuck? Send the Error Screenshot to LISAN.PK
 
 If you are unsure whether your issue is a technical error, an eligibility rule, or a missing requirement, LISAN.PK can provide an initial review.
 
@@ -433,7 +433,7 @@ If you need professional assistance evaluating your application or managing your
 
 ---
 
-# Common Mistakes to Avoid When a Portal Error Appears
+## Common Mistakes to Avoid When a Portal Error Appears
 
 1. **Do Not Create Multiple Accounts Immediately:** Recover your existing account first.
 2. **Do Not Submit a New Application Just to Test the Portal:** A new study application can automatically cancel a previous submission.
@@ -445,7 +445,7 @@ If you need professional assistance evaluating your application or managing your
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
 <details>
 <summary><strong>What should I do if I get a Study in Saudi application error?</strong></summary>
@@ -484,7 +484,7 @@ If you need professional assistance evaluating your application or managing your
 
 ---
 
-# Study in Saudi Error? Get Help Before the Deadline
+## Study in Saudi Error? Get Help Before the Deadline
 
 ### Application Submission Period: 16 September – 6 October 2026
 
