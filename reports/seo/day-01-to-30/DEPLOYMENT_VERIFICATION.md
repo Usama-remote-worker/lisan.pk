@@ -1,6 +1,6 @@
 # Deployment Verification Report — LISAN.PK (Days 1–30 Full Recovery & P0 Remediation)
 
-**Final Verification Timestamp:** `2026-12-24T18:11:21Z` UTC  
+**Final Verification Timestamp:** `2026-12-24T18:39:49Z` UTC  
 **Production Host:** `https://www.lisan.pk` (`https://lisan.pk` → single-hop `307` redirect verified)  
 **Repository / Branch:** `https://github.com/Usama-remote-worker/lisan.pk` (`main`)
 
@@ -13,11 +13,13 @@
 | `645334a` | Days 1–15 recovery carryover & Day 16 heading/trust/token/analytics remediation (34 files + `scripts/seo-regression-check.mjs`) | Yes (`17:23Z`) |
 | `f5ca304` | Removed remaining `100,000+` claim on `/services` and tightened regression regex | Yes (`17:28Z`) |
 | `5b60c19` | Added Days 1–15 recovery reports, December restart 30-day matrix, and Day 16 audit | Repo docs |
-| `6d0cd2a` | Resolved all remaining P0 public-audit findings: Apostille HEC unpublished-page leak, Madinah universal Arabic & seasonal claims, broad embassy/court-admissibility claims on service pages, Editorial Correction Notice on archived "Why Arabic Translation is Mandatory" post, and expanded `/site-map` links | Yes (`17:42Z`, 11/11 checks PASS) |
+| `6d0cd2a` | Resolved all remaining P0 public-audit findings (Apostille HEC leak, Madinah rules, broad service claims, archived Arabic correction notice, `/site-map` links) | Yes (`17:42Z`, 11/11 PASS) |
 | `6894450` | Added complete `reports/seo/day-01-to-30/` acceptance suite | Repo docs |
-| `4a62962` | Normalized all 917 remaining body `<h1>` tags across all 16 older blog posts and expanded `scripts/seo-regression-check.mjs` to all 107 blog files | Yes (`17:59:28Z`, 16/16 `200 OK`, `h1=1`, `PRERENDER`) |
+| `4a62962` | Normalized all 917 remaining body `<h1>` tags across all 16 older blog posts and expanded `scripts/seo-regression-check.mjs` to all 107 blog files | Yes (`17:59:28Z`, 16/16 PASS) |
 | `7de38b7` | Updated reports for `4a62962` and committed completion verification audit | Repo docs |
-| **`85cd3c3`** (`85cd3c305db60602bbd8863f132c01d9721a4e2c`) | **Day 17 — Published `/services/attestation/uae` verbatim from approved copy, added to `sitemap.ts` (`270` URLs), `/site-map`, and 6 contextual crosslink source pages; fixed JSX `\n` bug on `/services/translation` and cleaned legacy `"HEC Approved Workflow"` overclaim on `/certified-document-translation/degree-transcript`** | **Yes (`18:11:21Z`, `200 OK`, `h1=1`, `PRERENDER`, `bom1::d4p2j-1798135872428-1f994176178f`, apex `307→www`, `sitemap.xml` `270` URLs, 10/10 outbound & 7/7 inbound links verified)** |
+| `85cd3c3` (`85cd3c305db60602bbd8863f132c01d9721a4e2c`) | Day 17 — Published `/services/attestation/uae` verbatim with sitemap, 6 contextual crosslinks, and degree/transcript technical checks | Yes (`18:11:21Z`, 10/10 outbound & 7/7 inbound PASS) |
+| `9870b06` | Updated Day 1–30 reports for Day 17 | Repo docs |
+| **`63a5424`** (`63a5424dabb3b78c2b36a6ffd8e43fbdb8cf6ef2`) | **Days 18–30 Complete Implementation (70 files, +4,389/-993):** Published 4 new P0 pages (`/services/ircc-translation-canada`, `/guides/saudi-family-visa-documents-pakistan`, `/guides/germany-opportunity-card-documents-pakistan`, `/guides/wes-icas-iqas-pakistan-documents`), refreshed 9 P1 routes in place (Days 21A/B, 22, 23, 24, 25, 27, 28, 29), integrated all non-gated secondary sections, respected all capability gates (Italian/Farsi/Chinese/Indonesian/German/French/Russian), updated `sitemap.ts` (`274` URLs), `/site-map`, `/guides`, and regression checks (`287` files, `107` blogs, `next build` **`847/847`** routes) | **Yes (`18:39:49Z`, 30/30 live endpoints `200 OK`, `h1=1`, self-canonical, `bad=[]`, apex `307→www` verified on all 4 new P0 routes, `sitemap.xml` `274` URLs, gated Italian `404` confirmed)** |
 
 ---
 
