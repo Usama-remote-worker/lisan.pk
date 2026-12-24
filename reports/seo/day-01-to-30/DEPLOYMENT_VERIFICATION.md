@@ -1,6 +1,6 @@
 # Deployment Verification Report — LISAN.PK (Days 1–30 Full Recovery & P0 Remediation)
 
-**Final Verification Timestamp:** `2026-12-24T17:42:13Z` UTC  
+**Final Verification Timestamp:** `2026-12-24T17:59:28Z` UTC  
 **Production Host:** `https://www.lisan.pk` (`https://lisan.pk` → single-hop `307` redirect verified)  
 **Repository / Branch:** `https://github.com/Usama-remote-worker/lisan.pk` (`main`)
 
@@ -13,7 +13,9 @@
 | `645334a` | Days 1–15 recovery carryover & Day 16 heading/trust/token/analytics remediation (34 files + `scripts/seo-regression-check.mjs`) | Yes (`17:23Z`) |
 | `f5ca304` | Removed remaining `100,000+` claim on `/services` and tightened regression regex | Yes (`17:28Z`) |
 | `5b60c19` | Added Days 1–15 recovery reports, December restart 30-day matrix, and Day 16 audit | Repo docs |
-| **`6d0cd2a`** | **Resolved all remaining P0 public-audit findings:** Apostille HEC unpublished-page leak, Madinah universal Arabic & seasonal claims, broad embassy/court-admissibility claims on service pages, Editorial Correction Notice on archived "Why Arabic Translation is Mandatory" post, and expanded `/site-map` links | **Yes (`17:42Z`, 11/11 checks PASS)** |
+| `6d0cd2a` | Resolved all remaining P0 public-audit findings: Apostille HEC unpublished-page leak, Madinah universal Arabic & seasonal claims, broad embassy/court-admissibility claims on service pages, Editorial Correction Notice on archived "Why Arabic Translation is Mandatory" post, and expanded `/site-map` links | Yes (`17:42Z`, 11/11 checks PASS) |
+| `6894450` | Added complete `reports/seo/day-01-to-30/` acceptance suite | Repo docs |
+| **`4a62962`** | **Normalized all 917 remaining body `<h1>` tags across all 16 older blog posts** (including Day 21 `/blog/saudi-scholarship-application-cost-pakistan`, KAU `150→1`, Accepted/What Next `137→1`, Engineering `110→1`, Medical Test `108→1`, CS/AI `89→1`, Benefits `80→1`, Female Scholarships `79→1`, Roadmap `51→1`, Checklist `30→1`, Programs `29→1`, Portal Problems `26→1`) and expanded `scripts/seo-regression-check.mjs` to enforce single-H1 across all **107 blog files** | **Yes (`17:59:28Z`, 16/16 live URLs `200 OK`, `h1=1`, `PRERENDER`)** |
 
 ---
 
