@@ -19,9 +19,12 @@ export default async function SitemapPage() {
     const mainLinks = [
         { name: 'Home', href: '/' },
         { name: 'About Us', href: '/about' },
+        { name: 'Pricing & Translation Charges', href: '/pricing' },
         { name: 'Services', href: '/services' },
+        { name: 'Official Guides Hub', href: '/guides' },
         { name: 'Blog & Guides', href: '/blog' },
         { name: 'Contact Support', href: '/contact' },
+        { name: 'Saudi Scholarship Program Finder', href: '/saudi-scholarships/program-finder' },
         { name: 'Saudi Scholarship Consultancy', href: '/consultancy/saudi-scholarship' },
         { name: 'Study in Turkey Hub', href: '/study-in-turkey' },
     ]
@@ -31,11 +34,30 @@ export default async function SitemapPage() {
         { name: 'MOFA Attestation', href: '/services/attestation' },
         { name: 'Document Legalization', href: '/services/document' },
         { name: 'Nikah Nama Translation', href: '/services/translation/nikah-nama-marriage-certificate' },
-        { name: 'Birth Certificate Translation', href: '/services/translation/birth-certificate-translation' },
+        { name: 'Birth Certificate / FRC / CRC Translation', href: '/services/translation/birth-certificate-translation' },
         { name: 'Academic Degree/HEC Translation', href: '/services/translation/academic-degree-transcript' },
+        { name: 'Property / Fard Document Translation', href: '/services/translation/property-document-translation' },
         { name: 'Police Character Certificate', href: '/services/translation/police-character-certificate' },
         { name: 'IATA & DTS Umrah Translation', href: '/services/translation/iata-dts-umrah-travel-agency' },
+        { name: 'English to Arabic Translation', href: '/translation-english-to-arabic' },
+        { name: 'Urdu to Arabic Translation', href: '/services/translation/urdu-to-arabic' },
+        { name: 'Arabic to English Translation', href: '/services/translation/arabic-to-english' },
+        { name: 'Arabic to Urdu Translation', href: '/services/translation/arabic-to-urdu' },
         { name: 'Urdu to English Translation', href: '/services/translation/urdu-to-english-translation' },
+        { name: 'English & Turkish Translation Hub', href: '/services/translation/turkish-translation' },
+        { name: 'Urdu to Turkish Translation', href: '/services/translation/urdu-to-turkish' },
+        { name: 'UKVI Certified Translation', href: '/services/ukvi-certified-translation' },
+    ]
+
+    const guideLinks = [
+        { name: 'MOFA Online Attestation Guide (with Offices & Couriers)', href: '/guides/mofa-online-attestation' },
+        { name: 'Apostille in Pakistan Complete Guide', href: '/guides/apostille-pakistan' },
+        { name: 'Pakistan Apostille Country List (HCCH Status)', href: '/guides/pakistan-apostille-country-list' },
+        { name: 'Certified Translation vs Apostille in Pakistan', href: '/guides/certified-translation-vs-apostille-pakistan' },
+        { name: 'HEC Online Degree Attestation Guide', href: '/guides/hec-online-degree-attestation' },
+        { name: 'Certified Translation in Pakistan Explained', href: '/guides/certified-translation-pakistan-explained' },
+        { name: 'Certificate of Translation Accuracy Sample', href: '/guides/certificate-of-accuracy-translation-sample' },
+        { name: 'Study in Saudi Edit Application After Submission', href: '/guides/study-in-saudi-edit-application-after-submission' },
     ]
 
     const uscisLinks = [
@@ -83,6 +105,23 @@ export default async function SitemapPage() {
                             </h2>
                             <ul className="space-y-3">
                                 {serviceLinks.map(link => (
+                                    <li key={link.href}>
+                                        <Link href={link.href} className="text-slate-600 hover:text-emerald-600 transition-colors">
+                                            {link.name}
+                                        </Link>
+                                    </li>
+                                ))}
+                            </ul>
+                        </section>
+
+                        {/* Official Authority Guides */}
+                        <section>
+                            <h2 className="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                                <span className="h-2 w-2 bg-emerald-500 rounded-full"></span>
+                                Official Attestation &amp; Translation Guides
+                            </h2>
+                            <ul className="space-y-3">
+                                {guideLinks.map(link => (
                                     <li key={link.href}>
                                         <Link href={link.href} className="text-slate-600 hover:text-emerald-600 transition-colors">
                                             {link.name}

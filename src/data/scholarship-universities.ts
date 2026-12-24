@@ -162,14 +162,14 @@ Applications are submitted through the official KAU website (scholarships.kau.ed
         description: "Specializing in Shariah, Quranic Studies, and Arabic Language, this university is a historic center for religious education with full scholarships for international students.",
         tags: ["Theology", "Arabic Literature", "Religious Studies"],
         checklist: [
-            "Urgent Arabic Translation Pack (all documents)",
-            "Police Clearance Certificate (Certified Arabic Translation)",
-            "Character Certificate from Mosque or Islamic Institute",
-            "Personal Photos — white background, 4x6 size",
+            "Academic certificates & transcripts (translate only into the language requested by your IUM program)",
+            "Police Clearance Certificate (if requested by the portal/stage)",
+            "Character / Recommendation Letters (Tazkiyah) as specified",
+            "Personal Photos — white background, per portal dimensions",
             "Nikah Nama / Marriage Certificate (if applying with family)",
-            "Birth Certificate for all family members (Certified Arabic Translation)",
-            "Medical Fitness Certificate (Arabic Translation)",
-            "Valid Passport (all family members)"
+            "Birth Certificate (certified translation where non-Arabic/non-accepted language)",
+            "Medical Fitness Certificate (per current portal/visa instructions)",
+            "Valid Passport"
         ],
         portalUrl: "https://admission.iu.edu.sa/",
         bodyContent: `The Islamic University of Madinah (IUM) is one of the oldest and most prestigious Islamic educational institutions in the world. Located in the blessed city of Madinah al-Munawwarah, it is dedicated to the study of Islamic Shariah, Quran and Sunnah, Arabic Language and Literature, and Da'wah (Islamic outreach). The university offers fully funded scholarships to Muslim students from around the world, including a significant quota for Pakistani applicants.
@@ -188,21 +188,21 @@ Pakistani students applying from cities across Punjab, Sindh, KPK, and Balochist
 
 **IUM-Specific Translation Requirements**
 
-The Islamic University of Madinah requires that:
-1. All documents be accompanied by certified Arabic translations (not machine translations)
-2. Names in Arabic must match the official Arabic transliteration standards
-3. Nikah Nama translations must include the full Arabic rendering of all Urdu text including the imam's seal
-4. Character certificates from Islamic organizations must be on official letterhead and translated into Arabic
+Document language rules depend on your specific faculty and portal notice. Where IUM requests certified Arabic translations:
+1. Submit accurate human translations accompanied by a signed certification statement (do not rely on unverified machine output)
+2. Ensure Arabic name transliteration is consistent with your passport and civil records
+3. Include full translation of legible Urdu entries and seals on civil records such as a Nikah Nama when requested
+4. Verify recommendation/character letter language rules directly in the portal before translating
 
-Lisan.pk has developed a specialized IUM Translation Bundle that includes all the above requirements formatted to IUM's exact portal specifications.
+Lisan.pk offers optional document-specific Arabic translation review aligned with your stated IUM checklist. Final acceptance always rests with the university.
 
 **Programs Offered at IUM**
 
-The Islamic University of Madinah offers programs at undergraduate and postgraduate levels in: Faculty of Shariah, Faculty of Quran and Islamic Studies, Faculty of Arabic Language, Faculty of Da'wah and Islamic Jurisprudence, Faculty of Hadith and Islamic Studies, and Faculty of Education. All instruction is in Arabic, so a foundational level of Arabic language ability is strongly preferred for new students.`,
+The Islamic University of Madinah offers programs across Shariah, Quranic Studies, Hadith, Arabic Language, Da'wah, Education, and select science/engineering disciplines. Many religious and humanities faculties instruct in Arabic, while language requirements for specific programs must be confirmed directly on iu.edu.sa.`,
         faqs: [
             {
                 q: "How do Pakistani students apply for the Islamic University of Madinah scholarship?",
-                a: "Pakistani students can apply through the official IUM admissions portal at admission.iu.edu.sa. The application requires you to create an account, upload all required documents with certified Arabic translations, submit a character certificate from an Islamic institution, and provide personal photographs. The portal opens once per year — typically between October and January. Students must ensure all documents are correctly translated and formatted before uploading."
+                a: "Pakistani students apply through the official admissions channels published by IUM (admission.iu.edu.sa) and the Study in Saudi platform where applicable. Check official portal announcements for confirmed opening and closing dates rather than relying on assumed seasonal windows, and verify which documents require certified translation before uploading."
             },
             {
                 q: "Is knowledge of Arabic required for the Islamic University of Madinah?",

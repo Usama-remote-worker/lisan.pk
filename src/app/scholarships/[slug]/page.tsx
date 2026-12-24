@@ -135,7 +135,7 @@ export default async function UniversityPage({ params }: PageProps) {
                         <div>
                             <h2 className="text-3xl font-bold text-slate-900 mb-6 font-serif">Complete Document Checklist</h2>
                             <p className="text-slate-600 mb-8 leading-relaxed text-sm">
-                                To ensure your application for <strong>{university.name} scholarship 2026</strong> is successful, you must prepare the following documents. All documents issued in Urdu or languages other than Arabic must be accompanied by a certified Arabic translation.
+                                Document checklists and accepted languages for <strong>{university.name}</strong> vary by program, degree level, and application stage. Confirm on the official portal whether English originals are accepted or where certified Arabic translation is specifically requested.
                             </p>
                             <div className="space-y-3">
                                 {university.checklist.map((item, i) => (

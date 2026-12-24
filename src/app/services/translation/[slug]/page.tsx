@@ -13,7 +13,7 @@ const serviceData = {
         features: ["Signed Accuracy Certificate", "MOFA Preparation Guidance", "MA Arabic Review", "Digital & Courier Delivery"],
         checklist: ["Original English/Urdu Document", "Passport Copy for name spellings", "CNIC Copy"],
         faqs: [
-            { q: "Is this translation valid for Saudi work visas?", a: "Yes, our certified translations are recognized by the Saudi Embassy and Cultural Attaché for all visa categories." },
+            { q: "Is this translation valid for Saudi work visas?", a: "Certified Arabic translations include a signed accuracy declaration, stamp, and contact details. Always confirm destination-specific attestation, apostille, or notarization rules with your employer or visa authority." },
             { q: "How long does the attestation process take?", a: "Processing timelines vary by authority and document type (HEC, MOFA apostille, or consular legalization where required). LISAN.PK provides translation and document preparation assistance." }
         ]
     },
@@ -21,8 +21,8 @@ const serviceData = {
         title: "Certified English Translation Services in Pakistan | Lisan.pk",
         h1: "Official English Translation with Accuracy Certificate",
         description: "Certified Urdu to English translation for immigration, UKVI, USCIS, and global visas. High accuracy and certified embassy-standard translation.",
-        content: "Whether you need English translation for a birth certificate, marriage certificate, or academic transcripts for immigration or study abroad, our certified English translations meet the strict requirements of UKVI, USCIS, IRCC, and European embassies. We preserve the original formatting and ensure precise legal and medical terminology.",
-        features: ["UKVI & USCIS Accepted", "Certificate of Accuracy", "Fast Turnaround", "Native Linguists"],
+        content: "Whether you need English translation for a birth certificate, marriage certificate, or academic transcripts for immigration or study abroad, our certified English translations are prepared with signed accuracy declarations aligned to the published translation guidelines of receiving authorities such as UKVI, USCIS, and IRCC. Confirm any country-specific notarization or sworn-translator rules directly with the destination body.",
+        features: ["UKVI & USCIS Format Ready", "Certificate of Accuracy", "Fast Turnaround", "Qualified Linguists"],
         checklist: ["Original Document", "Passport copies for verification", "Recipient country guidelines"],
         faqs: [
             { q: "Is this translation valid for UK and Canada immigration?", a: "Yes, our certified translations are accompanied by an official 'Certificate of Accuracy' containing our registry details, which meets the published translation criteria of UKVI, USCIS, and IRCC." },
@@ -33,7 +33,7 @@ const serviceData = {
         title: "Certified Academic Degree & Transcript Translation | Lisan.pk",
         h1: "Professional Degree Translation for WES, HEC & Gulf Visas",
         description: "Official translation services for degrees, transcripts, and diplomas. Certified for WES evaluation, HEC compliance, and embassy attestation.",
-        content: "Your educational degrees and transcripts are the keys to your future. Lisan.pk provides high-precision academic translation services in Arabic, English, and Turkish. Fully accepted by HEC, MOFA, WES, and international cultural offices. We correctly translate course names, grading scales, and academic titles to prevent any verification issues abroad.",
+        content: "Your educational degrees and transcripts require accurate representation of course titles, grades, and institutional seals. Lisan.pk provides academic translation services in Arabic, English, and Turkish formatted to match the stated documentation checklists of universities, evaluation bodies (such as WES or IQAS), and attestation portals. Always confirm whether your destination requires HEC/IBCC authentication or apostille separately.",
         features: ["WES & IQAS Friendly", "HEC Attestation Ready", "Subject Matter Experts", "Dual Language Drafts"],
         checklist: ["Original HEC Attested Degree", "Complete Transcript/Marksheet", "Passport copy for spelling match"],
         faqs: [
@@ -49,16 +49,16 @@ const serviceData = {
         features: ["Certified Legal Translators", "Legal Terminology Experts", "Strict Confidentiality", "Notarization Guidance"],
         checklist: ["Original Legal Agreement/Document", "Identities of contracting parties", "Authorized signatory details"],
         faqs: [
-            { q: "Are your translations accepted in local courts?", a: "Yes, our certified translations are stamped and registered, making them fully admissible in Pakistani courts and official government registries." },
-            { q: "Can you translate complex legal deeds into Arabic?", a: "Yes, our legal department specializes in Arabic commercial law terminology for Saudi and UAE corporate submissions." }
+            { q: "Are your translations accepted in local courts?", a: "Our certified translations include a signed accuracy statement, stamp, and contact details. Court admissibility and any notarization or sworn-translator rules depend on the specific court or jurisdiction." },
+            { q: "Can you translate complex legal deeds into Arabic?", a: "Yes, our legal translation team handles Arabic commercial and civil legal terminology for GCC and international document submissions." }
         ]
     },
     "certified-translation": {
         title: "Certified Document Translation Services Pakistan | Lisan.pk",
         h1: "Official Certified Translation | Embassy-Standard Format",
         description: "Certified translation of personal and commercial documents. Accompanied by a Certificate of Accuracy, stamps, and official registry details.",
-        content: "A certified translation is a legal document consisting of the translated text, a signed Certificate of Accuracy, and our registered seal. Lisan.pk translations are recognized worldwide by embassies, government agencies, universities, and corporate institutions. We ensure strict adherence to international formatting standards.",
-        features: ["Certificate of Accuracy", "Embassy & MOFA Recognized", "Rapid Express Service", "Worldwide Courier Delivery"],
+        content: "A certified translation consists of the translated text accompanied by a signed Certificate of Accuracy stating completeness, accuracy, and translator contact details. Requirements for certification, notarization, sworn status, or apostille vary by destination country and receiving institution — always confirm the recipient's written instructions before ordering.",
+        features: ["Certificate of Accuracy", "Authority-Aligned Formatting", "Express Options Available", "Digital & Courier Delivery"],
         checklist: ["Clear photo or scan of documents", "Correct spellings of names", "Specific embassy requirements"],
         faqs: [
             { q: "What makes a translation 'certified'?", a: "A certified translation must include a formal signed declaration by Lisan.pk stating that the translation is a true and accurate rendering of the source document, along with our stamp and contact details." },
@@ -82,24 +82,24 @@ const serviceData = {
         title: "Police Character Certificate Translation | Lisan.pk",
         h1: "Certified Police Character Certificate Translation",
         description: "Official Arabic & English translation of Police Character Certificates. Required for Saudi, UAE, Qatar work visas, and global immigration.",
-        content: "A Police Character Certificate (PCC) or Police Clearance Certificate is a mandatory legal requirement for most work visas, residency permits, and immigration applications worldwide. It proves your clean criminal record. We provide highly accurate, certified translations of PCCs issued by local police departments or regional offices across Pakistan. Our translations accurately convey legal terminologies and clearance statuses, ensuring they are instantly recognized and accepted by all major embassies, consulates, and border agencies.",
+        content: "A Police Character Certificate (PCC) or Police Clearance Certificate is commonly requested for work visas, residency permits, and immigration applications. We provide certified translations of Pakistani PCCs into English or Arabic with signed accuracy declarations, preserving all official numbers, dates, and issuing-authority seals. Because apostille, MOFA attestation, and destination translation rules differ by country, confirm your receiving authority's checklist before ordering.",
         features: ["Visa-Ready Formatting", "Fast Turnaround", "Accurate Legal Terminology", "Accurate Police Terminology", "Matches Original Layout"],
         checklist: ["Original Police Character Certificate", "Passport copy for name matching", "CNIC copy", "Purpose of translation (Country/Visa type)"],
         faqs: [
-            { q: "Is this translation valid for Saudi work visas?", a: "Yes, our certified translations are recognized and accepted by the Saudi Embassy, MOFA, and Cultural Attaché for all visa categories." },
-            { q: "Do you translate handwritten or regional police certificates?", a: "Yes, we translate police certificates issued by any district, city, or regional police office across Pakistan, whether printed or handwritten." },
-            { q: "Does the translation need to be attested by MOFA?", a: "Usually, the original document must be attested by MOFA first, and the translation can then be attached. We can guide you based on your destination country's specific rules." }
+            { q: "Is this translation valid for Saudi work visas?", a: "Our certified translations include a signed accuracy statement and stamp. Confirm with your sponsor, visa center, or destination authority whether MOFA apostille or additional authentication is also required for your visa category." },
+            { q: "Do you translate handwritten or regional police certificates?", a: "Yes, we translate police certificates issued by district, city, or regional police offices across Pakistan, whether printed or handwritten." },
+            { q: "Does the translation need to be attested by MOFA?", a: "Authentication sequence depends on the destination country and whether the Hague Apostille Convention applies bilaterally. Confirm the exact order with the receiving authority and Pakistan MOFA before paying for extra steps." }
         ]
     },
     "divorce-certificate-translation": {
         title: "Certified Divorce Certificate Translation | Lisan.pk",
         h1: "Certified Divorce Certificate & Legal Deeds Translation",
-        description: "Legal translation of divorce certificates and effectiveness deeds for official record updates and immigration. Accepted by embassies globally.",
-        content: "When updating your marital status for immigration, legal records, or a new marriage abroad, a certified translation of your Divorce Certificate (Talaq Nama) or Certificate of Effectiveness is strictly required. We provide precise, legally sound translations of family court judgments, arbitration council certificates, and NADRA divorce registration certificates. Our legal translators ensure that all judicial terminologies, dates of effectiveness, and party details are translated with absolute accuracy for foreign legal systems.",
+        description: "Certified translation of divorce certificates, Khula decrees, and effectiveness certificates for official record updates and immigration.",
+        content: "When updating marital status for immigration, legal records, or remarriage abroad, a certified translation of your Divorce Certificate (Talaq Nama), Khula court decree, Union Council effectiveness certificate, or NADRA divorce registration certificate may be required. We translate judicial and civil terminology accurately with a signed accuracy statement. Final acceptance and whether additional registration or apostille steps are required depend on the receiving authority.",
         features: ["Legal Terminology Experts", "NADRA & Court Format Matching", "Signed Accuracy Declaration", "Absolute Confidentiality", "Certified Translators"],
         checklist: ["Original Divorce Certificate / Court Order", "Passport copies of the applicant", "CNIC copies for verification"],
         faqs: [
-            { q: "Is the translation of a local Union Council certificate accepted abroad?", a: "Yes, provided it is a legally issued document and our certified translation accompanies it, it is fully accepted by foreign courts and immigration bodies." },
+            { q: "Is the translation of a local Union Council certificate accepted abroad?", a: "Receiving authorities differ on whether they require a NADRA Divorce Registration Certificate, Union Council effectiveness certificate, or court decree. Confirm which record your authority requires before submitting." },
             { q: "Can you translate detailed family court judgments?", a: "Yes, our legal department specializes in translating lengthy court verdicts and arbitration council proceedings into English or Arabic." },
             { q: "Do you keep legal documents confidential?", a: "Absolutely. We maintain strict privacy and data protection protocols for all sensitive legal and family documents." }
         ]
@@ -125,9 +125,9 @@ const serviceData = {
         features: ["Certified Legal Translators", "Court Judgment Specialists", "Notarization Guidance", "Corporate Law Expertise", "Strict Confidentiality"],
         checklist: ["Original Legal Document / Court Order", "ID copies of involved parties", "Signatory verification details"],
         faqs: [
-            { q: "Are your translations admissible in international courts?", a: "Yes, our certified and sworn translations are accompanied by an official declaration, making them admissible in foreign courts and arbitration panels." },
-            { q: "Do you translate FIRs (First Information Reports)?", a: "Yes, we translate FIRs and police reports accurately for asylum cases, immigration appeals, or international legal disputes." },
-            { q: "Can you translate a Power of Attorney for use in Dubai or Saudi Arabia?", a: "Absolutely. We provide MOFA-compliant Arabic translations for Power of Attorney documents intended for use across the GCC." }
+            { q: "Are your translations admissible in international courts?", a: "Our certified translations include a signed accuracy declaration and translator contact details. Because Pakistan does not have a sworn-translator licensing regime, check whether a foreign court requires local sworn translation, notarization, or apostille." },
+            { q: "Do you translate FIRs (First Information Reports)?", a: "Yes, we translate FIRs and police reports accurately for legal review, immigration filings, or international inquiries." },
+            { q: "Can you translate a Power of Attorney for use in Dubai or Saudi Arabia?", a: "Yes. We provide certified Arabic translations of Power of Attorney documents. Confirm personal-attendance, notarization, MOFA, and consular legalization rules with the destination authority before executing a POA." }
         ]
     },
     "bank-statement-translation": {
@@ -186,11 +186,11 @@ const serviceData = {
         title: "Saudi Scholarship Document Translation | Lisan.pk",
         h1: "Certified Arabic Translation for Saudi University Scholarships",
         description: "Specialized Arabic translation for KSU, KAU, Madinah University, and fully funded Saudi scholarship applications.",
-        content: "Applying for the fully funded Saudi Arabian Government Scholarships requires your academic and personal documents to be impeccably translated into Arabic. Lisan.pk offers specialized translation packages for students applying to King Saud University (KSU), King Abdulaziz University (KAU), Islamic University of Madinah, and other top Saudi institutions. We translate degrees, transcripts, recommendation letters, medical reports, and police clearance certificates strictly according to the format required by Saudi university admission portals.",
-        features: ["Saudi University Portal Compliant", "Complete Application Packages", "Medical & Police Clearence", "Academic Excellence", "Student Discounts Available"],
-        checklist: ["Original Degrees & Transcripts", "Letters of Recommendation", "Police Character Certificate", "Medical Fitness Report", "Passport & CNIC"],
+        content: "Applying for Saudi university scholarships requires careful document preparation aligned with your chosen university and program checklist. Lisan.pk offers optional certified Arabic and English translation support for King Saud University (KSU), King Abdulaziz University (KAU), Islamic University of Madinah, and other Saudi institutions when your portal specifically requests translation. Do not translate English documents into Arabic unless your chosen program requires it.",
+        features: ["Program-Specific Formatting", "Document-Set Quotes", "Degrees, Transcripts & Civil Docs", "MA Arabic Review", "Optional Student Support"],
+        checklist: ["Original Degrees & Transcripts", "Letters of Recommendation (if required)", "Police Character Certificate (if required)", "Medical Report (per visa/portal stage)", "Passport & CNIC"],
         faqs: [
-            { q: "Do Saudi universities require Arabic translations for English documents?", a: "Yes, while some universities accept English, many prestigious Saudi universities strongly prefer or strictly mandate certified Arabic translations for the final admission process." },
+            { q: "Do Saudi universities require Arabic translations for English documents?", a: "Not universally. Accepted document languages depend on the specific university, degree program, and application stage. Verify your program's exact instructions on Study in Saudi or the university portal before paying for translations." },
             { q: "Can you translate recommendation letters (Tazkiyah)?", a: "Yes, we perfectly translate academic reference letters and Islamic character recommendations (Tazkiyah) maintaining the respectful and formal tone required." },
             { q: "Do you offer a complete package for all scholarship documents?", a: "Yes, we offer discounted bundled translation packages for students translating their entire scholarship dossier." }
         ]
@@ -288,7 +288,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
                                 <h2 className="text-2xl font-bold text-slate-900 mb-6 font-serif">Why Certified Translation Matters</h2>
                                 <p className="text-slate-600 mb-8 leading-relaxed text-sm">
-                                    When submitting documents to the <strong>Saudi Embassy</strong>, <strong>MOFA</strong>, or international universities, a simple translation is not enough. You need a <strong>Certified Translation</strong> that includes an official statement of accuracy, the translator's credentials, and the agency's registered stamp. This legal weight ensures your application isn't rejected for "unofficial documentation."
+                                    When submitting documents to foreign authorities, universities, or government portals, check whether a <strong>Certified Translation</strong> with a signed accuracy statement, notarization, or MOFA apostille is requested. Requirements vary by destination and authority, and final acceptance always rests with the receiving institution.
                                 </p>
 
                                 <h2 className="text-2xl font-bold text-slate-900 mb-8 font-serif">Frequently Asked Questions</h2>

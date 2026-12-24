@@ -7,7 +7,7 @@ import { services } from "@/data/location-services"
 
 export const metadata: Metadata = {
     title: "Professional Translation Services in Pakistan",
-    description: "Certified document translation services in Pakistan. Specialist in Arabic, Urdu & English. Accepted by MOFA, HEC & all foreign embassies. Fast turnaround.",
+    description: "Certified document translation services in Pakistan for Arabic, Urdu, English, and Turkish records, formatted to destination authority guidelines.",
     alternates: {
         canonical: "https://www.lisan.pk/services",
     },
