@@ -58,7 +58,7 @@ const appCompFiles = [
 
 const trustBanned = [
   { name: 'GUARANTEE_200', re: /200%/ },
-  { name: 'FAKE_CLIENTS', re: /\b(100,000\+|100k\+|50,000\+|50k\+)\b/i },
+  { name: 'FAKE_CLIENTS', re: /\b(?:100,000\+|100k\+|50,000\+|50k\+)/i },
   { name: 'FAKE_RATING', re: /4\.9\s*\/\s*5/ },
   { name: 'PAK_NO1', re: /Pakistan['’]s\s*#1/i },
   { name: 'CONTRADICTED_YEAR', re: /\b(since\s+1980|since\s+1986|"foundingDate":\s*"1984")\b/i },

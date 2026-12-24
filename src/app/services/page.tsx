@@ -208,7 +208,7 @@ export default function ServicesPage() {
                 <div className="container mx-auto px-4 font-sans">
                     <h2 className="text-4xl font-bold text-slate-900 mb-8 font-serif">Ready to Get Started?</h2>
                     <p className="text-xl text-slate-600 mb-12 max-w-2xl mx-auto leading-relaxed font-medium font-sans">
-                        Join 100,000+ satisfied clients. Get your documents translated by the most trusted <strong>translation services in Pakistan</strong>.
+                        Request a document-specific quote for certified <strong>translation services in Pakistan</strong>, reviewed for accuracy before delivery.
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-6">
                         <Link href="/contact" target="_blank">
