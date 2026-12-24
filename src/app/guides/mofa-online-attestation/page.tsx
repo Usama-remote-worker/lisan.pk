@@ -695,6 +695,12 @@ export default function MofaOnlineAttestationGuidePage() {
                 View document attestation support
               </Link>
               <Link
+                href="/services/attestation/uae"
+                className="px-6 py-3 bg-white/10 hover:bg-white/15 text-white border border-white/20 rounded-xl transition-all"
+              >
+                UAE Embassy attestation guide
+              </Link>
+              <Link
                 href="/services/translation/nikah-nama-marriage-certificate"
                 className="px-6 py-3 bg-white/10 hover:bg-white/15 text-white border border-white/20 rounded-xl transition-all"
               >

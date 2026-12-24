@@ -615,7 +615,7 @@ export default function PakistanApostilleCountryListPage() {
             </div>
             <div className="p-4 rounded-xl bg-slate-100 border border-slate-200 text-xs sm:text-sm text-slate-800 space-y-1">
               <strong className="text-slate-900">Practical example 3 — Pakistani birth certificate for the UAE:</strong>
-              <p>Follow the UAE attestation service&apos;s requirements for Pakistan-issued certificates, not an HCCH apostille checklist.</p>
+              <p>Follow the UAE attestation service&apos;s requirements for Pakistan-issued certificates, not an HCCH apostille checklist. See our <Link href="/services/attestation/uae" className="text-emerald-700 underline font-semibold">UAE Embassy Attestation from Pakistan guide</Link>.</p>
             </div>
             <div className="p-4 rounded-xl bg-slate-100 border border-slate-200 text-xs sm:text-sm text-slate-800 space-y-1">
               <strong className="text-slate-900">Practical example 4 — Pakistani Nikah Nama for the Netherlands:</strong>

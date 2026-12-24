@@ -32,6 +32,7 @@ export default async function SitemapPage() {
     const serviceLinks = [
         { name: 'Translation Services', href: '/services/translation' },
         { name: 'MOFA Attestation', href: '/services/attestation' },
+        { name: 'UAE Embassy Attestation from Pakistan', href: '/services/attestation/uae' },
         { name: 'Document Legalization', href: '/services/document' },
         { name: 'Nikah Nama Translation', href: '/services/translation/nikah-nama-marriage-certificate' },
         { name: 'Birth Certificate / FRC / CRC Translation', href: '/services/translation/birth-certificate-translation' },

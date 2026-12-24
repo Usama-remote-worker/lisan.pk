@@ -43,6 +43,7 @@ const STATIC_PAGE_DATES: Record<string, string> = {
     '/locations':                                                 '2026-05-24',
     '/services':                                                  '2026-06-15',
     '/services/attestation':                                      '2026-11-03',
+    '/services/attestation/uae':                                  '2026-12-24',
     '/guides':                                                    '2026-11-03',
     '/guides/mofa-online-attestation':                            '2026-11-03',
     '/guides/apostille-pakistan':                                 '2026-11-05',

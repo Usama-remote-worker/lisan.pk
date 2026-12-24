@@ -3,8 +3,8 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-    title: "Degree & Transcript Translation | HEC Approved Workflow",
-    description: "Professional translation services for academic degrees and transcripts in Pakistan. Fully formatted to meet strict HEC attestation and foreign university requirements.",
+    title: "Degree & Transcript Translation Services | Lisan.pk",
+    description: "Certified translation services for academic degrees and transcripts in Pakistan, formatted to match destination university and verification checklists.",
     alternates: {
         canonical: "https://www.lisan.pk/certified-document-translation/degree-transcript",
     },
@@ -51,8 +51,8 @@ export default function DegreeTranslationPage() {
 
                         <div className="grid sm:grid-cols-2 gap-8 mb-12">
                             <div className="bg-slate-50 p-6 rounded-3xl border border-slate-100">
-                                <h3 className="text-xl font-bold text-slate-900 mb-3">Accepted Worldwide</h3>
-                                <p className="text-sm text-slate-600">Our stamps are accepted by WES, HEC, MOFA, and international admissions boards.</p>
+                                <h3 className="text-xl font-bold text-slate-900 mb-3">Authority-Aligned Formatting</h3>
+                                <p className="text-sm text-slate-600">Prepared with signed accuracy declarations aligned to university, credential-evaluation, and attestation checklists. Final acceptance rests with the receiving body.</p>
                             </div>
                             <div className="bg-slate-50 p-6 rounded-3xl border border-slate-100">
                                 <h3 className="text-xl font-bold text-slate-900 mb-3">Complete Package</h3>

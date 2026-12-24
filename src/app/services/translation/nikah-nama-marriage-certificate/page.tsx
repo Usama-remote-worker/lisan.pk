@@ -895,8 +895,9 @@ export default function NikahNamaTranslationPage() {
               </div>
 
               {/* Sample Document Note */}
-              <div className="mt-6 pt-5 border-t border-slate-100 bg-slate-50 p-4 rounded-xl text-[11px] text-slate-500 leading-relaxed">
-                <strong>Need an official sample preview?</strong> Contact our consultant on WhatsApp to view an approved, anonymized certified translation template before ordering.
+              <div className="mt-6 pt-5 border-t border-slate-100 bg-slate-50 p-4 rounded-xl text-[11px] text-slate-500 leading-relaxed space-y-2">
+                <p><strong>Need an official sample preview?</strong> Contact our consultant on WhatsApp to view an approved, anonymized certified translation template before ordering.</p>
+                <p>Preparing a marriage record for the UAE? Read our <Link href="/services/attestation/uae" className="text-emerald-700 underline font-semibold">UAE Embassy Attestation from Pakistan guide</Link>.</p>
               </div>
             </div>
           </aside>

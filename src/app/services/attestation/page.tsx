@@ -529,6 +529,8 @@ export default function AttestationServicePage() {
             <div className="flex flex-wrap justify-center gap-4 text-xs text-slate-400 font-medium pt-4 border-t border-slate-800">
               <Link href="/contact" className="hover:text-emerald-400 underline">Contact LISAN.PK</Link>
               <span>·</span>
+              <Link href="/services/attestation/uae" className="hover:text-emerald-400 underline">UAE Embassy Attestation from Pakistan</Link>
+              <span>·</span>
               <Link href="/guides/mofa-online-attestation" className="hover:text-emerald-400 underline">MOFA Attestation 2026 Guide</Link>
               <span>·</span>
               <Link href="/services/translation/nikah-nama-marriage-certificate" className="hover:text-emerald-400 underline">Marriage Document Translation</Link>

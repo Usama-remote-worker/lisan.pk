@@ -302,6 +302,23 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                                 </div>
                             </div>
 
+                            {slug === "academic-degree-transcript" && (
+                                <div className="bg-emerald-50 border border-emerald-200 p-6 rounded-2xl mb-8 font-sans space-y-2">
+                                    <h3 className="text-lg font-bold text-emerald-950 font-serif">Attesting a Pakistani Degree for the UAE or HEC?</h3>
+                                    <p className="text-slate-700 text-sm leading-relaxed">
+                                        Check official verification and destination legalization steps before ordering translation so you follow the sequence requested by your receiving authority:
+                                    </p>
+                                    <div className="flex flex-wrap gap-4 pt-1 text-xs font-bold">
+                                        <Link href="/services/attestation/uae" className="text-emerald-800 hover:text-emerald-950 underline">
+                                            UAE Embassy Attestation from Pakistan →
+                                        </Link>
+                                        <Link href="/guides/hec-online-degree-attestation" className="text-emerald-800 hover:text-emerald-950 underline">
+                                            HEC Online Degree Attestation Guide →
+                                        </Link>
+                                    </div>
+                                </div>
+                            )}
+
                             {slug === "urdu-to-english-translation" && (
                                 <div className="bg-gradient-to-r from-emerald-600 to-emerald-800 text-white p-8 rounded-3xl shadow-xl shadow-emerald-700/10 mb-8 font-sans">
                                     <span className="text-[10px] font-bold tracking-[0.2em] uppercase bg-white/20 px-3 py-1 rounded-full text-white mb-4 inline-block border border-white/20 select-none">
