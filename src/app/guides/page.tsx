@@ -1,6 +1,7 @@
 import { Metadata } from "next"
 import Link from "next/link"
 import { FileText, ArrowRight, ShieldCheck, CheckCircle2 } from "lucide-react"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 export const metadata: Metadata = {
   title: "Official Document & Translation Guides | LISAN.PK",
@@ -13,52 +14,87 @@ export const metadata: Metadata = {
 export default function GuidesIndexPage() {
   const guides = [
     {
+      title: "WES, ICAS, IQAS and ICES From Pakistan: Degree, Transcript, HEC and Translation Checklist",
+      description: "Compare WES, ICAS, IQAS, ICES and the 22 October 2026 CES closure for Pakistani degrees, HEC e-Attestation, translations, and official sealed-submission procedures.",
+      href: "/guides/wes-icas-iqas-pakistan-documents",
+      updated: "24 December 2026",
+      tag: "Credential Evaluation (ECA)",
+    },
+    {
+      title: "Germany Opportunity Card Documents From Pakistan: Translation, HEC and Apostille Rules",
+      description: "Pakistan documents for Germany's Chancenkarte: HEC records, translations, academic recognition, visa checklist, and why Pakistani apostilles do not replace German verification.",
+      href: "/guides/germany-opportunity-card-documents-pakistan",
+      updated: "24 December 2026",
+      tag: "Germany Visa Documents",
+    },
+    {
+      title: "Saudi Family Visit Visa Documents From Pakistan: Marriage, FRC, Birth and Translation Checklist",
+      description: "Compare Saudi family visit versus dependent residence requirements for Pakistani Nikah Nama, NADRA MRC, FRC, birth certificates, Arabic translation, and Pakistan MOFA apostille.",
+      href: "/guides/saudi-family-visa-documents-pakistan",
+      updated: "24 December 2026",
+      tag: "Saudi Family Visas",
+    },
+    {
+      title: "UAE Embassy Attestation from Pakistan: Process, Documents and Translation (2026)",
+      description: "Understand Pakistan MOFA General Attestation, the combined digital UAE Embassy + UAE MoFA one-application workflow, degree prerequisites, and UAE legal translation rules.",
+      href: "/services/attestation/uae",
+      updated: "24 December 2026",
+      tag: "UAE Attestation",
+    },
+    {
+      title: "Pakistan Apostille Country List (2026): HCCH Parties, Objections & Embassy Routes",
+      description: "Table-first country guide distinguishing Apostille Convention destinations from objecting European states and non-party Gulf legalization routes.",
+      href: "/guides/pakistan-apostille-country-list",
+      updated: "5 November 2026",
+      tag: "Country Status Table",
+    },
+    {
       title: "Edit Study in Saudi Application After Submission: Passport, Qualifications & Returned Status",
       description: "Field-by-field guidance on editing Study in Saudi applications: what can and cannot be changed after submission, step-by-step procedures when your application is Returned (\u0645\u0639\u0627\u062f), and support ticket templates.",
       href: "/guides/study-in-saudi-edit-application-after-submission",
       updated: "5 November 2026",
-      tag: "Portal Guide (A:S03)",
+      tag: "Portal Guide",
     },
     {
       title: "Certified Translation in Pakistan: Meaning, Sworn Translators and Notarization Explained",
       description: "Learn what certified translation means in Pakistan, translator statements, German Federal Foreign Office position on sworn translators, USCIS 8 CFR 103.2(b)(3), UKVI rules, and verification checklist.",
       href: "/guides/certified-translation-pakistan-explained",
       updated: "5 November 2026",
-      tag: "Educational Authority Guide (B:T20)",
+      tag: "Translation Standards",
     },
     {
       title: "Certificate of Translation Accuracy in Pakistan (2026): Sample & Requirements",
       description: "Understand USCIS 8 CFR 103.2(b)(3) and UKVI translator accuracy declarations, review required statement fields, examine signing and certification rules, and access an editable unsigned sample.",
       href: "/guides/certificate-of-accuracy-translation-sample",
       updated: "5 November 2026",
-      tag: "Translation Standards (A:T47)",
+      tag: "Accuracy Certificate",
     },
     {
       title: "HEC Degree Attestation Online (2026): Apply, Fee, Documents & e-Certificate",
       description: "How to use HEC's new paperless Degree Attestation System (DAS), check the PKR 3,000 per-document fee, complete institutional verification, download your e-Attestation Certificate, and prepare academic translations for Saudi Arabia and the UAE.",
       href: "/guides/hec-online-degree-attestation",
       updated: "5 November 2026",
-      tag: "Degree Attestation (B:T05)",
+      tag: "Degree Attestation",
     },
     {
       title: "Certified Translation vs Notarization vs Attestation vs Apostille in Pakistan (2026)",
       description: "Understand the critical differences between a private certified translation, a notary stamp, departmental attestation (HEC/IBCC), MOFA General Attestation, and a Hague Apostille in Pakistan. Clarifies legal weight, typical sequence, and country-specific rules.",
       href: "/guides/certified-translation-vs-apostille-pakistan",
       updated: "5 November 2026",
-      tag: "Decision Guide (A:T46)",
+      tag: "Decision Guide",
     },
     {
       title: "Apostille in Pakistan (2026): MOFA Registration, Fees, Documents & Verification",
       description: "Complete guide to obtaining a Pakistani apostille under the Hague Convention: mandatory MOFA online registration, fees by category, prerequisite verifications, authorised couriers, and translation sequence.",
       href: "/guides/apostille-pakistan",
       updated: "5 November 2026",
-      tag: "Hague Apostille (B:T02)",
+      tag: "Hague Apostille",
     },
     {
       title: "MOFA Online Attestation in Pakistan (2026): Step-by-Step Guide",
       description: "How to use the official MOFA applicant portal, apply for General Attestation or Apostille, understand the October 2026 digital e-Certificate system, courier drop-offs, and pre-attestation requirements.",
       href: "/guides/mofa-online-attestation",
-      updated: "3 November 2026",
+      updated: "24 December 2026",
       tag: "Attestation & Apostille",
     },
   ]
@@ -125,6 +161,9 @@ export default function GuidesIndexPage() {
             </article>
           ))}
         </section>
+
+        {/* Day 18 Secondary: IRCC Rules Summary */}
+        <ApprovedSectionBlock slug="day18-ircc-rules" />
 
         {/* Support Section */}
         <section className="bg-emerald-900 text-white p-8 rounded-3xl space-y-4 shadow-sm">

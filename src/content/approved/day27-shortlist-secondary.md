@@ -1,0 +1,3 @@
+## How to shortlist Saudi universities as a Pakistani applicant
+
+Do not rank universities only by a general international league table. Make two lists: **eligibility** (program accepts your degree, nationality/residence category, language and academic background) and **fit** (funding, supervisor/course, city, housing, academic timeline and career direction). Record the program's official URL and date for every claim. If a preferred university does not offer a funded program in your field, it should not be described as your “best scholarship option” merely because it is famous. A transparent shortlist is more valuable than a generic top-ten list. [Explore the Program Finder](/saudi-scholarships/program-finder).

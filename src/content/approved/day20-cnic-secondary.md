@@ -1,0 +1,3 @@
+## CNIC and NICOP translation: verify what the receiving authority actually wants
+
+A Pakistani CNIC or NICOP may already contain English data. Some foreign institutions accept readable bilingual identity cards; others require translation of Urdu text, reverse-side fields or official certification. Do not confuse **translation of information** with making a certified true copy of the original identity card. For privacy, share only the minimum data necessary for quoting; use a secure channel for the actual document. The source and target names, number formats and issue/expiry dates must be copied faithfully. No authority's acceptance can be promised without its instructions.

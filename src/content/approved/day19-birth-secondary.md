@@ -1,0 +1,3 @@
+## Birth certificate, CRC/B-Form and FRC are different records
+
+A birth certificate documents a registered birth event; a NADRA Child Registration Certificate (CRC, commonly B-Form) records a child in NADRA's identity system; a Family Registration Certificate (FRC) reflects registered family composition. An embassy may ask for one, two or all of these. Translate only the documents required by the applicable checklist, and keep the original names, parentage, dates and registration numbers consistent. For Italian family reunification, check the 2026 consular documentation rules; for Saudi dependents, identify the correct visit or residence category. [Request a document checklist review](/contact).

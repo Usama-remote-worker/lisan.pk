@@ -2,6 +2,7 @@ import Link from "next/link"
 import { PageHero } from "@/components/ui/PageHeader"
 import { Metadata } from "next"
 import { JsonLd } from "@/components/seo/JsonLd"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 export const metadata: Metadata = {
     title: "Document Translation Services | Arabic to English & Urdu | Lisan.pk",
@@ -109,6 +110,7 @@ export default function TranslationPage() {
                                     <Link href="/translation-english-to-arabic" className="block text-emerald-700 hover:text-emerald-800 underline">English → Arabic Document Translation</Link>
                                     <Link href="/services/translation/urdu-to-arabic" className="block text-emerald-700 hover:text-emerald-800 underline">Urdu → Arabic Document Translation</Link>
                                     <Link href="/services/translation/urdu-to-turkish" className="block text-emerald-700 hover:text-emerald-800 underline">Urdu → Turkish Document Translation</Link>
+                                    <Link href="/services/ircc-translation-canada" className="block text-emerald-700 hover:text-emerald-800 underline">IRCC Canada Immigration Translation</Link>
                                     <Link href="/services/attestation/uae" className="block text-emerald-700 hover:text-emerald-800 underline">UAE Embassy Attestation &amp; Translation Support</Link>
                                 </div>
                                 <ul className="space-y-3 font-sans">
@@ -146,6 +148,13 @@ export default function TranslationPage() {
                             </p>
                         </div>
                     </div>
+                </div>
+            </section>
+
+            {/* Day 28 Secondary: English-to-Urdu Translation Hub Copy */}
+            <section className="py-12 bg-white border-t border-slate-200 font-sans">
+                <div className="container mx-auto px-4 max-w-4xl">
+                    <ApprovedSectionBlock slug="day28-english-urdu-secondary" />
                 </div>
             </section>
 

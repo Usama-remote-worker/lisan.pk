@@ -48,10 +48,16 @@ export default async function SitemapPage() {
         { name: 'English & Turkish Translation Hub', href: '/services/translation/turkish-translation' },
         { name: 'Urdu to Turkish Translation', href: '/services/translation/urdu-to-turkish' },
         { name: 'UKVI Certified Translation', href: '/services/ukvi-certified-translation' },
+        { name: 'IRCC Canada Immigration Translation', href: '/services/ircc-translation-canada' },
+        { name: 'Divorce, Khula & Talaq Translation', href: '/services/translation/divorce-certificate-translation' },
+        { name: 'Legal Document Translation (FIR, Court, POA)', href: '/services/translation/legal-document-translation' },
     ]
 
     const guideLinks = [
         { name: 'MOFA Online Attestation Guide (with Offices & Couriers)', href: '/guides/mofa-online-attestation' },
+        { name: 'Saudi Family Visit Visa Documents From Pakistan', href: '/guides/saudi-family-visa-documents-pakistan' },
+        { name: 'Germany Opportunity Card Documents From Pakistan', href: '/guides/germany-opportunity-card-documents-pakistan' },
+        { name: 'WES, ICAS & IQAS Pakistan Credential Evaluation Guide', href: '/guides/wes-icas-iqas-pakistan-documents' },
         { name: 'Apostille in Pakistan Complete Guide', href: '/guides/apostille-pakistan' },
         { name: 'Pakistan Apostille Country List (HCCH Status)', href: '/guides/pakistan-apostille-country-list' },
         { name: 'Certified Translation vs Apostille in Pakistan', href: '/guides/certified-translation-vs-apostille-pakistan' },

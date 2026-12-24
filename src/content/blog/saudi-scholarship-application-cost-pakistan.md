@@ -1,125 +1,101 @@
 ---
-title: "Saudi Scholarship Application Cost in Pakistan 2026: Translation, Documents & Full Support"
-h1: "Saudi Scholarship Application Cost in Pakistan 2026: Translation, Documents & Full Support"
+title: "Study in Saudi Application Fee: Official Portal vs Paid Help"
+h1: "Is Study in Saudi Free? Application Fees, Paid Programs and Private Consultancy Explained"
 date: "2026-09-05"
-summary: "See Saudi scholarship application costs in Pakistan for 2026, including PKR 12,000 Bachelor’s and PKR 15,000 Master’s/PhD document packages, translation rates and application support."
+lastModified: "2026-12-24"
+summary: "Is Study in Saudi free? Understand official scholarship funding, paid university programs, optional private support and common fake-agent warning signs."
 category: "Scholarship Guides"
 author: "Usama Aimen — KSA Education Consultant"
-readingTime: "16 min"
+readingTime: "8 min"
 published: true
-tags: ["Saudi Scholarship Application Cost", "Consultant Fee Pakistan", "Document Package Price", "Translation Rates", "Study in Saudi"]
 faqs:
-  - q: "How much does Saudi scholarship application assistance cost in Pakistan?"
-    a: "LISAN.PK charges PKR 12,000 for the Bachelor’s Documents & Translation Package and PKR 15,000 for the Master’s or PhD Package. Complete Application Support is quoted after profile assessment."
-  - q: "What is the Bachelor’s Saudi scholarship package price?"
-    a: "LISAN.PK's Bachelor’s Documents & Translation Package costs PKR 12,000."
-  - q: "What is the Master’s Saudi scholarship package price?"
-    a: "The Master’s Documents & Translation Package costs PKR 15,000."
-  - q: "What is the PhD Saudi scholarship package price?"
-    a: "The PhD Documents & Translation Package costs PKR 15,000."
-  - q: "How much does individual document translation cost?"
-    a: "Normal documents/degrees cost PKR 1,200 per document, while detailed Bachelor's transcripts cost PKR 2,500."
-  - q: "Does LISAN.PK charge the official Study in Saudi application fee?"
-    a: "No. LISAN.PK's prices are private service charges for professional translation and document support, separate from any official government or university fee."
+  - q: "Is a paid private application service the same as a Saudi scholarship fee?"
+    a: "No. Private review, translation or advisory work is independent of the Saudi government."
+  - q: "Can I apply myself without a consultancy?"
+    a: "Yes, applicants can use the official application route, subject to its eligibility and account rules."
+  - q: "Does a fully funded award include every expense?"
+    a: "Not necessarily. Read the exact award letter. Benefits may vary by level, institution and award type."
+  - q: "Is IELTS waived for all Saudi scholarships?"
+    a: "No universal waiver exists. Requirements depend on the selected program and language of instruction."
+  - q: "Is there a single Saudi scholarship age limit?"
+    a: "No. Specific scholarships and universities publish different conditions. For example, IUM's published 1448 AH undergraduate requirements include an age range, which must not be applied to all universities or postgraduate applicants."
+  - q: "How do I know if an MBBS course is funded?"
+    a: "Open the official program record and read its funding label. Several medicine entries are explicitly tagged Paid Study."
 ---
 
-How much does it cost to apply for a Saudi scholarship from Pakistan in 2026?
+**Opening an application through Saudi Arabia's official Study in Saudi system is different from paying a private consultant to help prepare documents.** Saudi public-university scholarships can be fully or partially funded; the official platform also lists **paid-study** programs. Before paying anyone, identify what the institution charges, what the scholarship actually covers, and whether a separate private service has been clearly explained.
 
-There is no single answer because students often combine several completely different expenses under the term **“Saudi scholarship application cost.”**
+The [official Study in Saudi portal](https://studyinsaudi.sa/en/home) is the authority for its account/application process. LISAN.PK is an independent service business and has no authority to offer admission or represent the Saudi Ministry of Education.
 
-Depending on your situation, you may encounter costs related to:
-* Document translation
-* Document preparation
-* Attestation or authentication
-* English-language tests
-* Medical or supporting documents
-* Courier services
-* Optional scholarship consultancy
-* Complete application assistance
+## Four different costs that applicants confuse
 
-The most important distinction is this:
+| Cost category | What it means | Who controls it? |
+|---|---|---|
+| Government application portal | Account creation, searching for programs and submitting eligible applications under the official portal process | Saudi education authority / participating institution |
+| University or program fee | Some programs are marked **Paid Study**; other scholarships are fully or partially funded | The particular institution/program |
+| Third-party document expense | Passport, university-issued records, certified translation, authentication/apostille, courier or required tests, when applicable | Issuer, service provider and public authority |
+| Optional private consultancy | Paid help reviewing documents, organizing uploads or explaining procedures | Independent provider under a transparent service agreement |
 
-> **LISAN.PK's translation or consultancy fee is not an official Saudi scholarship application fee.**
+**Do not confuse a scholarship with a paid-study place.** The portal displays full, partial and paid opportunities. Its MBBS program listings include paid international programs—so an advertisement promising that **all Saudi MBBS places are fully funded** is unreliable.
 
-Official government full scholarships cover tuition and university fees, while private translation and application assistance charges are optional private services. Learn more about our service packages on our [Saudi Arabia Scholarship Consultancy & Document Service Hub](/consultancy/saudi-scholarship).
+## Does the Ministry charge an application fee?
 
-> ## 2026/27 Application Window
->
-> LISAN.PK is tracking the announced application submission period as: **16 September 2026 – 6 October 2026**. Refer to our verified [Saudi Arabia Scholarship Dates & Deadlines 2026 Guide](/blog/fully-funded-scholarship-deadlines-saudi-universities-2026) for timeline tracking.
+The Study in Saudi public system provides its official online application process. Do not pay a person who claims they must sell you a special access code or purchase a “government scholarship slot.” If a specific institution, degree or program displays an application fee, always verify it inside the official program record and payment flow. Never rely on an agent's unsupported receipt or WhatsApp screenshot as evidence of a government fee.
 
----
+## What does a fully funded scholarship mean?
 
-## Quick Price Guide for 2026
+The Saudi Ministry of Education describes full and partial scholarships, while the portal separately shows paid study. **“Fully funded” is not a universal list of benefits across every university.** Tuition coverage, housing, stipend, travel allowance, medical insurance and family benefits must be checked against the specific award letter and institution's current scholarship terms. An online application is not itself an award.
 
-Here are LISAN.PK's current document and translation prices:
+## Are LISAN.PK's services compulsory?
 
-| Service                                        | Price |
-| ---------------------------------------------- | -----: |
-| **Bachelor’s Documents & Translation Package** | **PKR 12,000** |
-| **Master’s Documents & Translation Package**   | **PKR 15,000** |
-| **PhD Documents & Translation Package**        | **PKR 15,000** |
-| Normal document / degree translation           | **PKR 1,200 per document** |
-| Bachelor’s transcript translation              | **PKR 2,500** |
-| Complete Application Support                   | **Quote after profile assessment** |
+**No.** Applicants can use the official portal themselves. A private company cannot guarantee selection or bypass admissions. Optional assistance, when available, should be described separately from public fees, including what it does and does not include.
 
-### What do the fixed packages cover?
-The Bachelor’s, Master’s and PhD **Documents & Translation Packages cover translation of the standard documents required to be uploaded for the applicant's selected Saudi scholarship application**, based on the portal/university requirements reviewed for that application.
+For students who choose private help, possible documented services include application-document review, document translation and an explanation of academic-record preparation. The specific package, price, number of review rounds, completion conditions and any refund terms should be provided in writing **before** purchase. See [our current pricing](/pricing) and [Saudi consultancy overview](/consultancy/saudi-scholarship).
 
-Attestation fees, government charges, courier charges, and language-test fees are separate unless specifically agreed.
+## Five red flags for fake scholarship agents
 
----
+1. **“Guaranteed 100% admission.”** University and ministry selection cannot be guaranteed by an intermediary.
+2. **“Pay for the official application login.”** Register through the official Study in Saudi platform, not an unknown site.
+3. **“We have secret intake dates.”** Demand a dated university or official portal announcement.
+4. **“All documents must be translated into Arabic.”** Language requirements vary by program and receiving authority.
+5. **“You must hand over your password and OTP.”** Keep credentials under your control and use official help channels.
 
-## Fixed Translation Packages: Bachelor’s, Master’s & PhD
+A sixth warning: anyone claiming to be an authorized **Islamic University of Madinah agent** should be checked against the University's own notice saying it has no offices or agents receiving applications around the world.
 
-### Bachelor’s Package — PKR 12,000
-Covers translation of standard undergraduate application files (Matric, FSc/FA/ICS, CNIC/B-Form). For document checklists, see our [Bachelor Scholarship Applications Guide](/blog/bachelor-scholarship-applications-2026-documents-you-need-before-21-may).
+## The legitimate applicant workflow
 
-### Master’s Package — PKR 15,000
-Covers translation of postgraduate application files (Bachelor's degree, transcripts, certificates). For graduate file preparation, see our [Masters Scholarship Documents Guide](/blog/masters-scholarship-documents-guide-2026-everything-you-need-before-deadline).
+1. Verify institution and program on the [Study in Saudi program platform](https://studyinsaudi.sa/en/home).
+2. Read the university's specific conditions and available scholarship category.
+3. Prepare a passport, educational records, test evidence and recommendations **only where required**.
+4. Check document language and authentication requirements; consult [our Saudi document checklist](/blog/required-documents-saudi-scholarship-2026).
+5. Submit through the official portal or institution's prescribed route.
+6. Preserve the application reference and monitor the [status guide](/blog/study-in-saudi-application-status-under-process).
+7. After actual admission/acceptance, follow the official student-visa pathway; do not buy a visa before receiving the relevant instructions.
 
-### PhD Package — PKR 15,000
-Covers translation of doctoral application document sets (Bachelor's and Master's qualifications, transcripts, supporting records).
+## Frequently asked questions
 
----
+### Is a paid private application service the same as a Saudi scholarship fee?
+No. Private review, translation or advisory work is independent of the Saudi government.
 
-## Individual Translation Rates
+### Can I apply myself without a consultancy?
+Yes, applicants can use the official application route, subject to its eligibility and account rules.
 
-If you only need one or two documents translated:
-* **Normal Document / Degree:** PKR 1,200 per document
-* **Bachelor’s Transcript:** PKR 2,500 (higher information density across multiple semesters)
+### Does a fully funded award include every expense?
+Not necessarily. Read the exact award letter. Benefits may vary by level, institution and award type.
 
-Order certified translation services via our [Certified Arabic Translation Page](/services/translation/arabic-translation) or read our [Saudi Scholarship Translation Guide](/blog/saudi-scholarship-document-translation).
+### Is IELTS waived for all Saudi scholarships?
+No universal waiver exists. Requirements depend on the selected program and language of instruction.
 
----
+### Is there a single Saudi scholarship age limit?
+No. Specific scholarships and universities publish different conditions. For example, IUM's published 1448 AH undergraduate requirements include an age range, which must not be applied to all universities or postgraduate applicants.
 
-## Complete Application Support Pricing
+### How do I know if an MBBS course is funded?
+Open the official program record and read its funding label. Several medicine entries are explicitly tagged Paid Study.
 
-For applicants needing comprehensive guidance (profile assessment, program search, shortlisting, IELTS/MOI review, Study in Saudi portal filing, and final review), **Complete Application Support is quoted after profile assessment**.
+## Official references — reviewed 24 December 2026
 
-Compare options in our [Saudi Scholarship Application Assistance Pakistan Guide](/blog/saudi-scholarship-application-assistance-pakistan) or consult our [Saudi Scholarship Consultant Pakistan Guide](/blog/saudi-scholarship-consultant-pakistan).
-
-Check your academic eligibility first: [Saudi Scholarship Eligibility for Pakistani Students 2026 Guide](/blog/saudi-scholarship-eligibility-pakistani-students) and review our program catalog: [Saudi Arabia Fully Funded Scholarship Programs 2026/27](/blog/saudi-fully-funded-scholarship-programs-2026).
-
-If you are applying without IELTS, read our [Saudi Scholarship Without IELTS 2026 Guide](/blog/saudi-scholarship-without-ielts).
-
-Facing errors on the portal? Troubleshoot using our [Study in Saudi Portal Problems & Application Error Fixes Guide](/blog/study-in-saudi-portal-problems-errors).
-
----
-
-### Send Your Documents for an Exact Quote
-
-**Usama Aimen — KSA Education Consultant**  
-**Call / WhatsApp:** **[0304 4296295](https://wa.me/923044296295?text=Assalamualaikum%2C%20I%20want%20an%20exact%20quote%20for%20my%20Saudi%20scholarship%20documents.)**  
-
-* [Get Bachelor’s Package (PKR 12,000)](https://wa.me/923044296295?text=Assalamualaikum%2C%20I%20want%20the%20PKR%2012%2C000%20Bachelor%20Package.)
-* [Get Master’s Package (PKR 15,000)](https://wa.me/923044296295?text=Assalamualaikum%2C%20I%20want%20the%20PKR%2015%2C000%20Master%20Package.)
-* [Get PhD Package (PKR 15,000)](https://wa.me/923044296295?text=Assalamualaikum%2C%20I%20want%20the%20PKR%2015%2C000%20PhD%20Package.)
-* [Get Complete Application Support Quote](https://wa.me/923044296295?text=Assalamualaikum%2C%20I%20want%20a%20quote%20for%20Complete%20Application%20Support.)
-
----
-
-Reviewed and prepared by the LISAN.PK Editorial Team.
-
-
-**Disclaimer:** LISAN.PK provides independent scholarship information, translation, document preparation, and education guidance. The prices shown are LISAN.PK private service fees and do not represent official fees charged by Study in Saudi or any Saudi university. LISAN.PK and Usama Aimen are not affiliated with the Saudi Ministry of Education or Study in Saudi.
-
+- [Study in Saudi: homepage, programs and scholarship types](https://studyinsaudi.sa/en/home)
+- [Study in Saudi: FAQs and application process](https://studyinsaudi.sa/en/faq)
+- [Saudi Ministry of Education: scholarships in public universities](https://www.moe.gov.sa/en/education/admission-and-registration/publicuniversitiesscholarships)
+- [Study in Saudi: medicine program examples and funding labels](https://studyinsaudi.sa/en/Programs?degree=Bachelor&search=Medicine)
+- [Islamic University of Madinah: international application guidance](https://iu.edu.sa/%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D9%8A%D9%86-0)

@@ -16,6 +16,7 @@ import {
   ChevronRight
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 export const metadata: Metadata = {
   title: "MOFA Online Attestation Pakistan 2026: Apply, e-Certificate & Translation Guide",
@@ -467,74 +468,11 @@ export default function MofaOnlineAttestationGuidePage() {
             </div>
           </section>
 
-          {/* MOFA offices and courier options (with exact anchor id) */}
-          <section id="mofa-attestation-offices-and-authorised-courier-drop-off-options" className="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-4 scroll-mt-24">
-            <h2 className="text-2xl sm:text-3xl font-bold font-serif text-slate-900 not-prose">
-              MOFA attestation offices and authorised courier drop-off options
-            </h2>
-            <p>
-              People searching for “MOFA attestation near me,” “MOFA Lahore,” “MOFA Gujranwala,” “MOFA Sialkot,” “MOFA Multan” or “MOFA Bahawalpur” should distinguish a MOFA liaison office from a private courier branch. Not every city with an attestation-related search query has its own MOFA/FALO office.
-            </p>
-            <p>
-              MOFA&apos;s October notice identifies its headquarters in Islamabad, plus liaison offices in Lahore, Karachi, Peshawar, Quetta and Gujrat.
-            </p>
-
-            <div className="overflow-x-auto not-prose my-6">
-              <table className="w-full text-left border-collapse text-xs sm:text-sm">
-                <thead>
-                  <tr className="bg-slate-900 text-white">
-                    <th className="p-3.5 rounded-tl-xl w-1/4">Location</th>
-                    <th className="p-3.5 w-1/3">MOFA presence mentioned in the October 2026 notice</th>
-                    <th className="p-3.5 rounded-tr-xl w-5/12">Guidance</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-200 bg-slate-50 text-slate-700">
-                  <tr>
-                    <td className="p-3.5 font-bold text-slate-900">Islamabad</td>
-                    <td className="p-3.5">Ministry headquarters</td>
-                    <td className="p-3.5 text-slate-600">Use the current portal for your assigned office and appointment instructions.</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-bold text-slate-900">Lahore</td>
-                    <td className="p-3.5">Foreign Affairs Liaison Office</td>
-                    <td className="p-3.5 text-slate-600">Searchers for “MOFA attestation service Lahore” should confirm whether remote processing or an office appointment applies.</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-bold text-slate-900">Karachi</td>
-                    <td className="p-3.5">Foreign Affairs Liaison Office</td>
-                    <td className="p-3.5 text-slate-600">Check whether courier handling or an in-person step is supported for your document.</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-bold text-slate-900">Peshawar</td>
-                    <td className="p-3.5">Foreign Affairs Liaison Office</td>
-                    <td className="p-3.5 text-slate-600">Check the correct office selection and case instructions.</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-bold text-slate-900">Quetta</td>
-                    <td className="p-3.5">Foreign Affairs Liaison Office</td>
-                    <td className="p-3.5 text-slate-600">Check the correct office selection and case instructions.</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-bold text-slate-900">Gujrat</td>
-                    <td className="p-3.5">Foreign Affairs Liaison Office</td>
-                    <td className="p-3.5 text-slate-600">This is Gujrat, not Gujranwala.</td>
-                  </tr>
-                  <tr>
-                    <td className="p-3.5 font-bold text-slate-900">Gujranwala, Sialkot, Multan, Bahawalpur</td>
-                    <td className="p-3.5 text-slate-500">Not listed as separate FALO locations in the October notice</td>
-                    <td className="p-3.5 text-slate-600">Start online; ask MOFA or an authorised courier which eligible service point handles your case. Do not assume a local private shop is a MOFA office.</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <p>
-              MOFA lists these authorised courier companies on its official directory: TCS; Gerry&apos;s International; Excellent Courier Services; Leopards Courier Service; and M&amp;P Express Logistics. That listing does not mean every branch supports every attestation category or that every courier service can replace a required personal appearance. Check current branch participation and official instructions before dispatching an original.
-            </p>
-            <p className="text-xs text-slate-500 pt-2 border-t border-slate-100">
-              Check directly: <a href="https://attestation.mofa.gov.pk/authorized-courier-companies" target="_blank" rel="noopener noreferrer" className="underline hover:text-emerald-700">MOFA authorised courier directory</a> · <a href="https://mofa.gov.pk/consular-service-attestation-of-documents" target="_blank" rel="noopener noreferrer" className="underline hover:text-emerald-700">MOFA Consular Services and liaison-office information</a> · <a href="https://portal-attestation.mofa.gov.pk/" target="_blank" rel="noopener noreferrer" className="underline hover:text-emerald-700">Application Portal</a>.
-            </p>
-          </section>
+          {/* MOFA offices and courier options (Day 29 verified update with exact anchor id) */}
+          <ApprovedSectionBlock
+            slug="day29-mofa-section"
+            id="mofa-attestation-offices-and-authorised-courier-drop-off-options"
+          />
 
           {/* Verification */}
           <section className="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-4">

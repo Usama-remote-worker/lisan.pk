@@ -18,6 +18,7 @@ import {
   Info
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 export const metadata: Metadata = {
   title: "Nikah Nama in English & Arabic Translation | Certified Pakistan Services",
@@ -522,6 +523,9 @@ export default function NikahNamaTranslationPage() {
                 *LISAN.PK provides all four statutory elements on official letterhead with serialized authentication seals. We do not claim universal acceptance or official government endorsement, as final decision-making power rests solely with immigration caseworkers.
               </p>
             </section>
+
+            {/* Day 19 Secondary: Destination Language Distinction */}
+            <ApprovedSectionBlock slug="day19-nikah-secondary" />
 
             {/* Section 8: Documents Needed to Request Translation */}
             <section className="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm">

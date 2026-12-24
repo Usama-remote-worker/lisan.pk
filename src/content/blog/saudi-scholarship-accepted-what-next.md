@@ -74,6 +74,13 @@ howTo:
       text: "Fly to Saudi Arabia, attend university airport reception or transit, and report to the International Students Department."
     - name: "Complete Iqama and Registration Formalities"
       text: "Finalize document verification, obtain your residence permit (Iqama), collect student ID, and receive your study schedule."
+lastModified: "2026-12-24"
+---
+
+## After a Saudi scholarship acceptance: the order of next steps
+
+A positive application status is not necessarily final admission, and final admission is not itself the entry visa. First save the official acceptance notice and read its instructions; verify whether the university/ministry requires confirmation, a new passport copy, updated academic records, medical evidence or a specific visa flow. Next, prepare only the requested attestation, translation and embassy/visa-centre documents. Do not book non-refundable travel or claim an iqama will be issued before the relevant authority completes its process. Check your status in the [Study in Saudi status guide](/blog/study-in-saudi-application-status-under-process), required documents in the [scholarship checklist](/blog/required-documents-saudi-scholarship-2026), and the [existing Saudi student-visa guide](/blog/saudi-student-visa-pakistan).
+
 ---
 
 **If your Saudi scholarship application is accepted, first check whether the portal shows preliminary/university acceptance or final acceptance.** If you have only been “accepted in principle,” further approval may still be pending. Once final acceptance is reached, applicable international students outside Saudi Arabia move into the educational-visa stage through Study in Saudi.

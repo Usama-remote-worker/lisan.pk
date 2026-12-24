@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import Link from "next/link"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 import Image from "next/image"
 
 export const metadata: Metadata = {
@@ -220,6 +221,11 @@ export default function EnglishToSpanishTranslationPage() {
                             </div>
                         </div>
                     </div>
+                </section>
+
+                {/* Day 24 Secondary: Spanish Direction & Sworn Caveats */}
+                <section className="py-12 max-w-[1280px] mx-auto px-4 md:px-[40px]">
+                    <ApprovedSectionBlock slug="day24-spanish-secondary" />
                 </section>
             </main>
         </>

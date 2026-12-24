@@ -1,6 +1,7 @@
 import { Metadata } from "next"
 import Link from "next/link"
 import { JsonLd } from "@/components/seo/JsonLd"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 import { 
   FileText, 
   Heart, 
@@ -552,6 +553,19 @@ export default function UKVICertifiedTranslationPage() {
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Day 18 Secondary: UKVI vs IRCC Distinction */}
+      <section className="py-12 bg-white border-t border-slate-200">
+        <div className="container mx-auto px-4 max-w-4xl space-y-4">
+          <ApprovedSectionBlock slug="day18-ukvi-secondary" />
+          <p className="text-xs sm:text-sm text-slate-600 px-2">
+            For detailed UK Home Office checklist rules, read our companion guide:{" "}
+            <Link href="/blog/ukvi-translation-requirements" className="text-emerald-700 font-semibold underline hover:text-emerald-800">
+              UKVI Translation Requirements in Pakistan →
+            </Link>
+          </p>
         </div>
       </section>
 

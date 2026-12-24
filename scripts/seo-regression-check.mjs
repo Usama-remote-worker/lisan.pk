@@ -35,7 +35,7 @@ const globalBanned = [
   { name: 'VERIFY_TOKEN', re: /\{\{VERIFY\}\}/ },
   { name: 'INSERT_LINK', re: /\bINSERT_LINK\b/ },
   { name: 'CORRUPTED_YEAR', re: /202[567]\?2[678]/ },
-  { name: 'LEAKED_DIRECTIVE', re: /(?:scheduled publication|scheduled separately|do not rely on an unpublished page|Set the public|at deployment)/i },
+  { name: 'LEAKED_DIRECTIVE', re: /(?:scheduled publication|scheduled separately|do not rely on an unpublished page|Set the public|at deployment|PUBLICATION BODY START|SECONDARY COPY START|CAPABILITY GATE)/i },
 ];
 
 for (const file of files) {

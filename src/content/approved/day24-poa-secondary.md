@@ -1,0 +1,3 @@
+## Power of attorney (Mukhtar Nama) for overseas property or company use
+
+A Mukhtar Nama may authorize sale, property management, litigation, banking or representation; every word defining the agent's authority matters. Its translation must accurately reproduce the principal, agent, scope, limitations and identifying land/company references. Execution and attestation are **separate**: Pakistan MOFA's SOP can require personal appearance by an authorized signatory, and a foreign receiving authority may require a particular notarial or legalization route. Do not proceed based solely on a translated but unexecuted draft. [View MOFA attestation guidance](/guides/mofa-online-attestation) or [request a legal-document translation quote](/contact).

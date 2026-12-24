@@ -3,6 +3,7 @@ import { PageHero } from "@/components/ui/PageHeader"
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 const serviceData = {
     "arabic-translation": {
@@ -230,10 +231,19 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     }
 }
 
+const DEDICATED_TRANSLATION_SLUGS = new Set([
+    "divorce-certificate-translation",
+    "legal-document-translation",
+    "iata-dts-umrah-travel-agency",
+    "police-character-certificate",
+])
+
 export async function generateStaticParams() {
-    return Object.keys(serviceData).map((slug) => ({
-        slug: slug,
-    }))
+    return Object.keys(serviceData)
+        .filter((slug) => !DEDICATED_TRANSLATION_SLUGS.has(slug))
+        .map((slug) => ({
+            slug: slug,
+        }))
 }
 
 export default async function ServiceDetailPage({ params }: PageProps) {
@@ -304,9 +314,9 @@ export default async function ServiceDetailPage({ params }: PageProps) {
 
                             {slug === "academic-degree-transcript" && (
                                 <div className="bg-emerald-50 border border-emerald-200 p-6 rounded-2xl mb-8 font-sans space-y-2">
-                                    <h3 className="text-lg font-bold text-emerald-950 font-serif">Attesting a Pakistani Degree for the UAE or HEC?</h3>
+                                    <h3 className="text-lg font-bold text-emerald-950 font-serif">Attesting a Pakistani Degree for the UAE, HEC, or Canada (WES/ICAS/IQAS)?</h3>
                                     <p className="text-slate-700 text-sm leading-relaxed">
-                                        Check official verification and destination legalization steps before ordering translation so you follow the sequence requested by your receiving authority:
+                                        Check official verification, credential evaluation, and destination legalization steps before ordering translation so you follow the sequence requested by your receiving authority:
                                     </p>
                                     <div className="flex flex-wrap gap-4 pt-1 text-xs font-bold">
                                         <Link href="/services/attestation/uae" className="text-emerald-800 hover:text-emerald-950 underline">
@@ -315,8 +325,24 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                                         <Link href="/guides/hec-online-degree-attestation" className="text-emerald-800 hover:text-emerald-950 underline">
                                             HEC Online Degree Attestation Guide →
                                         </Link>
+                                        <Link href="/guides/wes-icas-iqas-pakistan-documents" className="text-emerald-800 hover:text-emerald-950 underline">
+                                            WES, ICAS &amp; IQAS Pakistan Documents Guide →
+                                        </Link>
                                     </div>
                                 </div>
+                            )}
+
+                            {slug === "cnic-id-card-translation" && (
+                                <ApprovedSectionBlock slug="day20-cnic-secondary" className="mb-8" />
+                            )}
+                            {slug === "bank-statement-translation" && (
+                                <ApprovedSectionBlock slug="day20-bank-secondary" className="mb-8" />
+                            )}
+                            {slug === "business-document-translation" && (
+                                <ApprovedSectionBlock slug="day22-business-secondary" className="mb-8" />
+                            )}
+                            {slug === "medical-report-translation" && (
+                                <ApprovedSectionBlock slug="day23-medical-secondary" className="mb-8" />
                             )}
 
                             {slug === "urdu-to-english-translation" && (

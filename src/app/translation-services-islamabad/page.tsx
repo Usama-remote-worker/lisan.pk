@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import Link from "next/link"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 import Image from "next/image"
 
 export const metadata: Metadata = {
@@ -213,12 +214,17 @@ export default function IslamabadTranslationPage() {
                             <div className="aspect-square bg-[#D1FAE5] rounded-[1.5rem] overflow-hidden shadow-2xl relative w-full">
                                 <Image className="w-full h-full object-cover" src="/images/office-meeting.png" alt="Office meeting" fill />
                             </div>
-                            <div className="absolute -bottom-8 -left-8 bg-white/70 backdrop-blur-md p-8 rounded-2xl border border-white/50 shadow-xl max-w-xs">
-                                <p className="text-[#004e3a] font-bold text-3xl mb-1">100%</p>
-                                <p className="text-[#3f4944] text-[14px] font-medium">Acceptance Rate for Embassy Submissions in Islamabad.</p>
+                            <div className="absolute -bottom-8 -left-8 bg-white/80 backdrop-blur-md p-8 rounded-2xl border border-white/50 shadow-xl max-w-xs">
+                                <p className="text-[#004e3a] font-bold text-2xl mb-1">Authority-Aligned</p>
+                                <p className="text-[#3f4944] text-[14px] font-medium">Signed accuracy declarations formatted for Islamabad &amp; Rawalpindi submissions.</p>
                             </div>
                         </div>
                     </div>
+                </section>
+
+                {/* Day 26 Secondary: Islamabad & Rawalpindi Remote/Document Guidance */}
+                <section className="py-12 max-w-[1280px] mx-auto px-4 md:px-[40px]">
+                    <ApprovedSectionBlock slug="day26-islamabad-secondary" />
                 </section>
 
                 {/* Testimonials */}

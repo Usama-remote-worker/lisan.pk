@@ -15,6 +15,7 @@ import {
   Info 
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 export const metadata: Metadata = {
   title: "MOFA Attestation & Apostille Support in Pakistan | LISAN.PK",
@@ -478,6 +479,9 @@ export default function AttestationServicePage() {
               </Link>
             </div>
           </section>
+
+          {/* Day 30 Secondary: Saudi Work Visa Document Chain Probe (Informational Only) */}
+          <ApprovedSectionBlock slug="day30-saudi-work-secondary" />
 
           {/* Frequently Asked Questions */}
           <section className="bg-white p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-6">

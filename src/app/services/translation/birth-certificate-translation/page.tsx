@@ -24,6 +24,7 @@ import {
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { EditorialReviewBox } from "@/components/ui/EditorialReviewBox"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 export const metadata: Metadata = {
   title: "FRC Translation in Pakistan | NADRA Birth, CRC & Family Documents | LISAN.PK",
@@ -648,6 +649,10 @@ export default function BirthCertificateTranslationPage() {
               ))}
             </div>
           </div>
+
+          {/* Day 19 & Day 20 Secondary: Birth/CRC/FRC Distinction & NADRA FRC Visa Use */}
+          <ApprovedSectionBlock slug="day19-birth-secondary" />
+          <ApprovedSectionBlock slug="day20-frc-secondary" />
 
           {/* Section 11: FAQs */}
           <div className="bg-white p-8 md:p-10 rounded-2xl border border-slate-200 shadow-sm space-y-6">

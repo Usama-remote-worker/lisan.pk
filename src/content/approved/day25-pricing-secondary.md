@@ -1,0 +1,3 @@
+## How a certified document translation quote is calculated
+
+A document's translation charge depends on source language, target language, legibility, page count, whether tables or seals must be reproduced, specialist legal/medical terminology, and the certification format genuinely required by the receiving authority. A translation fee is **not** an HEC, MOFA, Embassy, notary, university or courier fee. Any additional third-party charge should be identified separately and approved before work begins. Check the current dated prices and service descriptions on this page, or [request an exact quote](/contact). No price implies government acceptance or a guaranteed visa result.

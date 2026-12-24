@@ -1,0 +1,3 @@
+## Bank statements and salary certificates in Arabic
+
+A salary certificate, employment letter and bank statement serve different purposes. The receiving Saudi/UAE employer, visa sponsor, university or bank determines what it needs and in which language. For a financial statement translation, every transaction label, period, currency, balance, heading and relevant bank note must be preserved accurately; a translator does not certify the financial solvency of the account holder. A salary letter should keep the exact employee name, employer, pay period, gross/net distinction and issuing signatures. Do not upload bank login credentials or disclose full financial documents in a public inquiry. [Contact us securely](/contact) for a scoped quote.

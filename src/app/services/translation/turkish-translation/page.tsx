@@ -25,6 +25,7 @@ import {
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { EditorialReviewBox } from "@/components/ui/EditorialReviewBox"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 export const metadata: Metadata = {
   title: "English to Turkish Translation in Pakistan | Turkish to English | LISAN.PK",
@@ -626,6 +627,9 @@ export default function TurkishTranslationPage() {
 
           {/* Editorial Review Box */}
           <EditorialReviewBox />
+
+          {/* Day 29 Secondary: Turkish Direction Clarity */}
+          <ApprovedSectionBlock slug="day29-turkish-secondary" />
 
           {/* Section 10: CTA Box */}
           <div className="bg-emerald-800 text-white p-8 md:p-10 rounded-2xl shadow-sm space-y-6 font-sans">

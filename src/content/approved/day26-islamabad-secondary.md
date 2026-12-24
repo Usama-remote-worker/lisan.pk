@@ -1,0 +1,3 @@
+## Arabic translation requests from Islamabad and Rawalpindi
+
+For Islamabad-area document holders, the first question is **which authority will receive the paperwork**—MOFA, a foreign embassy, a university, an immigration office or a corporate partner. Different document types may require HEC, IBCC, Union Council, court or company authentication before overseas submission. Our document-translation enquiry process can help identify the desired language pair, record type and certification instructions. Remote submission or local delivery should be offered only to the extent currently supported; we do not claim an Islamabad branch address without evidence. See the [attestation guide](/guides/mofa-online-attestation), [pricing](/pricing) and [contact](/contact).

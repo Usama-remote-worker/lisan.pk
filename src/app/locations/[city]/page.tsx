@@ -5,6 +5,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { cities, services, isAllowlistedSubPage } from "@/data/location-services"
 import { generateLocalBusinessSchema } from "@/components/seo/JsonLd"
+import { ApprovedSectionBlock } from "@/components/seo/ApprovedSectionBlock"
 
 interface PageProps {
     params: Promise<{ city: string }>
@@ -295,6 +296,10 @@ export default async function LocationPage({ params }: PageProps) {
                                     </div>
                                 </div>
                             </div>
+
+                            {city === "lahore" && (
+                                <ApprovedSectionBlock slug="day26-lahore-secondary" />
+                            )}
                         </div>
 
                         {/* Sidebar CTA */}

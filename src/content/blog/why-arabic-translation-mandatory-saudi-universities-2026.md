@@ -34,6 +34,12 @@ howTo:
 > [!IMPORTANT]
 > **Editorial Correction Notice (24 December 2026):** This archived May 2026 article overstated Arabic translation rules as a universal requirement for all Saudi universities. **There is NO universal rule requiring every English-language document to be translated into Arabic for Saudi scholarships.** Accepted document languages depend on the specific university, program, and admission stage. For our current, verified checklist covering HEC, IBCC, MOFA Apostille, and conditional translation rules, read our updated **[Saudi Scholarship Required Documents 2026–27 Checklist](/blog/required-documents-saudi-scholarship-2026)**.
 
+**Correction, reviewed December 2026:** Arabic translation is **not mandatory for every Saudi scholarship application or every Saudi university document**. The language accepted depends on the institution, faculty, program, and current Study in Saudi upload instructions. Some programs accept English-language academic records; other cases require a certified Arabic version. Applicants should first inspect each program's documentary requirements rather than purchasing translations unnecessarily. For a document-level checklist, see [Saudi scholarship documents](/blog/required-documents-saudi-scholarship-2026) and [Saudi Program Finder](/saudi-scholarships/program-finder).
+
+---
+
+*Archived May 2026 text retained below pending owner redirect/consolidation review:*
+
 You’ve found the perfect fully funded scholarship in Saudi Arabia. You’ve written a strong personal statement, your grades are solid, and the deadline is still open. But there’s one make-or-break rule that catches countless students off guard in 2026: **Arabic translation is now mandatory for nearly every document you submit.**
 
 Saudi universities haven’t always enforced this strictly. But in 2026, the rules have tightened — and skipping a certified Arabic translation isn’t just a minor oversight. It’s an instant disqualification. This post explains exactly why the rule exists, which documents need translating, and how to get it done without blowing your deadline.
